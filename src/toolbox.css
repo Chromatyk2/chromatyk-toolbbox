@@ -364,3 +364,20 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .darts-history-ranking li:first-child{background:#e5efdf;color:#466d50}
 
 .bt-team-position-stats{margin:0 0 20px;padding:18px;border:1px solid #e1e8dc;border-radius:17px;background:#f1f3e9}.bt-team-position-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.bt-team-position-heading>div>span{font-size:9px;font-weight:900;letter-spacing:1.3px;color:#91a092}.bt-team-position-heading h3{margin:4px 0 0;color:#526e5d;font:600 19px "Fredoka",sans-serif}.bt-team-position-heading>strong{font:700 20px "Fredoka",sans-serif;color:#739984;text-align:right}.bt-team-position-heading>strong small{display:block;font:600 9px "DM Sans",sans-serif;color:#91a092}.bt-team-position-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.bt-team-position-item{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 5px;border:1px solid #e4e9df;border-radius:12px;background:#fffdf8;text-align:center}.bt-team-position-item>span{font-size:18px}.bt-team-position-item strong{font:700 24px "Fredoka",sans-serif;color:#567761}.bt-team-position-item small{font-size:10px;font-weight:700;color:#87968a}.bt-team-position-item:nth-child(1) strong{color:#b48a36}.bt-team-position-item:nth-child(2) strong{color:#8999a5}.bt-team-position-item:nth-child(3) strong{color:#b17b58}@media(max-width:650px){.bt-team-position-stats{padding:14px}.bt-team-position-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bt-team-position-item:nth-child(4),.bt-team-position-item:nth-child(5){grid-column:span 1}}
+
+/* Blindtest : historiques séparés et classement général entre potes */
+.bt-history-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 20px}
+.bt-history-tabs button{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 14px;border:1px solid #e5dfd4;border-radius:13px;background:#fffdf8;color:#718576;font:700 12px "DM Sans",sans-serif;cursor:pointer}
+.bt-history-tabs button.active{border-color:#91b6a1;background:#e8f0e6;color:#526e5d;box-shadow:0 0 0 2px #91b6a11c}
+.bt-history-tabs button small{display:inline-grid;place-items:center;min-width:21px;height:21px;padding:0 6px;border-radius:99px;background:#ffffffb8;color:#789181;font-size:10px}
+.bt-friends-global-stats{margin:0 0 20px;padding:18px;border:1px solid #e1e8dc;border-radius:17px;background:#f1f3e9}
+.bt-friends-table{overflow:hidden;border:1px solid #e3e9df;border-radius:12px;background:#fffdf8}
+.bt-friends-row{display:grid;grid-template-columns:minmax(0,1.5fr) .65fr .7fr .65fr;align-items:center;gap:8px;padding:11px 13px;border-top:1px solid #edf0e9;color:#607b68;font-size:12px}
+.bt-friends-row:first-child{border-top:0}
+.bt-friends-row>span:first-child{min-width:0;overflow-wrap:anywhere}
+.bt-friends-row>strong,.bt-friends-row>small{text-align:center}
+.bt-friends-row>strong{color:#567761;font:700 14px "Fredoka",sans-serif}
+.bt-friends-row>small{color:#87968a;font-size:11px}
+.bt-friends-header{background:#f8f6ef;color:#98a397;font-size:9px;font-weight:900;letter-spacing:.5px;text-transform:uppercase}
+.bt-friends-header>span:not(:first-child){text-align:center}
+@media(max-width:650px){.bt-history-tabs{grid-template-columns:1fr}.bt-history-tabs button{justify-content:space-between}.bt-friends-global-stats{padding:12px}.bt-friends-row{grid-template-columns:minmax(0,1.3fr) .55fr .65fr .55fr;gap:4px;padding:10px 7px;font-size:10px}.bt-friends-row>strong{font-size:12px}.bt-friends-row>small{font-size:10px}}

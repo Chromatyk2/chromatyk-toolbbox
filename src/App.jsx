@@ -85,6 +85,7 @@ function ZoukerieHome() {
 function BlindtestPage() {
   const [sessions, setSessions] = useState([]);
   const [activeId, setActiveId] = useState(null);
+  const [historyTab, setHistoryTab] = useState("team");
   const [creating, setCreating] = useState(false);
   const [title, setTitle] = useState("");
   const [date, setDate] = useState(new Date().toISOString().slice(0,10));
@@ -115,6 +116,30 @@ function BlindtestPage() {
     return counts;
   }, { "1": 0, "2": 0, "3": 0, "4": 0, "5plus": 0 });
   const totalTeamResults = Object.values(teamRankCounts).reduce((sum, count) => sum + count, 0);
+  const friendLeaderboard = (sessions || []).filter(session => session.mode === "friends").reduce((board, session) => {
+    const totals = (session.participants || []).map(person => ({
+      person,
+      score: (session.rounds || []).reduce((sum, round) => sum + (Number(round.scores?.[person.id]) || 0), 0)
+    })).sort((a, b) => b.score - a.score);
+    let previousScore = null;
+    let currentRank = 0;
+    totals.forEach((entry, index) => {
+      if (previousScore === null || entry.score !== previousScore) currentRank = index + 1;
+      previousScore = entry.score;
+      const key = String(entry.person.name || "").trim().toLocaleLowerCase("fr-FR");
+      if (!key) return;
+      if (!board[key]) board[key] = { name: entry.person.name.trim(), wins: 0, appearances: 0 };
+      board[key].appearances += 1;
+      if (currentRank === 1) board[key].wins += 1;
+    });
+    return board;
+  }, {});
+  const friendLeaderboardRows = Object.values(friendLeaderboard).map(player => ({
+    ...player,
+    ratio: player.appearances ? player.wins / player.appearances : 0
+  })).sort((a, b) => b.ratio - a.ratio || b.wins - a.wins || b.appearances - a.appearances || a.name.localeCompare(b.name, "fr"));
+  const teamSessions = sessions.filter(session => session.mode === "team");
+  const friendSessions = sessions.filter(session => session.mode === "friends");
 
   async function loadSessions() {
     try {
@@ -280,7 +305,7 @@ function BlindtestPage() {
           <div className="bt-ranking bt-global-ranking"><h3>🏆 Classement général</h3>{[...active.participants].sort((a,b)=>total(b.id)-total(a.id)).map((p,i)=><div className="bt-rank-row" key={p.id}><span><b>{i+1}.</b> {p.name}</span><strong>{total(p.id)} pts</strong></div>)}</div>
         </>}
         {active.mode === "team" && <div className="bt-team-rounds">{active.rounds.map((round,i)=><div className="bt-round" key={i}><div className="bt-round-title"><span>MANCHE {i+1}</span><strong>{round.theme || "Sans thème"}</strong></div><div className="bt-team-round-result"><div className="bt-team-round-score">{Number(round.teamPoints)||0} <small>points</small></div><div className="bt-team-rank">{round.teamRank ? `${round.teamRank}${round.teamRank===1?"ère":"ème"} place` : "Classement non renseigné"}</div>{active.team?.totalTeams ? <small>sur {active.team.totalTeams} équipes</small> : null}</div></div>)}</div>}
-      </section> : !creating && <section className="bt-list"><div className="bt-list-heading"><h2>Les soirées enregistrées</h2><span>{sessions.length} blindtest{sessions.length>1?"s":""}</span></div><section className="bt-team-position-stats" aria-label="Statistiques des classements en équipe"><div className="bt-team-position-heading"><div><span>TOUS LES RÉSULTATS EN ÉQUIPE</span><h3>Nos positions cumulées</h3></div><strong>{totalTeamResults} <small>manches</small></strong></div><div className="bt-team-position-grid">{[{key:"1",label:"1ère place",icon:"🥇"},{key:"2",label:"2e place",icon:"🥈"},{key:"3",label:"3e place",icon:"🥉"},{key:"4",label:"4e place",icon:"4️⃣"},{key:"5plus",label:"5e ou plus",icon:"🏅"}].map(item=><div className="bt-team-position-item" key={item.key}><span>{item.icon}</span><strong>{teamRankCounts[item.key]}</strong><small>{item.label}</small></div>)}</div></section>{sessions.length===0?<div className="bt-empty"><span>🎶</span><h3>Pas encore de blindtest enregistré</h3><p>Crée ta première soirée pour garder les thèmes et les scores sous la main.</p><button className="bt-primary" onClick={startCreation}>Créer mon premier blindtest</button></div>:sessions.map(s=><button className="bt-session" key={s.id} onClick={()=>setActiveId(s.id)}><span className="bt-session-icon">{s.mode==="team"?"🍻":"♫"}</span><span className="bt-session-info"><b>{s.title}</b><small>{new Date(s.date+"T12:00:00").toLocaleDateString("fr-FR")} · {sessionSummary(s)}</small></span>{s.mode === "team" ? <span className="bt-session-team-rankings" aria-label="Classements par manche">{(s.rounds || []).map((r,i)=><span className="bt-session-team-round" key={`${s.id}-round-${i}`}><small>MANCHE {i+1}</small><strong>{r.teamRank ? `${r.teamRank}${r.teamRank===1?"ère":"e"}` : "—"}</strong><em>{Number(r.teamPoints)||0} pts</em></span>)}</span> : <span className="bt-session-ranking friends">🏆 {(s.participants||[]).slice().sort((a,b)=>(s.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[b.id])||0),0)-(s.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[a.id])||0),0))[0]?.name || "—"}</span>}<span className="bt-session-arrow">↗</span></button>)}</section>}
+      </section> : !creating && <section className="bt-list"><div className="bt-list-heading"><h2>Les historiques</h2><span>{sessions.length} blindtest{sessions.length>1?"s":""}</span></div><div className="bt-history-tabs" role="tablist" aria-label="Type d'historique"><button type="button" role="tab" aria-selected={historyTab === "team"} className={historyTab === "team" ? "active" : ""} onClick={()=>setHistoryTab("team")}>🍻 Historique en équipe <small>{teamSessions.length}</small></button><button type="button" role="tab" aria-selected={historyTab === "friends"} className={historyTab === "friends" ? "active" : ""} onClick={()=>setHistoryTab("friends")}>🎤 Historique entre potes <small>{friendSessions.length}</small></button></div>{historyTab === "team" ? <><section className="bt-team-position-stats" aria-label="Statistiques des classements en équipe"><div className="bt-team-position-heading"><div><span>TOUS LES RÉSULTATS EN ÉQUIPE</span><h3>Nos positions cumulées</h3></div><strong>{totalTeamResults} <small>manches</small></strong></div><div className="bt-team-position-grid">{[{key:"1",label:"1ère place",icon:"🥇"},{key:"2",label:"2e place",icon:"🥈"},{key:"3",label:"3e place",icon:"🥉"},{key:"4",label:"4e place",icon:"4️⃣"},{key:"5plus",label:"5e ou plus",icon:"🏅"}].map(item=><div className="bt-team-position-item" key={item.key}><span>{item.icon}</span><strong>{teamRankCounts[item.key]}</strong><small>{item.label}</small></div>)}</div></section>{teamSessions.length===0?<div className="bt-empty"><span>🍻</span><h3>Aucun blindtest en équipe</h3><p>Les soirées en équipe apparaîtront ici.</p><button className="bt-primary" onClick={()=>{startCreation();setMode("team");}}>Créer un blindtest en équipe</button></div>:teamSessions.map(s=><button className="bt-session" key={s.id} onClick={()=>setActiveId(s.id)}><span className="bt-session-icon">🍻</span><span className="bt-session-info"><b>{s.title}</b><small>{new Date(s.date+"T12:00:00").toLocaleDateString("fr-FR")} · {sessionSummary(s)}</small></span><span className="bt-session-team-rankings" aria-label="Classements par manche">{(s.rounds || []).map((r,i)=><span className="bt-session-team-round" key={`${s.id}-round-${i}`}><small>MANCHE {i+1}</small><strong>{r.teamRank ? `${r.teamRank}${r.teamRank===1?"ère":"e"}` : "—"}</strong><em>{Number(r.teamPoints)||0} pts</em></span>)}</span><span className="bt-session-arrow">↗</span></button>)}</> : <><section className="bt-friends-global-stats" aria-label="Classement général entre potes"><div className="bt-team-position-heading"><div><span>CLASSEMENT GÉNÉRAL</span><h3>Les rois du blindtest 🏆</h3></div><strong>{friendSessions.length} <small>soirées</small></strong></div>{friendLeaderboardRows.length ? <div className="bt-friends-table"><div className="bt-friends-row bt-friends-header"><span>Participant</span><span>Top 1</span><span>Ratio</span><span>Soirées</span></div>{friendLeaderboardRows.map((player,index)=><div className="bt-friends-row" key={player.name.toLocaleLowerCase("fr-FR")}><span><b>{index+1}.</b> {player.name}</span><strong>{player.wins}</strong><strong>{Math.round(player.ratio*100)} %</strong><small>{player.appearances}</small></div>)}</div> : <div className="bt-empty"><span>🎤</span><h3>Pas encore de classement</h3><p>Enregistre des blindtests entre potes pour voir apparaître le classement général.</p></div>}</section>{friendSessions.length===0?<div className="bt-empty"><span>🎶</span><h3>Aucun blindtest entre potes</h3><p>Les soirées entre potes apparaîtront ici.</p><button className="bt-primary" onClick={()=>{startCreation();setMode("friends");}}>Créer un blindtest entre potes</button></div>:friendSessions.map(s=><button className="bt-session" key={s.id} onClick={()=>setActiveId(s.id)}><span className="bt-session-icon">♫</span><span className="bt-session-info"><b>{s.title}</b><small>{new Date(s.date+"T12:00:00").toLocaleDateString("fr-FR")} · {sessionSummary(s)}</small></span><span className="bt-session-ranking friends">🏆 {(s.participants||[]).slice().sort((a,b)=>(s.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[b.id])||0),0)-(s.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[a.id])||0),0))[0]?.name || "—"}</span><span className="bt-session-arrow">↗</span></button>)}</>}</section>}
     </section>
   </main>;
 }
