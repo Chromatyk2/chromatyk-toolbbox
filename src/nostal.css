@@ -18,7 +18,7 @@ button{font:inherit}
 .selector label{display:grid;gap:7px;color:#c7c0d8;font:11px "DM Mono";letter-spacing:.08em}
 .remaining{display:flex;align-items:baseline;gap:8px;padding:8px 0 0;color:#a89bbd;font:10px "DM Mono"}
 .remaining strong{font-size:30px;color:#39f5d2;text-shadow:0 0 15px #00eac5}
-.play-area{position:absolute;left:465px;top:175px;width:870px;height:730px;text-align:center;padding:20px 30px 24px;overflow:visible;border:1px solid #28e6ca55;background:linear-gradient(145deg,#120b25b8,#19091e9c 55%,#071b21a8);box-shadow:0 0 40px #d000ff1c,inset 0 0 70px #00f5d00b;backdrop-filter:blur(7px)}
+.play-area{position:absolute;left:465px;top:245px;width:870px;height:730px;text-align:center;padding:20px 30px 24px;overflow:visible;border:1px solid #28e6ca55;background:linear-gradient(145deg,#120b25b8,#19091e9c 55%,#071b21a8);box-shadow:0 0 40px #d000ff1c,inset 0 0 70px #00f5d00b;backdrop-filter:blur(7px)}
 .play-area:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 49.8%,#28f5d20c 50%,transparent 50.2%),radial-gradient(#9efbea55 1px,transparent 1px);background-size:100% 100%,30px 30px;opacity:.18}
 .stage-topline{position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center}
 .status-pill{display:inline-block;padding:9px 14px;border:1px solid #2be9d1;border-radius:2px;background:#0c1a22d9;color:#7affea;font:10px "DM Mono";letter-spacing:.13em;box-shadow:0 0 18px #00eaca22}
@@ -104,5 +104,4 @@ button{font:inherit}
 .result-year{display:inline-block;margin-top:7px;padding:5px 10px;border:1px solid #67ffe277;background:#071b21cc;color:#67ffe2;font:11px "DM Mono";letter-spacing:.14em;text-shadow:0 0 12px #00f5d055}
 .archive-details .archive-year{display:inline-block;align-self:flex-start;margin-top:1px;padding:3px 6px;border:1px solid #67ffe255;color:#67ffe2;font:8px "DM Mono";letter-spacing:.1em}
 
-/* Année de sortie affichée sur la même ligne que l'éditeur et la console. */
-.result-release-year{color:#fff;font-weight:700;letter-spacing:.08em;text-shadow:0 0 9px #67ffe277}
+.archive-details .archive-rating{display:inline-block;align-self:flex-start;margin-top:2px;padding:3px 6px;border:1px solid #d66bff66;background:#210d2b;color:#f0b5ff;font:8px "DM Mono";letter-spacing:.1em}

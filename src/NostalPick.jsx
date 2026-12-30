@@ -5,6 +5,22 @@ import "./nostal.css";
 
 const makers = ["Toutes", "Nintendo", "Sega", "Sony"];
 const STORAGE_KEY = "chroma-retro-roulette-v2";
+const RATINGS_STORAGE_KEY = "chroma-nostal-ratings-v1";
+
+function readRatings() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(RATINGS_STORAGE_KEY) || "{}");
+    return saved && typeof saved === "object" ? saved : {};
+  } catch { return {}; }
+}
+
+function getAverageRating(ratings, gameId) {
+  const users = ratings?.[gameId];
+  if (!users || typeof users !== "object") return null;
+  const values = Object.values(users).filter(value => Number.isFinite(value) && value >= 0 && value <= 20);
+  if (!values.length) return null;
+  return values.reduce((sum, value) => sum + value, 0) / values.length;
+}
 
 function readSavedState() {
   try {
@@ -38,6 +54,7 @@ export default function App() {
   );
   const [historyConsole, setHistoryConsole] = useState("Toutes");
   const [historyOpen, setHistoryOpen] = useState(false);
+  const [ratings, setRatings] = useState(readRatings);
   const [drawnIds, setDrawnIds] = useState(() => {
     const savedIds = Array.isArray(saved.drawnIds) ? saved.drawnIds : [];
     const legacyIds = [
@@ -82,6 +99,17 @@ export default function App() {
       console.warn("Impossible de sauvegarder l'état du widget.", error);
     }
   }, [maker, safeConsole, result, history, drawnIds]);
+
+  // Les notes sont écrites depuis Chroma Scene : on les relit pour actualiser l'historique.
+  useEffect(() => {
+    const refreshRatings = () => setRatings(readRatings());
+    window.addEventListener("storage", refreshRatings);
+    const interval = window.setInterval(refreshRatings, 1000);
+    return () => {
+      window.removeEventListener("storage", refreshRatings);
+      window.clearInterval(interval);
+    };
+  }, []);
 
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
 
@@ -205,11 +233,9 @@ export default function App() {
         </div>
         <div className="result-caption">
           {revealed && result ? <>
-            <span className="result-console">
-              {result.maker} · {result.console}
-              {result.releaseYear && <span className="result-release-year"> · {result.releaseYear}</span>}
-            </span>
+            <span className="result-console">{result.maker} · {result.console}</span>
             <h2>{result.title}</h2>
+            {result.releaseYear && <span className="result-year">SORTIE : {result.releaseYear}</span>}
             <p>Le hasard a choisi. À toi de jouer !</p>
           </> : <p>{phase === "shaking" ? "Quelque chose remue à l'intérieur…" : phase === "opening" ? "Le coffre révèle son secret !" : "Quel jeu culte vas-tu découvrir ?"}</p>}
         </div>
@@ -257,6 +283,11 @@ export default function App() {
                   <strong>{game.title}</strong>
                   <span>{game.maker} · {game.console}</span>
                   {game.releaseYear && <span className="archive-year">SORTIE : {game.releaseYear}</span>}
+                  {getAverageRating(ratings, game.id) !== null && (
+                    <span className="archive-rating">
+                      NOTE CHAT : {getAverageRating(ratings, game.id).toFixed(1).replace(".", ",")} / 20
+                    </span>
+                  )}
                   <time>{game.drawnAt ? new Date(game.drawnAt).toLocaleString("fr-FR", {day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"}) : "Date indisponible (ancien tirage)"}</time>
                 </div>
               </article>

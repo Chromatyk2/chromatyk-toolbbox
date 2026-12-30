@@ -5,6 +5,32 @@ import Dropdown from "./Dropdown.jsx";
 
 const STORAGE_KEY = "chroma-retro-roulette-v2";
 const SCENE_SETTINGS_KEY = "chroma-scene-layout-v1";
+const RATINGS_STORAGE_KEY = "chroma-nostal-ratings-v1";
+
+function readRatings() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(RATINGS_STORAGE_KEY) || "{}");
+    return saved && typeof saved === "object" ? saved : {};
+  } catch { return {}; }
+}
+
+function parseNotePayload(event) {
+  let payload = event?.detail?.data;
+  if (typeof payload === "string") {
+    try { payload = JSON.parse(payload); } catch { return null; }
+  }
+  if (!payload || typeof payload !== "object") return null;
+  const pseudo = typeof payload.pseudo === "string" ? payload.pseudo.trim() : "";
+  const note = Number(payload.note);
+  if (!pseudo || !Number.isFinite(note) || note < 0 || note > 20) return null;
+  return { pseudo, note };
+}
+
+function getGameRatings(ratings, gameId) {
+  const users = gameId ? ratings?.[gameId] : null;
+  if (!users || typeof users !== "object") return [];
+  return Object.values(users).filter(value => Number.isFinite(value) && value >= 0 && value <= 20);
+}
 
 const CONSOLE_LAYOUTS = {
   "NES": { ratio: "4:3", value: 4 / 3 },
@@ -49,6 +75,7 @@ function readSettings() {
 export default function ChromaScene() {
   const [game, setGame] = useState(readLatest);
   const [settings, setSettings] = useState(readSettings);
+  const [ratings, setRatings] = useState(readRatings);
 
   useEffect(() => {
     const refresh = () => setGame(readLatest());
@@ -63,6 +90,44 @@ export default function ChromaScene() {
   useEffect(() => {
     try { localStorage.setItem(SCENE_SETTINGS_KEY, JSON.stringify(settings)); } catch {}
   }, [settings]);
+
+  // Chaque pseudo ne conserve que sa dernière note pour le jeu actuellement affiché.
+  useEffect(() => {
+    const handleNote = event => {
+      const received = parseNotePayload(event);
+      if (!received || !game?.id) return;
+
+      setRatings(current => {
+        const next = {
+          ...current,
+          [game.id]: {
+            ...(current[game.id] || {}),
+            [received.pseudo]: received.note
+          }
+        };
+        try { localStorage.setItem(RATINGS_STORAGE_KEY, JSON.stringify(next)); } catch {}
+        return next;
+      });
+    };
+
+    window.addEventListener("note", handleNote);
+    return () => window.removeEventListener("note", handleNote);
+  }, [game?.id]);
+
+  useEffect(() => {
+    const refreshRatings = () => setRatings(readRatings());
+    window.addEventListener("storage", refreshRatings);
+    const interval = window.setInterval(refreshRatings, 1000);
+    return () => {
+      window.removeEventListener("storage", refreshRatings);
+      window.clearInterval(interval);
+    };
+  }, []);
+
+  const gameRatings = getGameRatings(ratings, game?.id);
+  const averageRating = gameRatings.length
+    ? gameRatings.reduce((sum, value) => sum + value, 0) / gameRatings.length
+    : null;
 
   const consoles = useMemo(() => [...new Set(games.map(item => item.console))], []);
   const selectedConsole = settings.mode === "auto" && game?.console
@@ -94,17 +159,16 @@ export default function ChromaScene() {
       <div className="game-meta">
         <div className="info-kicker">LE JEU DU MOMENT</div>
         <h1>{game?.title || "EN ATTENTE DU PROCHAIN PICK"}</h1>
-        <div className="console-name">
-          {game ? <>
-            {game.maker}  /  {game.console}
-            {game.releaseYear && <span className="scene-release-year">  /  {game.releaseYear}</span>}
-          </> : "LANCE UN TIRAGE SUR NOSTAL’PICK"}
-        </div>
+        <div className="console-name">{game ? `${game.maker}  /  ${game.console}` : "LANCE UN TIRAGE SUR NOSTAL’PICK"}</div>
       </div>
       <div className="rating-block">
         <div className="info-kicker">NOTE DU CHAT</div>
-        <div className="rating-value">— <small>/ 20</small></div>
-        <div className="rating-caption">NOTE COMMUNAUTAIRE</div>
+        <div className="rating-value">{averageRating === null ? "—" : averageRating.toFixed(1).replace(".", ",")} <small>/ 20</small></div>
+        <div className="rating-caption">
+          {gameRatings.length
+            ? `${gameRatings.length} VOTANT${gameRatings.length > 1 ? "S" : ""} · DERNIÈRE NOTE PAR VIEWER`
+            : "EN ATTENTE DES NOTES"} 
+        </div>
       </div>
     </section>
 
