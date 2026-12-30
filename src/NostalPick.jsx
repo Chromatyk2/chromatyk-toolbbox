@@ -205,8 +205,9 @@ export default function App() {
         </div>
         <div className="result-caption">
           {revealed && result ? <>
-            <span className="result-console">{result.maker} · {result.console}{result.releaseYear ? ` · ${result.releaseYear}` : ""}</span>
+            <span className="result-console">{result.maker} · {result.console}</span>
             <h2>{result.title}</h2>
+            {result.releaseYear && <span className="result-year">SORTIE : {result.releaseYear}</span>}
             <p>Le hasard a choisi. À toi de jouer !</p>
           </> : <p>{phase === "shaking" ? "Quelque chose remue à l'intérieur…" : phase === "opening" ? "Le coffre révèle son secret !" : "Quel jeu culte vas-tu découvrir ?"}</p>}
         </div>
@@ -252,7 +253,8 @@ export default function App() {
                 <div className="archive-cover"><img src={game.cover} alt="" onError={event => { event.currentTarget.style.visibility = "hidden"; }} /></div>
                 <div className="archive-details">
                   <strong>{game.title}</strong>
-                  <span>{game.maker} · {game.console}{game.releaseYear ? ` · ${game.releaseYear}` : ""}</span>
+                  <span>{game.maker} · {game.console}</span>
+                  {game.releaseYear && <span className="archive-year">SORTIE : {game.releaseYear}</span>}
                   <time>{game.drawnAt ? new Date(game.drawnAt).toLocaleString("fr-FR", {day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"}) : "Date indisponible (ancien tirage)"}</time>
                 </div>
               </article>

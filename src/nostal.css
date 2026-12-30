@@ -100,3 +100,6 @@ button{font:inherit}
 .dashboard-toggle{display:flex;align-items:center;gap:9px;padding:13px 15px;border:1px solid #23e6c477;background:linear-gradient(110deg,#100b20f2,#091a20f2);color:#eafdf9;text-decoration:none;font:10px "DM Mono";letter-spacing:.12em;box-shadow:0 0 22px #00f5d01c;backdrop-filter:blur(12px);transition:transform .18s,border-color .18s,box-shadow .18s}
 .dashboard-toggle span{font-size:19px;line-height:1;color:#67ffe2}
 .dashboard-toggle:hover{transform:translateY(-3px);border-color:#67ffe2;box-shadow:0 0 26px #00f5d044}
+
+.result-year{display:inline-block;margin-top:7px;padding:5px 10px;border:1px solid #67ffe277;background:#071b21cc;color:#67ffe2;font:11px "DM Mono";letter-spacing:.14em;text-shadow:0 0 12px #00f5d055}
+.archive-details .archive-year{display:inline-block;align-self:flex-start;margin-top:1px;padding:3px 6px;border:1px solid #67ffe255;color:#67ffe2;font:8px "DM Mono";letter-spacing:.1em}
