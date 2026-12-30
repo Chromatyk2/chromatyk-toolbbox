@@ -1,0 +1,771 @@
+﻿ID;Jeu;Console;Année proposée;Statut;Référence Wikidata / détails
+g0001;Super Mario Bros. 3;NES;1988;Déjà renseignée;
+g0002;The Legend of Zelda;NES;1986;Déjà renseignée;
+g0003;Super Mario Bros.;NES;1985;Déjà renseignée;
+g0004;Mega Man 2;NES;1988;Déjà renseignée;
+g0005;Metroid;NES;1986;Déjà renseignée;
+g0006;Castlevania III: Dracula's Curse;NES;1989;Déjà renseignée;
+g0007;Kirby's Adventure;NES;1993;Déjà renseignée;
+g0008;DuckTales;NES;1989;Déjà renseignée;
+g0009;Punch-Out!!;NES;1987;Déjà renseignée;
+g0010;Ninja Gaiden;NES;1988;Déjà renseignée;
+g0011;Contra / Probotector;NES;1987;Déjà renseignée;
+g0012;Super Mario Bros. 2;NES;1988;Déjà renseignée;
+g0013;Zelda II: The Adventure of Link;NES;1987;Déjà renseignée;
+g0014;Castlevania;NES;1986;Déjà renseignée;
+g0015;Final Fantasy;NES;1987;Déjà renseignée;
+g0016;Dragon Quest / Dragon Warrior;NES;1986;Déjà renseignée;
+g0017;Tetris;NES;1984;Déjà renseignée;
+g0018;Dr. Mario;NES;1990;Déjà renseignée;
+g0019;Mega Man 3;NES;1990;Déjà renseignée;
+g0020;Mega Man 4;NES;1991;Déjà renseignée;
+g0021;River City Ransom;NES;1989;Déjà renseignée;
+g0022;Double Dragon II: The Revenge;NES;1988;Déjà renseignée;
+g0023;Blaster Master;NES;1988;Déjà renseignée;
+g0024;Bionic Commando;NES;1988;Déjà renseignée;
+g0025;Batman: The Video Game;NES;1989;Déjà renseignée;
+g0026;Teenage Mutant Ninja Turtles II: The Arcade Game;NES;1990;Déjà renseignée;
+g0027;Teenage Mutant Ninja Turtles III: The Manhattan Project;NES;1991;Déjà renseignée;
+g0028;Battletoads;NES;1991;Déjà renseignée;
+g0029;Chip 'n Dale: Rescue Rangers;NES;1990;Déjà renseignée;
+g0030;Little Nemo: The Dream Master;NES;1990;Déjà renseignée;
+g0031;The Goonies II;NES;1987;Déjà renseignée;
+g0032;Bucky O’Hare;NES;1992;Déjà renseignée;
+g0033;Shadow of the Ninja;NES;1989;Déjà renseignée;
+g0034;Gargoyle's Quest II;NES;1992;Déjà renseignée;
+g0035;Crystalis;NES;1990;Déjà renseignée;
+g0036;Kid Icarus;NES;1986;Déjà renseignée;
+g0037;Excitebike;NES;1984;Déjà renseignée;
+g0038;RC Pro-Am;NES;1987;Déjà renseignée;
+g0039;Micro Machines;NES;1991;Déjà renseignée;
+g0040;Ice Climber;NES;1985;Déjà renseignée;
+g0041;Bubble Bobble;NES;1986;Déjà renseignée;
+g0042;Bomberman II;NES;1991;Déjà renseignée;
+g0043;Lode Runner;NES;1983;Déjà renseignée;
+g0044;Solomon's Key;NES;1986;Déjà renseignée;
+g0045;Puyo Puyo;NES;1991;Déjà renseignée;
+g0046;Pro Wrestling;NES;1986;Déjà renseignée;
+g0047;Goal!;NES;1989;Déjà renseignée;
+g0048;Track & Field II;NES;1988;Déjà renseignée;
+g0049;Gradius;NES;1985;Déjà renseignée;
+g0050;Life Force / Salamander;NES;1986;Déjà renseignée;
+g0051;Super Mario World;SNES;1990;Déjà renseignée;
+g0052;The Legend of Zelda: A Link to the Past;SNES;1991;Déjà renseignée;
+g0053;Super Metroid;SNES;1994;Déjà renseignée;
+g0054;Chrono Trigger;SNES;1995;Déjà renseignée;
+g0055;Super Mario World 2: Yoshi's Island;SNES;1995;Déjà renseignée;
+g0056;Donkey Kong Country;SNES;1994;Déjà renseignée;
+g0057;Donkey Kong Country 2: Diddy's Kong Quest;SNES;1995;Déjà renseignée;
+g0058;Final Fantasy VI;SNES;1994;Déjà renseignée;
+g0059;Super Mario RPG: Legend of the Seven Stars;SNES;1996;Déjà renseignée;
+g0060;Street Fighter II Turbo: Hyper Fighting;SNES;1992;Déjà renseignée;
+g0061;Secret of Mana;SNES;;Ambigu — plusieurs jeux Wikidata;Secret of Mana: 1993 | Secret of Mana: 2018
+g0062;EarthBound;SNES;;Non trouvé dans Wikidata;
+g0063;Mega Man X;SNES;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1196400
+g0064;Super Mario Kart;SNES;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1061560
+g0065;Super Castlevania IV;SNES;;Non trouvé dans Wikidata;
+g0066;Contra III: The Alien Wars;SNES;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1368099
+g0067;Teenage Mutant Ninja Turtles IV: Turtles in Time;SNES;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q108219422
+g0068;F-Zero;SNES;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1198491
+g0069;Star Fox;SNES;;Ambigu — plusieurs jeux Wikidata;Star Fox: 1993 | Star Fox: 1983
+g0070;Kirby Super Star;SNES;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1871848
+g0071;Super Punch-Out!!;SNES;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2002093
+g0072;Super Mario All-Stars;SNES;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1058903
+g0073;ActRaiser;SNES;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q343033
+g0074;Illusion of Time (Illusion of Gaia);SNES;;Non trouvé dans Wikidata;
+g0075;Terranigma;SNES;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1197149
+g0076;Lufia II: Rise of the Sinistrals;SNES;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q6143748
+g0077;Secret of Evermore;SNES;;Non trouvé dans Wikidata;
+g0078;Breath of Fire II;SNES;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2414743
+g0079;Final Fantasy IV;SNES;;Ambigu — plusieurs jeux Wikidata;Final Fantasy IV: 2021 | Final Fantasy IV: 2007 | Final Fantasy IV: 1991
+g0080;Final Fantasy V;SNES;;Ambigu — plusieurs jeux Wikidata;Final Fantasy V: 2021 | Final Fantasy V: 1992
+g0081;Dragon Quest V: Hand of the Heavenly Bride;SNES;;Non trouvé dans Wikidata;
+g0082;Tales of Phantasia;SNES;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1191215
+g0083;Seiken Densetsu 3 (Trials of Mana);SNES;;Non trouvé dans Wikidata;
+g0084;Phantasy Star IV;SNES;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q626822
+g0085;The Legend of the Mystical Ninja;SNES;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q4707360
+g0086;Sunset Riders;SNES;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q941354
+g0087;Zombies Ate My Neighbors;SNES;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q219804
+g0088;Goof Troop;SNES;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2553382
+g0089;Disney's Aladdin;SNES;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q16557363
+g0090;The Lion King;SNES;;Non trouvé dans Wikidata;
+g0091;Mickey Mania;SNES;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q748579
+g0092;Pocky & Rocky;SNES;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2052338
+g0093;Pocky & Rocky 2;SNES;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7206480
+g0094;Wild Guns;SNES;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q682463
+g0095;Killer Instinct;SNES;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q973459
+g0096;Mortal Kombat II;SNES;;Non trouvé dans Wikidata;
+g0097;NBA Jam Tournament Edition;SNES;;Non trouvé dans Wikidata;
+g0098;Super Bomberman;SNES;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2702756
+g0099;Tetris Attack;SNES;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2316943
+g0100;Harvest Moon;SNES;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7146181
+g0101;Pokémon Émeraude;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2045645
+g0102;Pokémon Rouge Feu / Vert Feuille;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q26910876
+g0103;Pokémon Rubis / Saphir;Game Boy Advance;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q26903145
+g0104;The Legend of Zelda: The Minish Cap;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q474798
+g0105;Metroid: Zero Mission;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2012171
+g0106;Metroid Fusion;Game Boy Advance;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2478949
+g0107;Golden Sun;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1545555
+g0108;Golden Sun: The Lost Age;Game Boy Advance;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2342264
+g0109;Castlevania: Aria of Sorrow;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2291309
+g0110;Castlevania: Circle of the Moon;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2562228
+g0111;Castlevania: Harmony of Dissonance;Game Boy Advance;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2698085
+g0112;Fire Emblem;Game Boy Advance;;Non trouvé dans Wikidata;
+g0113;Fire Emblem: The Sacred Stones;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q150169
+g0114;Advance Wars;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q953229
+g0115;Advance Wars 2;Game Boy Advance;;Non trouvé dans Wikidata;
+g0116;Mario & Luigi: Superstar Saga;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1797550
+g0117;Mario Kart: Super Circuit;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2068675
+g0118;Super Mario Advance 4: Super Mario Bros. 3;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1886919
+g0119;Yoshi's Island: Super Mario Advance 3;Game Boy Advance;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q9383518
+g0120;The Legend of Zelda: A Link to the Past & Four Swords;Game Boy Advance;;Non trouvé dans Wikidata;
+g0121;Final Fantasy VI Advance;Game Boy Advance;;Non trouvé dans Wikidata;
+g0122;Final Fantasy Tactics Advance;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1072868
+g0123;Tactics Ogre: The Knight of Lodis;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2734887
+g0124;Pokémon Donjon Mystère: Équipe de Secours Rouge;Game Boy Advance;;Non trouvé dans Wikidata;
+g0125;Pokémon Pinball: Rubis & Saphir;Game Boy Advance;;Non trouvé dans Wikidata;
+g0126;Mario vs. Donkey Kong;Game Boy Advance;;Non trouvé dans Wikidata;
+g0127;Wario Land 4;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2357489
+g0128;WarioWare, Inc.;Game Boy Advance;;Non trouvé dans Wikidata;
+g0129;WarioWare: Twisted!;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1368157
+g0130;Kirby & The Amazing Mirror;Game Boy Advance;;Non trouvé dans Wikidata;
+g0131;Kirby: Nightmare in Dream Land;Game Boy Advance;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3057552
+g0132;Klonoa: Empire of Dreams;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q868057
+g0133;Astro Boy: Omega Factor;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q751268
+g0134;Advance Guardian Heroes;Game Boy Advance;;Non trouvé dans Wikidata;
+g0135;Ninja Five-O;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7038903
+g0136;Gunstar Super Heroes;Game Boy Advance;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3120896
+g0137;Mega Man Zero;Game Boy Advance;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2484133
+g0138;Mega Man Zero 2;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2712856
+g0139;Mega Man Zero 3;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3042524
+g0140;Sonic Advance;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2081510
+g0141;Sonic Advance 2;Game Boy Advance;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2748684
+g0142;Sonic Advance 3;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q765425
+g0143;F-Zero: Maximum Velocity;Game Boy Advance;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q953869
+g0144;F-Zero: GP Legend;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5219604
+g0145;Tony Hawk's Pro Skater 2;Game Boy Advance;;Ambigu — plusieurs jeux Wikidata;Tony Hawk's Pro Skater 2: 2001 | Tony Hawk's Pro Skater 2: 2000
+g0146;Mario Golf: Advance Tour;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2086466
+g0147;Mario Tennis: Power Tour;Game Boy Advance;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2150454
+g0148;Harvest Moon: Friends of Mineral Town;Game Boy Advance;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1313985
+g0149;Dragon Ball Z: Supersonic Warriors;Game Boy Advance;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q731919
+g0150;Mother 3;Game Boy Advance;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2383167
+g0151;Pokémon HeartGold / SoulSilver;Nintendo DS;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q50277131
+g0152;Pokémon Platine;Nintendo DS;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1154227
+g0153;Pokémon Noir / Blanc;Nintendo DS;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q16683542
+g0154;Pokémon Noir 2 / Blanc 2;Nintendo DS;2012;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q11294161
+g0155;Pokémon Diamant / Perle;Nintendo DS;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q49041618
+g0156;The Legend of Zelda: Phantom Hourglass;Nintendo DS;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q657710
+g0157;The Legend of Zelda: Spirit Tracks;Nintendo DS;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q868545
+g0158;Chrono Trigger;Nintendo DS;1995;Déjà renseignée;
+g0159;Castlevania: Dawn of Sorrow;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2287853
+g0160;Castlevania: Portrait of Ruin;Nintendo DS;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2287900
+g0161;Castlevania: Order of Ecclesia;Nintendo DS;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2452886
+g0162;The World Ends with You;Nintendo DS;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1416303
+g0163;Professor Layton and the Curious Village;Nintendo DS;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1195476
+g0164;Professor Layton and the Diabolical Box;Nintendo DS;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1193816
+g0165;Professor Layton and the Unwound Future;Nintendo DS;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q225861
+g0166;Phoenix Wright: Ace Attorney;Nintendo DS;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1322480
+g0167;Apollo Justice: Ace Attorney;Nintendo DS;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2287871
+g0168;Ghost Trick: Phantom Detective;Nintendo DS;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2629796
+g0169;Animal Crossing: Wild World;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q877501
+g0170;Mario Party DS;Nintendo DS;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q509177
+g0171;Pokémon Donjon Mystère: Explorateurs du Temps / Ombre;Nintendo DS;;Non trouvé dans Wikidata;
+g0172;Pokémon Ranger;Nintendo DS;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1330234
+g0173;Pokémon Ranger: Nuit sur Almia;Nintendo DS;;Non trouvé dans Wikidata;
+g0174;Pokémon Conquest;Nintendo DS;2012;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1141794
+g0175;Pokémon Dash;Nintendo DS;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1191912
+g0176;Mario & Luigi: Partners in Time;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1797666
+g0177;Mario & Luigi: Bowser's Inside Story;Nintendo DS;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2079919
+g0178;New Super Mario Bros.;Nintendo DS;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q301555
+g0179;Super Mario 64 DS;Nintendo DS;;Non trouvé dans Wikidata;
+g0180;Mario Kart DS;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q858564
+g0181;WarioWare: Touched!;Nintendo DS;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1154907
+g0182;Kirby: Super Star Ultra;Nintendo DS;;Non trouvé dans Wikidata;
+g0183;Kirby: Canvas Curse;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2385982
+g0184;Kirby Mass Attack;Nintendo DS;2011;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2619376
+g0185;Sonic Rush;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1863895
+g0186;Sonic Rush Adventure;Nintendo DS;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2444897
+g0187;Dragon Quest IX;Nintendo DS;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2221461
+g0188;Dragon Quest V;Nintendo DS;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2309271
+g0189;Final Fantasy IV;Nintendo DS;;Ambigu — plusieurs jeux Wikidata;Final Fantasy IV: 2021 | Final Fantasy IV: 2007 | Final Fantasy IV: 1991
+g0190;Final Fantasy Tactics A2;Nintendo DS;;Non trouvé dans Wikidata;
+g0191;Radiant Historia;Nintendo DS;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q845162
+g0192;Shin Megami Tensei: Devil Survivor;Nintendo DS;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q945187
+g0193;Advance Wars: Dual Strike;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2340376
+g0194;Advance Wars: Days of Ruin;Nintendo DS;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2734928
+g0195;Elite Beat Agents;Nintendo DS;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1196429
+g0196;Nintendogs;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q864389
+g0197;Hotel Dusk: Room 215;Nintendo DS;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1330228
+g0198;Another Code: Two Memories;Nintendo DS;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q567957
+g0199;GTA: Chinatown Wars;Nintendo DS;;Non trouvé dans Wikidata;
+g0200;Aliens: Infestation;Nintendo DS;2011;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2836855
+g0201;The Legend of Zelda: The Wind Waker;GameCube;;Non trouvé dans Wikidata;
+g0202;The Legend of Zelda: Twilight Princess;GameCube;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q735613
+g0203;Metroid Prime;GameCube;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1765733
+g0204;Super Smash Bros. Melee;GameCube;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1052131
+g0205;Resident Evil 4;GameCube;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q275950
+g0206;Paper Mario: La Porte Millénaire;GameCube;;Non trouvé dans Wikidata;
+g0207;Super Mario Sunshine;GameCube;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q639955
+g0208;Mario Kart: Double Dash!!;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5721431
+g0209;F-Zero GX;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1940315
+g0210;Pokémon Colosseum;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2291002
+g0211;Pokémon XD: Le Souffle des Ténèbres;GameCube;;Non trouvé dans Wikidata;
+g0212;Metroid Prime 2: Echoes;GameCube;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2089035
+g0213;Fire Emblem: Path of Radiance;GameCube;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2463814
+g0214;Tales of Symphonia;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q496526
+g0215;Baten Kaitos;GameCube;;Non trouvé dans Wikidata;
+g0216;Baten Kaitos Origins;GameCube;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2704499
+g0217;Skies of Arcadia Legends;GameCube;;Non trouvé dans Wikidata;
+g0218;Star Wars Rogue Squadron II;GameCube;;Non trouvé dans Wikidata;
+g0219;Star Wars Rogue Squadron III;GameCube;;Non trouvé dans Wikidata;
+g0220;Viewtiful Joe;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1886410
+g0221;Donkey Kong Jungle Beat;GameCube;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q936413
+g0222;Donkey Konga;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q593946
+g0223;Mario Party 4;GameCube;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1205293
+g0224;Mario Party 6;GameCube;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1211015
+g0225;Mario Golf: Toadstool Tour;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2746192
+g0226;Luigi's Mansion;GameCube;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q984029
+g0227;Pikmin;GameCube;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1198484
+g0228;Pikmin 2;GameCube;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1196801
+g0229;Animal Crossing;GameCube;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5345827
+g0230;Eternal Darkness: Sanity’s Requiem;GameCube;;Non trouvé dans Wikidata;
+g0231;Mario Party 5;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1206280
+g0232;Viewtiful Joe 2;GameCube;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3283546
+g0233;Killer7;GameCube;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q310003
+g0234;Beyond Good & Evil;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q794367
+g0235;Prince of Persia: The Sands of Time;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q99309488
+g0236;Prince of Persia: Warrior Within;GameCube;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q743155
+g0237;SoulCalibur II;GameCube;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2067832
+g0238;Super Monkey Ball;GameCube;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q289882
+g0239;Super Monkey Ball 2;GameCube;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3504240
+g0240;TimeSplitters 2;GameCube;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q282008
+g0241;TimeSplitters: Future Perfect;GameCube;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2528180
+g0242;XIII;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1154327
+g0243;SSX 3;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3460038
+g0244;Tony Hawk's Underground;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2334495
+g0245;NBA Street Vol. 2;GameCube;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3284320
+g0246;Metal Gear Solid: The Twin Snakes;GameCube;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2480047
+g0247;Resident Evil (Remake);GameCube;;Non trouvé dans Wikidata;
+g0248;Resident Evil Zero;GameCube;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1056069
+g0249;Ikaruga;GameCube;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1658068
+g0250;Chibi-Robo!;GameCube;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2556701
+g0251;Pokémon Rouge / Bleu;Game Boy;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q25536523
+g0252;Tetris;Game Boy;1984;Déjà renseignée;
+g0253;The Legend of Zelda: Link's Awakening;Game Boy;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1060323
+g0254;Super Mario Land 2: 6 Golden Coins;Game Boy;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q596392
+g0255;Kirby's Dream Land;Game Boy;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1154044
+g0256;Donkey Kong (1994);Game Boy;;Non trouvé dans Wikidata;
+g0257;Wario Land: Super Mario Land 3;Game Boy;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1634866
+g0258;Metroid II: Return of Samus;Game Boy;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2471454
+g0259;Dr. Mario;Game Boy;1990;Déjà renseignée;
+g0260;Pokémon Jaune;Game Boy;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1988120
+g0261;Pokémon Or / Argent;Game Boy Color;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q25991446
+g0262;Pokémon Cristal;Game Boy Color;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2351827
+g0263;The Legend of Zelda: Oracle of Seasons;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q6341335
+g0264;The Legend of Zelda: Oracle of Ages;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2078596
+g0265;Super Mario Bros. Deluxe;Game Boy Color;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2451909
+g0266;Wario Land 3;Game Boy Color;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2135136
+g0267;Mario Tennis;Game Boy Color;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q14906476
+g0268;Dragon Warrior III;Game Boy Color;;Non trouvé dans Wikidata;
+g0269;Shantae;Game Boy Color;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7489029
+g0270;Pokémon Pinball;Game Boy Color;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2029195
+g0271;Super Mario 64;Nintendo 64;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q216995
+g0272;The Legend of Zelda: Ocarina of Time;Nintendo 64;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q213911
+g0273;Mario Kart 64;Nintendo 64;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1046604
+g0274;GoldenEye 007;Nintendo 64;;Ambigu — plusieurs jeux Wikidata;GoldenEye 007: 2010 | GoldenEye 007: 2010
+g0275;The Legend of Zelda: Majora's Mask;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q732943
+g0276;Super Smash Bros.;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q870981
+g0277;Banjo-Kazooie;Nintendo 64;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q129000
+g0278;Donkey Kong 64;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q774773
+g0279;Pokémon Stadium;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2034425
+g0280;Star Fox 64;Nintendo 64;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1141963
+g0281;Alex Kidd in Miracle World;Master System;1986;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1354273
+g0282;Wonder Boy III: The Dragon's Trap;Master System;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q627021
+g0283;Sonic the Hedgehog;Master System;;Ambigu — plusieurs jeux Wikidata;Sonic the Hedgehog: 2006 | Sonic the Hedgehog: 2008 | Sonic the Hedgehog: 1991 | Sonic the Hedgehog: 1991
+g0284;Phantasy Star;Master System;1987;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2361509
+g0285;Shinobi;Master System;;Ambigu — plusieurs jeux Wikidata;Shinobi: 2002 | Shinobi: 1987 | Shinobi: 1991 | Shinobi: 2011
+g0286;Wonder Boy in Monster Land;Master System;1987;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q864340
+g0287;R-Type;Master System;1987;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q55673
+g0288;Out Run;Master System;1986;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1142287
+g0289;Fantasy Zone;Master System;;Ambigu — plusieurs jeux Wikidata;Fantasy Zone: 1986 | Fantasy Zone: 1991
+g0290;Golden Axe Warrior;Master System;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3110022
+g0291;Sonic the Hedgehog 2;Mega Drive / Genesis;;Ambigu — plusieurs jeux Wikidata;Sonic the Hedgehog 2: 1992 | Sonic the Hedgehog 2: 1992
+g0292;Sonic 3 & Knuckles;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q10373364
+g0293;Streets of Rage 2;Mega Drive / Genesis;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2569030
+g0294;Shinobi III: Return of the Ninja Master;Mega Drive / Genesis;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2638825
+g0295;Gunstar Heroes;Mega Drive / Genesis;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1069752
+g0296;Phantasy Star IV;Mega Drive / Genesis;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q626822
+g0297;Disney's Aladdin;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q16557363
+g0298;Earthworm Jim;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q727139
+g0299;Golden Axe;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0300;Mortal Kombat II;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0301;Sonic the Hedgehog 2;Game Gear;;Ambigu — plusieurs jeux Wikidata;Sonic the Hedgehog 2: 1992 | Sonic the Hedgehog 2: 1992
+g0302;Sonic Chaos;Game Gear;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q151531
+g0303;Shining Force: The Sword of Hajya;Game Gear;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2074302
+g0304;Columns;Game Gear;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1112940
+g0305;The GG Shinobi;Game Gear;;Non trouvé dans Wikidata;
+g0306;Mortal Kombat;Game Gear;;Ambigu — plusieurs jeux Wikidata;Mortal Kombat: 1992 | Mortal Kombat: 2011
+g0307;Streets of Rage;Game Gear;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1143285
+g0308;Ristar;Game Gear;;Ambigu — plusieurs jeux Wikidata;Ristar: 1995 | Ristar: 1995
+g0309;Ninja Gaiden;Game Gear;1988;Déjà renseignée;
+g0310;Ax Battler: A Legend of Golden Axe;Game Gear;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q4830172
+g0311;Sega Rally Championship;Saturn;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1754927
+g0312;Virtua Fighter 2;Saturn;;Ambigu — plusieurs jeux Wikidata;Virtua Fighter 2: 1995 | Virtua Fighter 2: 1996
+g0313;Nights into Dreams...;Saturn;;Non trouvé dans Wikidata;
+g0314;Panzer Dragoon Saga;Saturn;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q81777
+g0315;Guardian Heroes;Saturn;;Non trouvé dans Wikidata;
+g0316;Dragon Force;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3038744
+g0317;Virtua Cop 2;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1752079
+g0318;Street Fighter Alpha 2;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2422795
+g0319;Fighters Megamix;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5447855
+g0320;Sonic Jam;Saturn;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q672172
+g0321;Sonic Adventure 2;Dreamcast;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1070984
+g0322;Shenmue;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q654354
+g0323;Soulcalibur;Dreamcast;;Non trouvé dans Wikidata;
+g0324;Crazy Taxi;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1139272
+g0325;Jet Set Radio;Dreamcast;;Non trouvé dans Wikidata;
+g0326;Marvel vs. Capcom 2;Dreamcast;;Non trouvé dans Wikidata;
+g0327;Skies of Arcadia;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2292272
+g0328;Resident Evil: Code Veronica;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1050284
+g0329;Power Stone 2;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2402777
+g0330;Phantasy Star Online;Dreamcast;;Non trouvé dans Wikidata;
+g0331;Final Fantasy VII;PlayStation;;Ambigu — plusieurs jeux Wikidata;Final Fantasy VII: 1997 | Final Fantasy VII: 2005
+g0332;Metal Gear Solid;PlayStation;;Ambigu — plusieurs jeux Wikidata;Metal Gear Solid: 2000 | Metal Gear Solid: 1998
+g0333;Gran Turismo 2;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q980535
+g0334;Crash Bandicoot 3: Warped;PlayStation;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q840308
+g0335;Tekken 3;PlayStation;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1062106
+g0336;Resident Evil 2;PlayStation;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q733992
+g0337;Tomb Raider;PlayStation;2013;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1757876
+g0338;Castlevania: Symphony of the Night;PlayStation;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2007022
+g0339;Tony Hawk's Pro Skater 2;PlayStation;;Ambigu — plusieurs jeux Wikidata;Tony Hawk's Pro Skater 2: 2001 | Tony Hawk's Pro Skater 2: 2000
+g0340;Spyro the Dragon;PlayStation;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q858391
+g0341;Grand Theft Auto: San Andreas;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q83265
+g0342;God of War II;PlayStation 2;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2252689
+g0343;Shadow of the Colossus;PlayStation 2;;Ambigu — plusieurs jeux Wikidata;Shadow of the Colossus: 2018 | Shadow of the Colossus: 2005
+g0344;Metal Gear Solid 3: Snake Eater;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q247935
+g0345;Gran Turismo 4;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q845695
+g0346;Final Fantasy X;PlayStation 2;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q223381
+g0347;Kingdom Hearts;PlayStation 2;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q225912
+g0348;Resident Evil 4;PlayStation 2;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q275950
+g0349;Jak and Daxter: The Precursor Legacy;PlayStation 2;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1784103
+g0350;Tekken 5;PlayStation 2;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1052488
+g0351;God of War: Chains of Olympus;PSP;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1341921
+g0352;Grand Theft Auto: Liberty City Stories;PSP;;Non trouvé dans Wikidata;
+g0353;Monster Hunter Freedom Unite;PSP;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q378928
+g0354;Crisis Core: Final Fantasy VII;PSP;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q833139
+g0355;Daxter;PSP;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2089087
+g0356;Tekken 6;PSP;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q869960
+g0357;Patapon 2;PSP;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2671323
+g0358;Gran Turismo;PSP;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1152420
+g0359;Lumines;PSP;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1069373
+g0360;Metal Gear Solid: Peace Walker;PSP;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2005935
+g0361;Pokémon Trading Card Game;Game Boy;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2560049
+g0362;The Final Fantasy Legend;Game Boy;1989;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q643018
+g0363;Final Fantasy Adventure;Game Boy;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2333557
+g0364;Kirby's Dream Land 2;Game Boy;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2273753
+g0365;Balloon Kid;Game Boy;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2881381
+g0366;Alleyway;Game Boy;1989;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2601198
+g0367;Qix;Game Boy;1981;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1953575
+g0368;Gargoyle's Quest;Game Boy;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q971188
+g0369;Harvest Moon GB;Game Boy;2012;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2758069
+g0370;Mole Mania;Game Boy;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q6141895
+g0371;Dragon Warrior Monsters 2;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3038754
+g0372;Harvest Moon 3 GBC;Game Boy Color;;Non trouvé dans Wikidata;
+g0373;Mario Golf;Game Boy Color;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q18087995
+g0374;Pokémon Trading Card Game 2;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q18279981
+g0375;Metal Gear: Ghost Babel;Game Boy Color;;Non trouvé dans Wikidata;
+g0376;Toki Tori;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q914334
+g0377;Survival Kids;Game Boy Color;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3284150
+g0378;Legend of the River King 2;Game Boy Color;;Non trouvé dans Wikidata;
+g0379;Tetris DX;Game Boy Color;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2745604
+g0380;Dragon Warrior Monsters;Game Boy Color;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2351151
+g0381;Perfect Dark;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1408723
+g0382;Wave Race 64;Nintendo 64;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3142278
+g0383;Diddy Kong Racing;Nintendo 64;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q545072
+g0384;Mario Party 2;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1205676
+g0385;Mario Tennis;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2397985
+g0386;Pokémon Snap;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1705294
+g0387;1080° Snowboarding;Nintendo 64;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q168615
+g0388;Conker's Bad Fur Day;Nintendo 64;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q841712
+g0389;F-Zero X;Nintendo 64;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2609497
+g0390;Star Wars: Rogue Squadron;Nintendo 64;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q54297
+g0391;Space Harrier;Master System;1985;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1707792
+g0392;Wonder Boy;Master System;1986;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q780496
+g0393;Bubble Bobble;Master System;1986;Déjà renseignée;
+g0394;Double Dragon;Master System;;Ambigu — plusieurs jeux Wikidata;Double Dragon: 1995 | Double Dragon: 1987
+g0395;Asterix;Master System;;Ambigu — plusieurs jeux Wikidata;Asterix: 1993 | Asterix: 1991 | Asterix: 1992 | Asterix: 1983
+g0396;The Lucky Dime Caper;Master System;;Non trouvé dans Wikidata;
+g0397;Castle of Illusion;Master System;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q379017
+g0398;Land of Illusion;Master System;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3217028
+g0399;Ghouls 'n Ghosts;Master System;1988;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1315653
+g0400;Road Rash;Master System;;Ambigu — plusieurs jeux Wikidata;Road Rash: 1991 | Road Rash: 1994
+g0401;Sonic the Hedgehog 3;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q856562
+g0402;Shining Force II;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0403;Comix Zone;Mega Drive / Genesis;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1114985
+g0404;ToeJam & Earl;Mega Drive / Genesis;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3107412
+g0405;Phantasy Star II;Mega Drive / Genesis;1989;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q721001
+g0406;Road Rash II;Mega Drive / Genesis;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2713256
+g0407;Mickey Mania;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q748579
+g0408;Ristar;Mega Drive / Genesis;;Ambigu — plusieurs jeux Wikidata;Ristar: 1995 | Ristar: 1995
+g0409;Thunder Force IV;Mega Drive / Genesis;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q912708
+g0410;The Revenge of Shinobi;Mega Drive / Genesis;;Ambigu — plusieurs jeux Wikidata;The Revenge of Shinobi: 2002 | The Revenge of Shinobi: 1989
+g0411;Columns III;Game Gear;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5985049
+g0412;Defenders of Oasis;Game Gear;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q4026850
+g0413;GG Aleste;Game Gear;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q60825384
+g0414;Mickey Mouse: Castle of Illusion;Game Gear;;Non trouvé dans Wikidata;
+g0415;Mickey's Ultimate Challenge;Game Gear;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3021810
+g0416;Puyo Puyo;Game Gear;1991;Déjà renseignée;
+g0417;Streets of Rage 2;Game Gear;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2569030
+g0418;The Lion King;Game Gear;;Non trouvé dans Wikidata;
+g0419;Wonder Boy: The Dragon's Trap;Game Gear;2017;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q28430941
+g0420;Woody Pop;Game Gear;1987;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q8033694
+g0421;Radiant Silvergun;Saturn;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3416463
+g0422;Burning Rangers;Saturn;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2713183
+g0423;Sega Touring Car Championship;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7446169
+g0424;Die Hard Arcade;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1213291
+g0425;Daytona USA;Saturn;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1326048
+g0426;The House of the Dead;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q6113095
+g0427;Fighting Vipers;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q4038731
+g0428;Shining the Holy Ark;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2117438
+g0429;Dungeons & Dragons Collection;Saturn;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5315172
+g0430;Albert Odyssey: Legend of Eldean;Saturn;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q578030
+g0431;Ikaruga;Dreamcast;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1658068
+g0432;Rez;Dreamcast;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q693311
+g0433;Sonic Adventure;Dreamcast;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1069059
+g0434;Virtua Tennis 2;Dreamcast;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2631425
+g0435;ChuChu Rocket!;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2565269
+g0436;The Typing of the Dead;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3141916
+g0437;Grandia II;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1457450
+g0438;Ecco the Dolphin: Defender of the Future;Dreamcast;;Non trouvé dans Wikidata;
+g0439;Resident Evil 3: Nemesis;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q739784
+g0440;Dead or Alive 2;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2332733
+g0441;Final Fantasy IX;PlayStation;;Non trouvé dans Wikidata;
+g0442;Final Fantasy VIII;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q245006
+g0443;Gran Turismo;PlayStation;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1152420
+g0444;Resident Evil 3: Nemesis;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q739784
+g0445;Silent Hill;PlayStation;;Ambigu — plusieurs jeux Wikidata;Silent Hill: 2015 | Silent Hill: 1999
+g0446;Dino Crisis;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1226632
+g0447;Wipeout 3;PlayStation;;Ambigu — plusieurs jeux Wikidata;Wipeout 3: 2012 | Wipeout 3: 1999
+g0448;Crash Team Racing;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q834872
+g0449;Vagrant Story;PlayStation;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1536626
+g0450;Suikoden II;PlayStation;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3503174
+g0451;Grand Theft Auto: Vice City;PlayStation 2;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q94671
+g0452;Grand Theft Auto III;PlayStation 2;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q149106
+g0453;Devil May Cry 3: Dante's Awakening;PlayStation 2;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q839794
+g0454;Kingdom Hearts II;PlayStation 2;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q626802
+g0455;Okami;PlayStation 2;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q385184
+g0456;Bully;PlayStation 2;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q822849
+g0457;Ratchet & Clank 3;PlayStation 2;;Non trouvé dans Wikidata;
+g0458; Jak II;PlayStation 2;;Non trouvé dans Wikidata;
+g0459;Burnout 3: Takedown;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2079604
+g0460;Dragon Quest VIII: Journey of the Cursed King;PlayStation 2;;Non trouvé dans Wikidata;
+g0461;Grand Theft Auto: Vice City Stories;PSP;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q94640
+g0462;Dissidia 012 Final Fantasy;PSP;2011;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2530636
+g0463;Persona 3 Portable;PSP;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q63120969
+g0464;LittleBigPlanet;PSP;2009;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q282548
+g0465;Wipeout Pure;PSP;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3009561
+g0466;Final Fantasy Tactics: The War of the Lions;PSP;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1158777
+g0467;Jeanne d'Arc;PSP;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2459400
+g0468;Tekken: Dark Resurrection;PSP;;Non trouvé dans Wikidata;
+g0469;Midnight Club 3: DUB Edition;PSP;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q783839
+g0470;Burnout Legends;PSP;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1872579
+g0471;Pokémon Argent / Or;Game Boy;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q25991443
+g0472;Super Mario Land;Game Boy;1989;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q647249
+g0473;The Legend of Zelda: Link’s Awakening DX;Game Boy;;Non trouvé dans Wikidata;
+g0474;Kirby’s Block Ball;Game Boy;;Non trouvé dans Wikidata;
+g0475;Kirby’s Star Stacker;Game Boy;;Non trouvé dans Wikidata;
+g0476;Donkey Kong Land;Game Boy;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2718657
+g0477;Donkey Kong Land 2;Game Boy;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2733190
+g0478;Donkey Kong Land III;Game Boy;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2569337
+g0479;Wario Land II;Game Boy;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1635462
+g0480;Wario Land 3;Game Boy;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2135136
+g0481;Pokémon Pinball;Game Boy;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2029195
+g0482;Pokémon Puzzle Challenge;Game Boy;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q738725
+g0483;Pokémon Trading Card Game 2;Game Boy;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q18279981
+g0484;The Legend of Zelda: Link’s Awakening;Game Boy;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1060323
+g0485;Gargoyle’s Quest;Game Boy;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q971188
+g0486;Castlevania II: Belmont’s Revenge;Game Boy;;Non trouvé dans Wikidata;
+g0487;Castlevania: The Adventure;Game Boy;;Non trouvé dans Wikidata;
+g0488;Kid Icarus: Of Myths and Monsters;Game Boy;;Non trouvé dans Wikidata;
+g0489;Operation C;Game Boy;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2639874
+g0490;Bionic Commando;Game Boy;1988;Déjà renseignée;
+g0491;Mega Man: Dr. Wily’s Revenge;Game Boy;;Non trouvé dans Wikidata;
+g0492;Mega Man II;Game Boy;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q731612
+g0493;Mega Man III;Game Boy;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2110486
+g0494;Mega Man IV;Game Boy;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q605032
+g0495;Mega Man V;Game Boy;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q10328213
+g0496;DuckTales;Game Boy;1989;Déjà renseignée;
+g0497;For the Frog the Bell Tolls;Game Boy;;Non trouvé dans Wikidata;
+g0498;Navy SEALs;Game Boy;;Non trouvé dans Wikidata;
+g0499;The Sword of Hope II;Game Boy;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7767760
+g0500;Kirby’s Pinball Land;Game Boy;;Non trouvé dans Wikidata;
+g0501;Pokémon Bleu;Game Boy Color;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q25536524
+g0502;The Legend of Zelda: Link’s Awakening DX;Game Boy Color;;Non trouvé dans Wikidata;
+g0503;Pokémon Puzzle Challenge;Game Boy Color;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q738725
+g0504;Pokémon Puzzle League;Game Boy Color;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1109914
+g0505;Dragon Warrior Monsters 2: Cobi’s Journey;Game Boy Color;;Non trouvé dans Wikidata;
+g0506;Dragon Warrior Monsters 2: Tara’s Adventure;Game Boy Color;;Non trouvé dans Wikidata;
+g0507;Wario Land II;Game Boy Color;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1635462
+g0508;Donkey Kong Country;Game Boy Color;1994;Déjà renseignée;
+g0509;Donkey Kong Country 2;Game Boy Color;;Non trouvé dans Wikidata;
+g0510;Donkey Kong Country 3;Game Boy Color;;Non trouvé dans Wikidata;
+g0511;Perfect Dark;Game Boy Color;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3375307
+g0512;Resident Evil Gaiden;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q972268
+g0513;Azure Dreams;Game Boy Color;;Ambigu — plusieurs jeux Wikidata;Azure Dreams: 2000 | Azure Dreams: 1997
+g0514;Cannon Fodder;Game Boy Color;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q254723
+g0515;Tomb Raider: Curse of the Sword;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2706771
+g0516;Bugs Bunny: Crazy Castle 3;Game Boy Color;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q13580398
+g0517;The Smurfs’ Nightmare;Game Boy Color;;Non trouvé dans Wikidata;
+g0518;Hamtaro: Ham-Hams Unite!;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3782923
+g0519;Hamtaro: Ham-Ham Heartbreak;Game Boy Color;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3782924
+g0520;Mr. Driller;Game Boy Color;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3276305
+g0521;Rayman;Game Boy Color;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q13219473
+g0522;Survival Kids 2;Game Boy Color;;Non trouvé dans Wikidata;
+g0523;Crystalis;Game Boy Color;1990;Déjà renseignée;
+g0524;Dragon Quest Monsters;Game Boy Color;;Non trouvé dans Wikidata;
+g0525;Conker’s Pocket Tales;Game Boy Color;;Non trouvé dans Wikidata;
+g0526;Pocket Bomberman;Game Boy Color;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q625278
+g0527;Bomberman Max: Blue Champion;Game Boy Color;;Non trouvé dans Wikidata;
+g0528;Bomberman Max: Red Challenger;Game Boy Color;;Non trouvé dans Wikidata;
+g0529;Wendy: Every Witch Way;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q28127368
+g0530;The Fish Files;Game Boy Color;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q39306034
+g0531;Banjo-Tooie;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q806598
+g0532;Paper Mario;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q149998
+g0533;The Legend of Zelda: Ocarina of Time – Master Quest;Nintendo 64;;Non trouvé dans Wikidata;
+g0534;Mario Party;Nintendo 64;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q6507722
+g0535;Mario Party 3;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q743187
+g0536;Pokémon Stadium 2;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2290930
+g0537;Pokémon Puzzle League;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1109914
+g0538;Kirby 64: The Crystal Shards;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1366980
+g0539;Yoshi’s Story;Nintendo 64;;Non trouvé dans Wikidata;
+g0540;Excitebike 64;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3046150
+g0541;1080° Avalanche;GameCube;;Non trouvé dans Wikidata;
+g0542;WWF No Mercy;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2484974
+g0543;Mario Golf;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1758447
+g0544;Harvest Moon 64;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2702506
+g0545;Mischief Makers;Nintendo 64;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3089600
+g0546;Goemon’s Great Adventure;Nintendo 64;;Non trouvé dans Wikidata;
+g0547;Mystical Ninja Starring Goemon;Nintendo 64;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2562893
+g0548;Blast Corps;Nintendo 64;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q339222
+g0549;Jet Force Gemini;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1688483
+g0550;Turok 2: Seeds of Evil;Nintendo 64;;Ambigu — plusieurs jeux Wikidata;Turok 2: Seeds of Evil: 1998 | Turok 2: Seeds of Evil: 1998
+g0551;Doom 64;Nintendo 64;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1071278
+g0552;Quake II;Nintendo 64;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q737103
+g0553;Resident Evil 2;Nintendo 64;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q733992
+g0554;Star Wars: Episode I Racer;Nintendo 64;;Non trouvé dans Wikidata;
+g0555;Ridge Racer 64;Nintendo 64;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3109941
+g0556;International Superstar Soccer 64;Nintendo 64;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2387749
+g0557;Pilotwings 64;Nintendo 64;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q933524
+g0558;Body Harvest;Nintendo 64;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q890065
+g0559;Beetle Adventure Racing;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q814145
+g0560;Snowboard Kids 2;Nintendo 64;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3281178
+g0561;Sonic the Hedgehog 2;Master System;;Ambigu — plusieurs jeux Wikidata;Sonic the Hedgehog 2: 1992 | Sonic the Hedgehog 2: 1992
+g0562;Sonic Chaos;Master System;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q151531
+g0563;Sonic Blast;Master System;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2445378
+g0564;Wonder Boy in Monster World;Master System;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1584992
+g0565;Wonder Boy III: The Dragon’s Trap;Master System;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q627021
+g0566;Asterix and the Secret Mission;Master System;;Non trouvé dans Wikidata;
+g0567;Asterix and the Great Rescue;Master System;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2442543
+g0568;The Lucky Dime Caper Starring Donald Duck;Master System;;Non trouvé dans Wikidata;
+g0569;Deep Duck Trouble Starring Donald Duck;Master System;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3021129
+g0570;Castle of Illusion Starring Mickey Mouse;Master System;;Ambigu — plusieurs jeux Wikidata;Castle of Illusion Starring Mickey Mouse: 2013 | Castle of Illusion Starring Mickey Mouse: 1990 | Castle of Illusion Starring Mickey Mouse: 1990
+g0571;Land of Illusion Starring Mickey Mouse;Master System;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3217028
+g0572;The Ninja;Master System;2022;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q135015362
+g0573;Kenseiden;Master System;1988;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3284178
+g0574;Power Strike;Master System;1988;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q598908
+g0575;Power Strike II;Master System;;Ambigu — plusieurs jeux Wikidata;Power Strike II: 1993 | Power Strike II: 1993
+g0576;Zillion;Master System;;Ambigu — plusieurs jeux Wikidata;Zillion: 1993 | Zillion: 2010
+g0577;Zillion II: The Tri Formation;Master System;;Non trouvé dans Wikidata;
+g0578;Rastan;Master System;1987;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1158763
+g0579;Psycho Fox;Master System;1989;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3410051
+g0580;Krusty’s Fun House;Master System;;Non trouvé dans Wikidata;
+g0581;Micro Machines;Master System;1991;Déjà renseignée;
+g0582;California Games;Master System;;Non trouvé dans Wikidata;
+g0583;Fantasy Zone II;Master System;;Non trouvé dans Wikidata;
+g0584;Fantasy Zone: The Maze;Master System;;Non trouvé dans Wikidata;
+g0585;Choplifter;Master System;1982;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1076255
+g0586;Enduro Racer;Master System;1986;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5376685
+g0587;Golvellius: Valley of Doom;Master System;;Non trouvé dans Wikidata;
+g0588;Master of Darkness;Master System;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3387150
+g0589;Lemmings;Master System;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3229369
+g0590;Aerial Assault;Master System;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2825577
+g0591;Sonic the Hedgehog;Mega Drive / Genesis;;Ambigu — plusieurs jeux Wikidata;Sonic the Hedgehog: 2006 | Sonic the Hedgehog: 2008 | Sonic the Hedgehog: 1991 | Sonic the Hedgehog: 1991
+g0592;Sonic the Hedgehog  CD;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0593;Sonic 3D: Flickies’ Island;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0594;Sonic Spinball;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0595;Streets of Rage;Mega Drive / Genesis;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1143285
+g0596;Streets of Rage 3;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2785213
+g0597;Shining Force;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0598;Shining in the Darkness;Mega Drive / Genesis;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2628345
+g0599;Landstalker: The Treasures of King Nole;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0600;Beyond Oasis;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1275724
+g0601;Light Crusader;Mega Drive / Genesis;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1979142
+g0602;Dynamite Headdy;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2656891
+g0603;Rocket Knight Adventures;Mega Drive / Genesis;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1382986
+g0604;Castlevania: Bloodlines;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2421926
+g0605;Contra: Hard Corps;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2624299
+g0606;Ecco the Dolphin;Mega Drive / Genesis;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1971610
+g0607;Ecco: The Tides of Time;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1967427
+g0608;Aladdin;Mega Drive / Genesis;;Ambigu — plusieurs jeux Wikidata;Aladdin: 2020 | Aladdin: 1994
+g0609;The Lion King;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0610;World of Illusion Starring Mickey Mouse and Donald Duck;Mega Drive / Genesis;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2740256
+g0611;QuackShot Starring Donald Duck;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0612;Earthworm Jim 2;Mega Drive / Genesis;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q577926
+g0613;Alien Soldier;Mega Drive / Genesis;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1134672
+g0614;Thunder Force III;Mega Drive / Genesis;1990;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1543256
+g0615;Herzog Zwei;Mega Drive / Genesis;1989;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q164067
+g0616;General Chaos;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3100490
+g0617;Micro Machines 2: Turbo Tournament;Mega Drive / Genesis;1994;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3312023
+g0618;M.U.S.H.A.;Mega Drive / Genesis;;Non trouvé dans Wikidata;
+g0619;Splatterhouse 2;Mega Drive / Genesis;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2333479
+g0620;Alien 3;Mega Drive / Genesis;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2836804
+g0621;Sonic the Hedgehog;Game Gear;;Ambigu — plusieurs jeux Wikidata;Sonic the Hedgehog: 2006 | Sonic the Hedgehog: 2008 | Sonic the Hedgehog: 1991 | Sonic the Hedgehog: 1991
+g0622;Sonic the Hedgehog: Triple Trouble;Game Gear;;Non trouvé dans Wikidata;
+g0623;Sonic Blast;Game Gear;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2445378
+g0624;Sonic Drift 2;Game Gear;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2656687
+g0625;Sonic Labyrinth;Game Gear;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2197488
+g0626;Shining Force II: The Sword of Hajya;Game Gear;;Non trouvé dans Wikidata;
+g0627;Shining Force Gaiden: Final Conflict;Game Gear;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3482224
+g0628;The GG Shinobi II;Game Gear;;Non trouvé dans Wikidata;
+g0629;Shinobi;Game Gear;;Ambigu — plusieurs jeux Wikidata;Shinobi: 2002 | Shinobi: 1987 | Shinobi: 1991 | Shinobi: 2011
+g0630;Wonder Boy: The Dragon’s Trap;Game Gear;2017;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q28430941
+g0631;Wonder Boy in Monster World;Game Gear;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1584992
+g0632;Land of Illusion Starring Mickey Mouse;Game Gear;1992;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3217028
+g0633;Castle of Illusion Starring Mickey Mouse;Game Gear;;Ambigu — plusieurs jeux Wikidata;Castle of Illusion Starring Mickey Mouse: 2013 | Castle of Illusion Starring Mickey Mouse: 1990 | Castle of Illusion Starring Mickey Mouse: 1990
+g0634;Deep Duck Trouble Starring Donald Duck;Game Gear;1993;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3021129
+g0635;The Lucky Dime Caper Starring Donald Duck;Game Gear;;Non trouvé dans Wikidata;
+g0636;Dr. Robotnik’s Mean Bean Machine;Game Gear;;Non trouvé dans Wikidata;
+g0637;Mortal Kombat II;Game Gear;;Non trouvé dans Wikidata;
+g0638;Out Run;Game Gear;1986;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1142287
+g0639;Space Harrier;Game Gear;1985;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1707792
+g0640;Fantasy Zone;Game Gear;;Ambigu — plusieurs jeux Wikidata;Fantasy Zone: 1986 | Fantasy Zone: 1991
+g0641;Power Strike II;Game Gear;;Ambigu — plusieurs jeux Wikidata;Power Strike II: 1993 | Power Strike II: 1993
+g0642;GG Aleste 2;Game Gear;;Non trouvé dans Wikidata;
+g0643;Tails Adventure;Game Gear;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1947773
+g0644;Baku Baku Animal;Game Gear;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2880343
+g0645;Nazo Puyo;Game Gear;;Non trouvé dans Wikidata;
+g0646;Crystal Warriors;Game Gear;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1142419
+g0647;Factory Panic;Game Gear;1991;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q29601548
+g0648;Sylvan Tale;Game Gear;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7660673
+g0649;Panzer Dragoon Mini;Game Gear;;Non trouvé dans Wikidata;
+g0650;Arena: Maze of Death;Game Gear;1996;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q4788820
+g0681;Shenmue II;Dreamcast;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q609139
+g0682;Power Stone;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2713448
+g0683;Marvel vs. Capcom;Dreamcast;;Non trouvé dans Wikidata;
+g0684;Street Fighter III: 3rd Strike;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5230754
+g0685;Capcom vs. SNK 2;Dreamcast;;Non trouvé dans Wikidata;
+g0686;Garou: Mark of the Wolves;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1343613
+g0687;Guilty Gear X;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2629908
+g0688;Virtua Fighter 3tb;Dreamcast;;Non trouvé dans Wikidata;
+g0689;Daytona USA 2001;Dreamcast;;Non trouvé dans Wikidata;
+g0690;Metropolis Street Racer;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1431340
+g0691;F355 Challenge;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q616830
+g0692;Crazy Taxi 2;Dreamcast;;Non trouvé dans Wikidata;
+g0693;Space Channel 5;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q290136
+g0694;Space Channel 5: Part 2;Dreamcast;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q20669585
+g0695;Samba de Amigo;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2141943
+g0696;Seaman;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7440692
+g0697;Phantasy Star Online Ver. 2;Dreamcast;;Non trouvé dans Wikidata;
+g0698;Record of Lodoss War;Dreamcast;;Ambigu — plusieurs jeux Wikidata;Record of Lodoss War: 1992 | Record of Lodoss War: 1995
+g0699;Bangai-O;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2882468
+g0700;Giga Wing 2;Dreamcast;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1219473
+g0701;Zero Gunner 2;Dreamcast;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3575277
+g0702;Mars Matrix;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3085756
+g0703;The King of Fighters  Dream Match 1999;Dreamcast;;Non trouvé dans Wikidata;
+g0704;Dynamite Cop;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q599915
+g0705;Blue Stinger;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2742904
+g0706;Illbleed;Dreamcast;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q929820
+g0707;Toy Commander;Dreamcast;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2722848
+g0708;Pen Pen TriIcelon;Dreamcast;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7162104
+g0709;Tokyo Xtreme Racer 2;Dreamcast;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q7814030
+g0710;E.G.G.: Elemental Gimmick Gear;Dreamcast;;Non trouvé dans Wikidata;
+g0711;Final Fantasy Tactics;PlayStation;;Non trouvé dans Wikidata;
+g0712;Chrono Cross;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1088142
+g0713;Xenogears;PlayStation;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q583360
+g0714;Suikoden;PlayStation;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3091499
+g0715;Valkyrie Profile;PlayStation;;Non trouvé dans Wikidata;
+g0716;Legend of Dragoon;PlayStation;;Non trouvé dans Wikidata;
+g0717;Breath of Fire III;PlayStation;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2302461
+g0718;Breath of Fire IV;PlayStation;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q796510
+g0719;Alundra;PlayStation;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q861322
+g0720;Parasite Eve;PlayStation;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2165750
+g0721;Parasite Eve II;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2266405
+g0722;Dino Crisis 2;PlayStation;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1467263
+g0723;Resident Evil;PlayStation;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q622336
+g0724;Ape Escape;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q960773
+g0725;Medievil;PlayStation;;Non trouvé dans Wikidata;
+g0726;Medievil 2;PlayStation;;Non trouvé dans Wikidata;
+g0727;Spyro 2: Gateway to Glimmer;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q942896
+g0728;Spyro: Year of the Dragon;PlayStation;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q943115
+g0729;Crash Bandicoot;PlayStation;;Ambigu — plusieurs jeux Wikidata;Crash Bandicoot: 2003 | Crash Bandicoot: 1996
+g0730;Crash Bandicoot 2: Cortex Strikes Back;PlayStation;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q569822
+g0731;Tomb Raider II;PlayStation;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q816451
+g0732;Tomb Raider III;PlayStation;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1123794
+g0733;Wipeout;PlayStation;;Non trouvé dans Wikidata;
+g0734;Wipeout 2097;PlayStation;;Non trouvé dans Wikidata;
+g0735;Ridge Racer Type 4;PlayStation;;Non trouvé dans Wikidata;
+g0736;Driver;PlayStation;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2293778
+g0737;Einhander;PlayStation;;Non trouvé dans Wikidata;
+g0738;Bushido Blade;PlayStation;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2595747
+g0739;Tenchu: Stealth Assassins;PlayStation;1998;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q13515808
+g0740;Klonoa: Door to Phantomile;PlayStation;1997;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1201015
+g0741;ICO;PlayStation 2;;Non trouvé dans Wikidata;
+g0742;Kingdom Hearts: Chain of Memories;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q843205
+g0743;Final Fantasy XII;PlayStation 2;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q327594
+g0744;Final Fantasy X-2;PlayStation 2;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q633011
+g0745;Persona 4;PlayStation 2;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q568609
+g0746;Shin Megami Tensei: Nocturne;PlayStation 2;;Non trouvé dans Wikidata;
+g0747;Dragon Quest V: Hand of the Heavenly Bride;PlayStation 2;;Non trouvé dans Wikidata;
+g0748;Ōkami;PlayStation 2;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q385184
+g0749;Jak 3;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q960458
+g0750;Ratchet & Clank;PlayStation 2;;Ambigu — plusieurs jeux Wikidata;Ratchet & Clank: 2002 | Ratchet & Clank: 2016
+g0751;Ratchet & Clank: Going Commando;PlayStation 2;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5725706
+g0752;Ratchet & Clank: Up Your Arsenal;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2292483
+g0753;Sly 2: Band of Thieves;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1584849
+g0754;Sly 3: Honor Among Thieves;PlayStation 2;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1265969
+g0755;Prince of Persia: The Two Thrones;PlayStation 2;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q753892
+g0756;Beyond Good & Evil;PlayStation 2;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q794367
+g0757;Viewtiful Joe;PlayStation 2;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1886410
+g0758;Devil May Cry;PlayStation 2;2001;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q840889
+g0759;Devil May Cry 2;PlayStation 2;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q583601
+g0760;SSX 3;PlayStation 2;2003;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3460038
+g0761;Tony Hawk’s Underground 2;PlayStation 2;;Non trouvé dans Wikidata;
+g0762;TimeSplitters 2;PlayStation 2;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q282008
+g0763;TimeSplitters: Future Perfect;PlayStation 2;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2528180
+g0764;Soulcalibur II;PlayStation 2;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2067832
+g0765;Ace Combat 5: The Unsung War;PlayStation 2;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1112104
+g0766;Persona 3;PlayStation 2;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q910889
+g0767;Ratchet: Deadlocked;PlayStation 2;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2400280
+g0768;Sly Cooper and the Thievius Raccoonus;PlayStation 2;2002;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q40627
+g0769;Grand Theft Auto: Liberty City Stories;PlayStation 2;;Non trouvé dans Wikidata;
+g0770;Grand Theft Auto: Vice City Stories;PlayStation 2;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q94640
+g0771;God of War: Ghost of Sparta;PSP;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q573779
+g0772;Monster Hunter Freedom;PSP;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q6453694
+g0773;Monster Hunter Freedom 2;PSP;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1783394
+g0774;Monster Hunter Portable 3rd;PSP;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q3321551
+g0775;Tactics Ogre: Let Us Cling Together;PSP;1995;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1413485
+g0776;Final Fantasy;PSP;1987;Déjà renseignée;
+g0777;Final Fantasy II;PSP;1988;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q921957
+g0778;Final Fantasy III;PSP;;Ambigu — plusieurs jeux Wikidata;Final Fantasy III: 2021 | Final Fantasy III: 2011 | Final Fantasy III: 1990
+g0779;Final Fantasy IV: The Complete Collection;PSP;2011;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q5449389
+g0780;Persona 2: Innocent Sin;PSP;1999;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q767086
+g0781;Persona 2: Eternal Punishment;PSP;2000;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q19997467
+g0782;Persona;PSP;;Non trouvé dans Wikidata;
+g0783;The 3rd Birthday;PSP;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2531910
+g0784;Ys: The Oath in Felghana;PSP;;Non trouvé dans Wikidata;
+g0785;Ys Seven;PSP;;Non trouvé dans Wikidata;
+g0786;Dissidia Final Fantasy;PSP;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q253111
+g0787;Kingdom Hearts: Birth by Sleep;PSP;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q281110
+g0788;Kingdom Hearts: Birth by Sleep Final Mix;PSP;;Non trouvé dans Wikidata;
+g0789;Valkyria Chronicles II;PSP;2010;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2444946
+g0790;Disgaea: Afternoon of Darkness;PSP;;Non trouvé dans Wikidata;
+g0791;Disgaea 2: Dark Hero Days;PSP;;Non trouvé dans Wikidata;
+g0792;Jeanne d’Arc;PSP;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2459400
+g0793;LocoRoco;PSP;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1165849
+g0794;LocoRoco 2;PSP;2008;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q662250
+g0795;Everybody’s Golf;PSP;;Non trouvé dans Wikidata;
+g0796;Wipeout Pulse;PSP;2007;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2539345
+g0797;Metal Gear Acid 2;PSP;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2517274
+g0798;Ridge Racer;PSP;2004;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q6147237
+g0799;Syphon Filter: Dark Mirror;PSP;2006;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q2291549
+g0800;Exit;PSP;2005;À vérifier — correspondance Wikidata unique;http://www.wikidata.org/entity/Q1137071

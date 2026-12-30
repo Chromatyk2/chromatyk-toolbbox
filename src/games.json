@@ -498,14 +498,16 @@
     "console": "SNES",
     "title": "Mega Man X",
     "id": "g0063",
-    "cover": "/covers/g0063.png"
+    "cover": "/covers/g0063.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Super Mario Kart",
     "id": "g0064",
-    "cover": "/covers/g0064.png"
+    "cover": "/covers/g0064.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
@@ -519,21 +521,24 @@
     "console": "SNES",
     "title": "Contra III: The Alien Wars",
     "id": "g0066",
-    "cover": "/covers/g0066.png"
+    "cover": "/covers/g0066.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
     "id": "g0067",
-    "cover": "/covers/g0067.png"
+    "cover": "/covers/g0067.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "F-Zero",
     "id": "g0068",
-    "cover": "/covers/g0068.png"
+    "cover": "/covers/g0068.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
@@ -547,28 +552,32 @@
     "console": "SNES",
     "title": "Kirby Super Star",
     "id": "g0070",
-    "cover": "/covers/g0070.png"
+    "cover": "/covers/g0070.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Super Punch-Out!!",
     "id": "g0071",
-    "cover": "/covers/g0071.png"
+    "cover": "/covers/g0071.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Super Mario All-Stars",
     "id": "g0072",
-    "cover": "/covers/g0072.png"
+    "cover": "/covers/g0072.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "ActRaiser",
     "id": "g0073",
-    "cover": "/covers/g0073.png"
+    "cover": "/covers/g0073.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
@@ -582,14 +591,16 @@
     "console": "SNES",
     "title": "Terranigma",
     "id": "g0075",
-    "cover": "/covers/g0075.png"
+    "cover": "/covers/g0075.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Lufia II: Rise of the Sinistrals",
     "id": "g0076",
-    "cover": "/covers/g0076.png"
+    "cover": "/covers/g0076.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
@@ -603,7 +614,8 @@
     "console": "SNES",
     "title": "Breath of Fire II",
     "id": "g0078",
-    "cover": "/covers/g0078.png"
+    "cover": "/covers/g0078.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
@@ -631,7 +643,8 @@
     "console": "SNES",
     "title": "Tales of Phantasia",
     "id": "g0082",
-    "cover": "/covers/g0082.png"
+    "cover": "/covers/g0082.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
@@ -645,42 +658,48 @@
     "console": "SNES",
     "title": "Phantasy Star IV",
     "id": "g0084",
-    "cover": "/covers/g0084.png"
+    "cover": "/covers/g0084.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "The Legend of the Mystical Ninja",
     "id": "g0085",
-    "cover": "/covers/g0085.png"
+    "cover": "/covers/g0085.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Sunset Riders",
     "id": "g0086",
-    "cover": "/covers/g0086.png"
+    "cover": "/covers/g0086.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Zombies Ate My Neighbors",
     "id": "g0087",
-    "cover": "/covers/g0087.png"
+    "cover": "/covers/g0087.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Goof Troop",
     "id": "g0088",
-    "cover": "/covers/g0088.png"
+    "cover": "/covers/g0088.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Disney's Aladdin",
     "id": "g0089",
-    "cover": "/covers/g0089.png"
+    "cover": "/covers/g0089.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
@@ -694,35 +713,40 @@
     "console": "SNES",
     "title": "Mickey Mania",
     "id": "g0091",
-    "cover": "/covers/g0091.png"
+    "cover": "/covers/g0091.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Pocky & Rocky",
     "id": "g0092",
-    "cover": "/covers/g0092.png"
+    "cover": "/covers/g0092.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Pocky & Rocky 2",
     "id": "g0093",
-    "cover": "/covers/g0093.png"
+    "cover": "/covers/g0093.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Wild Guns",
     "id": "g0094",
-    "cover": "/covers/g0094.png"
+    "cover": "/covers/g0094.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Killer Instinct",
     "id": "g0095",
-    "cover": "/covers/g0095.png"
+    "cover": "/covers/g0095.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
@@ -743,98 +767,112 @@
     "console": "SNES",
     "title": "Super Bomberman",
     "id": "g0098",
-    "cover": "/covers/g0098.png"
+    "cover": "/covers/g0098.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Tetris Attack",
     "id": "g0099",
-    "cover": "/covers/g0099.png"
+    "cover": "/covers/g0099.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Harvest Moon",
     "id": "g0100",
-    "cover": "/covers/g0100.png"
+    "cover": "/covers/g0100.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Pokémon Émeraude",
     "id": "g0101",
-    "cover": "/covers/g0101.png"
+    "cover": "/covers/g0101.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Pokémon Rouge Feu / Vert Feuille",
     "id": "g0102",
-    "cover": "/covers/g0102.png"
+    "cover": "/covers/g0102.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Pokémon Rubis / Saphir",
     "id": "g0103",
-    "cover": "/covers/g0103.png"
+    "cover": "/covers/g0103.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "The Legend of Zelda: The Minish Cap",
     "id": "g0104",
-    "cover": "/covers/g0104.png"
+    "cover": "/covers/g0104.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Metroid: Zero Mission",
     "id": "g0105",
-    "cover": "/covers/g0105.png"
+    "cover": "/covers/g0105.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Metroid Fusion",
     "id": "g0106",
-    "cover": "/covers/g0106.png"
+    "cover": "/covers/g0106.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Golden Sun",
     "id": "g0107",
-    "cover": "/covers/g0107.png"
+    "cover": "/covers/g0107.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Golden Sun: The Lost Age",
     "id": "g0108",
-    "cover": "/covers/g0108.png"
+    "cover": "/covers/g0108.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Castlevania: Aria of Sorrow",
     "id": "g0109",
-    "cover": "/covers/g0109.png"
+    "cover": "/covers/g0109.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Castlevania: Circle of the Moon",
     "id": "g0110",
-    "cover": "/covers/g0110.png"
+    "cover": "/covers/g0110.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Castlevania: Harmony of Dissonance",
     "id": "g0111",
-    "cover": "/covers/g0111.png"
+    "cover": "/covers/g0111.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
@@ -848,14 +886,16 @@
     "console": "Game Boy Advance",
     "title": "Fire Emblem: The Sacred Stones",
     "id": "g0113",
-    "cover": "/covers/g0113.png"
+    "cover": "/covers/g0113.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Advance Wars",
     "id": "g0114",
-    "cover": "/covers/g0114.png"
+    "cover": "/covers/g0114.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
@@ -869,28 +909,32 @@
     "console": "Game Boy Advance",
     "title": "Mario & Luigi: Superstar Saga",
     "id": "g0116",
-    "cover": "/covers/g0116.png"
+    "cover": "/covers/g0116.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Mario Kart: Super Circuit",
     "id": "g0117",
-    "cover": "/covers/g0117.png"
+    "cover": "/covers/g0117.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Super Mario Advance 4: Super Mario Bros. 3",
     "id": "g0118",
-    "cover": "/covers/g0118.png"
+    "cover": "/covers/g0118.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Yoshi's Island: Super Mario Advance 3",
     "id": "g0119",
-    "cover": "/covers/g0119.png"
+    "cover": "/covers/g0119.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
@@ -911,14 +955,16 @@
     "console": "Game Boy Advance",
     "title": "Final Fantasy Tactics Advance",
     "id": "g0122",
-    "cover": "/covers/g0122.png"
+    "cover": "/covers/g0122.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Tactics Ogre: The Knight of Lodis",
     "id": "g0123",
-    "cover": "/covers/g0123.png"
+    "cover": "/covers/g0123.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
@@ -946,7 +992,8 @@
     "console": "Game Boy Advance",
     "title": "Wario Land 4",
     "id": "g0127",
-    "cover": "/covers/g0127.png"
+    "cover": "/covers/g0127.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
@@ -960,7 +1007,8 @@
     "console": "Game Boy Advance",
     "title": "WarioWare: Twisted!",
     "id": "g0129",
-    "cover": "/covers/g0129.png"
+    "cover": "/covers/g0129.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
@@ -974,21 +1022,24 @@
     "console": "Game Boy Advance",
     "title": "Kirby: Nightmare in Dream Land",
     "id": "g0131",
-    "cover": "/covers/g0131.png"
+    "cover": "/covers/g0131.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Klonoa: Empire of Dreams",
     "id": "g0132",
-    "cover": "/covers/g0132.png"
+    "cover": "/covers/g0132.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Astro Boy: Omega Factor",
     "id": "g0133",
-    "cover": "/covers/g0133.png"
+    "cover": "/covers/g0133.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
@@ -1002,70 +1053,80 @@
     "console": "Game Boy Advance",
     "title": "Ninja Five-O",
     "id": "g0135",
-    "cover": "/covers/g0135.png"
+    "cover": "/covers/g0135.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Gunstar Super Heroes",
     "id": "g0136",
-    "cover": "/covers/g0136.png"
+    "cover": "/covers/g0136.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Mega Man Zero",
     "id": "g0137",
-    "cover": "/covers/g0137.png"
+    "cover": "/covers/g0137.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Mega Man Zero 2",
     "id": "g0138",
-    "cover": "/covers/g0138.png"
+    "cover": "/covers/g0138.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Mega Man Zero 3",
     "id": "g0139",
-    "cover": "/covers/g0139.png"
+    "cover": "/covers/g0139.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Sonic Advance",
     "id": "g0140",
-    "cover": "/covers/g0140.png"
+    "cover": "/covers/g0140.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Sonic Advance 2",
     "id": "g0141",
-    "cover": "/covers/g0141.png"
+    "cover": "/covers/g0141.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Sonic Advance 3",
     "id": "g0142",
-    "cover": "/covers/g0142.png"
+    "cover": "/covers/g0142.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "F-Zero: Maximum Velocity",
     "id": "g0143",
-    "cover": "/covers/g0143.png"
+    "cover": "/covers/g0143.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "F-Zero: GP Legend",
     "id": "g0144",
-    "cover": "/covers/g0144.png"
+    "cover": "/covers/g0144.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
@@ -1079,84 +1140,96 @@
     "console": "Game Boy Advance",
     "title": "Mario Golf: Advance Tour",
     "id": "g0146",
-    "cover": "/covers/g0146.png"
+    "cover": "/covers/g0146.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Mario Tennis: Power Tour",
     "id": "g0147",
-    "cover": "/covers/g0147.png"
+    "cover": "/covers/g0147.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Harvest Moon: Friends of Mineral Town",
     "id": "g0148",
-    "cover": "/covers/g0148.png"
+    "cover": "/covers/g0148.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Dragon Ball Z: Supersonic Warriors",
     "id": "g0149",
-    "cover": "/covers/g0149.png"
+    "cover": "/covers/g0149.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Advance",
     "title": "Mother 3",
     "id": "g0150",
-    "cover": "/covers/g0150.png"
+    "cover": "/covers/g0150.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Pokémon HeartGold / SoulSilver",
     "id": "g0151",
-    "cover": "/covers/g0151.png"
+    "cover": "/covers/g0151.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Pokémon Platine",
     "id": "g0152",
-    "cover": "/covers/g0152.png"
+    "cover": "/covers/g0152.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Pokémon Noir / Blanc",
     "id": "g0153",
-    "cover": "/covers/g0153.png"
+    "cover": "/covers/g0153.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Pokémon Noir 2 / Blanc 2",
     "id": "g0154",
-    "cover": "/covers/g0154.png"
+    "cover": "/covers/g0154.png",
+    "releaseYear": 2012
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Pokémon Diamant / Perle",
     "id": "g0155",
-    "cover": "/covers/g0155.png"
+    "cover": "/covers/g0155.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "The Legend of Zelda: Phantom Hourglass",
     "id": "g0156",
-    "cover": "/covers/g0156.png"
+    "cover": "/covers/g0156.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "The Legend of Zelda: Spirit Tracks",
     "id": "g0157",
-    "cover": "/covers/g0157.png"
+    "cover": "/covers/g0157.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Nintendo",
@@ -1171,84 +1244,96 @@
     "console": "Nintendo DS",
     "title": "Castlevania: Dawn of Sorrow",
     "id": "g0159",
-    "cover": "/covers/g0159.png"
+    "cover": "/covers/g0159.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Castlevania: Portrait of Ruin",
     "id": "g0160",
-    "cover": "/covers/g0160.png"
+    "cover": "/covers/g0160.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Castlevania: Order of Ecclesia",
     "id": "g0161",
-    "cover": "/covers/g0161.png"
+    "cover": "/covers/g0161.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "The World Ends with You",
     "id": "g0162",
-    "cover": "/covers/g0162.png"
+    "cover": "/covers/g0162.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Professor Layton and the Curious Village",
     "id": "g0163",
-    "cover": "/covers/g0163.png"
+    "cover": "/covers/g0163.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Professor Layton and the Diabolical Box",
     "id": "g0164",
-    "cover": "/covers/g0164.png"
+    "cover": "/covers/g0164.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Professor Layton and the Unwound Future",
     "id": "g0165",
-    "cover": "/covers/g0165.png"
+    "cover": "/covers/g0165.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Phoenix Wright: Ace Attorney",
     "id": "g0166",
-    "cover": "/covers/g0166.png"
+    "cover": "/covers/g0166.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Apollo Justice: Ace Attorney",
     "id": "g0167",
-    "cover": "/covers/g0167.png"
+    "cover": "/covers/g0167.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Ghost Trick: Phantom Detective",
     "id": "g0168",
-    "cover": "/covers/g0168.png"
+    "cover": "/covers/g0168.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Animal Crossing: Wild World",
     "id": "g0169",
-    "cover": "/covers/g0169.png"
+    "cover": "/covers/g0169.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Mario Party DS",
     "id": "g0170",
-    "cover": "/covers/g0170.png"
+    "cover": "/covers/g0170.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Nintendo",
@@ -1262,7 +1347,8 @@
     "console": "Nintendo DS",
     "title": "Pokémon Ranger",
     "id": "g0172",
-    "cover": "/covers/g0172.png"
+    "cover": "/covers/g0172.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Nintendo",
@@ -1276,35 +1362,40 @@
     "console": "Nintendo DS",
     "title": "Pokémon Conquest",
     "id": "g0174",
-    "cover": "/covers/g0174.png"
+    "cover": "/covers/g0174.png",
+    "releaseYear": 2012
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Pokémon Dash",
     "id": "g0175",
-    "cover": "/covers/g0175.png"
+    "cover": "/covers/g0175.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Mario & Luigi: Partners in Time",
     "id": "g0176",
-    "cover": "/covers/g0176.png"
+    "cover": "/covers/g0176.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Mario & Luigi: Bowser's Inside Story",
     "id": "g0177",
-    "cover": "/covers/g0177.png"
+    "cover": "/covers/g0177.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "New Super Mario Bros.",
     "id": "g0178",
-    "cover": "/covers/g0178.png"
+    "cover": "/covers/g0178.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Nintendo",
@@ -1318,14 +1409,16 @@
     "console": "Nintendo DS",
     "title": "Mario Kart DS",
     "id": "g0180",
-    "cover": "/covers/g0180.png"
+    "cover": "/covers/g0180.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "WarioWare: Touched!",
     "id": "g0181",
-    "cover": "/covers/g0181.png"
+    "cover": "/covers/g0181.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
@@ -1339,42 +1432,48 @@
     "console": "Nintendo DS",
     "title": "Kirby: Canvas Curse",
     "id": "g0183",
-    "cover": "/covers/g0183.png"
+    "cover": "/covers/g0183.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Kirby Mass Attack",
     "id": "g0184",
-    "cover": "/covers/g0184.png"
+    "cover": "/covers/g0184.png",
+    "releaseYear": 2011
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Sonic Rush",
     "id": "g0185",
-    "cover": "/covers/g0185.png"
+    "cover": "/covers/g0185.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Sonic Rush Adventure",
     "id": "g0186",
-    "cover": "/covers/g0186.png"
+    "cover": "/covers/g0186.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Dragon Quest IX",
     "id": "g0187",
-    "cover": "/covers/g0187.png"
+    "cover": "/covers/g0187.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Dragon Quest V",
     "id": "g0188",
-    "cover": "/covers/g0188.png"
+    "cover": "/covers/g0188.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
@@ -1395,56 +1494,64 @@
     "console": "Nintendo DS",
     "title": "Radiant Historia",
     "id": "g0191",
-    "cover": "/covers/g0191.png"
+    "cover": "/covers/g0191.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Shin Megami Tensei: Devil Survivor",
     "id": "g0192",
-    "cover": "/covers/g0192.png"
+    "cover": "/covers/g0192.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Advance Wars: Dual Strike",
     "id": "g0193",
-    "cover": "/covers/g0193.png"
+    "cover": "/covers/g0193.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Advance Wars: Days of Ruin",
     "id": "g0194",
-    "cover": "/covers/g0194.png"
+    "cover": "/covers/g0194.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Elite Beat Agents",
     "id": "g0195",
-    "cover": "/covers/g0195.png"
+    "cover": "/covers/g0195.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Nintendogs",
     "id": "g0196",
-    "cover": "/covers/g0196.png"
+    "cover": "/covers/g0196.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Hotel Dusk: Room 215",
     "id": "g0197",
-    "cover": "/covers/g0197.png"
+    "cover": "/covers/g0197.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo DS",
     "title": "Another Code: Two Memories",
     "id": "g0198",
-    "cover": "/covers/g0198.png"
+    "cover": "/covers/g0198.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
@@ -1458,7 +1565,8 @@
     "console": "Nintendo DS",
     "title": "Aliens: Infestation",
     "id": "g0200",
-    "cover": "/covers/g0200.png"
+    "cover": "/covers/g0200.png",
+    "releaseYear": 2011
   },
   {
     "maker": "Nintendo",
@@ -1472,28 +1580,32 @@
     "console": "GameCube",
     "title": "The Legend of Zelda: Twilight Princess",
     "id": "g0202",
-    "cover": "/covers/g0202.png"
+    "cover": "/covers/g0202.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Metroid Prime",
     "id": "g0203",
-    "cover": "/covers/g0203.png"
+    "cover": "/covers/g0203.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Super Smash Bros. Melee",
     "id": "g0204",
-    "cover": "/covers/g0204.png"
+    "cover": "/covers/g0204.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Resident Evil 4",
     "id": "g0205",
-    "cover": "/covers/g0205.png"
+    "cover": "/covers/g0205.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
@@ -1507,28 +1619,32 @@
     "console": "GameCube",
     "title": "Super Mario Sunshine",
     "id": "g0207",
-    "cover": "/covers/g0207.png"
+    "cover": "/covers/g0207.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Mario Kart: Double Dash!!",
     "id": "g0208",
-    "cover": "/covers/g0208.png"
+    "cover": "/covers/g0208.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "F-Zero GX",
     "id": "g0209",
-    "cover": "/covers/g0209.png"
+    "cover": "/covers/g0209.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Pokémon Colosseum",
     "id": "g0210",
-    "cover": "/covers/g0210.png"
+    "cover": "/covers/g0210.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
@@ -1542,21 +1658,24 @@
     "console": "GameCube",
     "title": "Metroid Prime 2: Echoes",
     "id": "g0212",
-    "cover": "/covers/g0212.png"
+    "cover": "/covers/g0212.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Fire Emblem: Path of Radiance",
     "id": "g0213",
-    "cover": "/covers/g0213.png"
+    "cover": "/covers/g0213.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Tales of Symphonia",
     "id": "g0214",
-    "cover": "/covers/g0214.png"
+    "cover": "/covers/g0214.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
@@ -1570,7 +1689,8 @@
     "console": "GameCube",
     "title": "Baten Kaitos Origins",
     "id": "g0216",
-    "cover": "/covers/g0216.png"
+    "cover": "/covers/g0216.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Nintendo",
@@ -1598,70 +1718,80 @@
     "console": "GameCube",
     "title": "Viewtiful Joe",
     "id": "g0220",
-    "cover": "/covers/g0220.png"
+    "cover": "/covers/g0220.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Donkey Kong Jungle Beat",
     "id": "g0221",
-    "cover": "/covers/g0221.png"
+    "cover": "/covers/g0221.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Donkey Konga",
     "id": "g0222",
-    "cover": "/covers/g0222.png"
+    "cover": "/covers/g0222.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Mario Party 4",
     "id": "g0223",
-    "cover": "/covers/g0223.png"
+    "cover": "/covers/g0223.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Mario Party 6",
     "id": "g0224",
-    "cover": "/covers/g0224.png"
+    "cover": "/covers/g0224.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Mario Golf: Toadstool Tour",
     "id": "g0225",
-    "cover": "/covers/g0225.png"
+    "cover": "/covers/g0225.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Luigi's Mansion",
     "id": "g0226",
-    "cover": "/covers/g0226.png"
+    "cover": "/covers/g0226.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Pikmin",
     "id": "g0227",
-    "cover": "/covers/g0227.png"
+    "cover": "/covers/g0227.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Pikmin 2",
     "id": "g0228",
-    "cover": "/covers/g0228.png"
+    "cover": "/covers/g0228.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Animal Crossing",
     "id": "g0229",
-    "cover": "/covers/g0229.png"
+    "cover": "/covers/g0229.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
@@ -1675,112 +1805,128 @@
     "console": "GameCube",
     "title": "Mario Party 5",
     "id": "g0231",
-    "cover": "/covers/g0231.png"
+    "cover": "/covers/g0231.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Viewtiful Joe 2",
     "id": "g0232",
-    "cover": "/covers/g0232.png"
+    "cover": "/covers/g0232.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Killer7",
     "id": "g0233",
-    "cover": "/covers/g0233.png"
+    "cover": "/covers/g0233.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Beyond Good & Evil",
     "id": "g0234",
-    "cover": "/covers/g0234.png"
+    "cover": "/covers/g0234.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Prince of Persia: The Sands of Time",
     "id": "g0235",
-    "cover": "/covers/g0235.png"
+    "cover": "/covers/g0235.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Prince of Persia: Warrior Within",
     "id": "g0236",
-    "cover": "/covers/g0236.png"
+    "cover": "/covers/g0236.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "SoulCalibur II",
     "id": "g0237",
-    "cover": "/covers/g0237.png"
+    "cover": "/covers/g0237.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Super Monkey Ball",
     "id": "g0238",
-    "cover": "/covers/g0238.png"
+    "cover": "/covers/g0238.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Super Monkey Ball 2",
     "id": "g0239",
-    "cover": "/covers/g0239.png"
+    "cover": "/covers/g0239.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "TimeSplitters 2",
     "id": "g0240",
-    "cover": "/covers/g0240.png"
+    "cover": "/covers/g0240.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "TimeSplitters: Future Perfect",
     "id": "g0241",
-    "cover": "/covers/g0241.png"
+    "cover": "/covers/g0241.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "XIII",
     "id": "g0242",
-    "cover": "/covers/g0242.png"
+    "cover": "/covers/g0242.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "SSX 3",
     "id": "g0243",
-    "cover": "/covers/g0243.png"
+    "cover": "/covers/g0243.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Tony Hawk's Underground",
     "id": "g0244",
-    "cover": "/covers/g0244.png"
+    "cover": "/covers/g0244.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "NBA Street Vol. 2",
     "id": "g0245",
-    "cover": "/covers/g0245.png"
+    "cover": "/covers/g0245.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Metal Gear Solid: The Twin Snakes",
     "id": "g0246",
-    "cover": "/covers/g0246.png"
+    "cover": "/covers/g0246.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Nintendo",
@@ -1794,28 +1940,32 @@
     "console": "GameCube",
     "title": "Resident Evil Zero",
     "id": "g0248",
-    "cover": "/covers/g0248.png"
+    "cover": "/covers/g0248.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Ikaruga",
     "id": "g0249",
-    "cover": "/covers/g0249.png"
+    "cover": "/covers/g0249.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "GameCube",
     "title": "Chibi-Robo!",
     "id": "g0250",
-    "cover": "/covers/g0250.png"
+    "cover": "/covers/g0250.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Pokémon Rouge / Bleu",
     "id": "g0251",
-    "cover": "/covers/g0251.png"
+    "cover": "/covers/g0251.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
@@ -1830,21 +1980,24 @@
     "console": "Game Boy",
     "title": "The Legend of Zelda: Link's Awakening",
     "id": "g0253",
-    "cover": "/covers/g0253.png"
+    "cover": "/covers/g0253.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Super Mario Land 2: 6 Golden Coins",
     "id": "g0254",
-    "cover": "/covers/g0254.png"
+    "cover": "/covers/g0254.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Kirby's Dream Land",
     "id": "g0255",
-    "cover": "/covers/g0255.png"
+    "cover": "/covers/g0255.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
@@ -1858,14 +2011,16 @@
     "console": "Game Boy",
     "title": "Wario Land: Super Mario Land 3",
     "id": "g0257",
-    "cover": "/covers/g0257.png"
+    "cover": "/covers/g0257.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Metroid II: Return of Samus",
     "id": "g0258",
-    "cover": "/covers/g0258.png"
+    "cover": "/covers/g0258.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
@@ -1880,56 +2035,64 @@
     "console": "Game Boy",
     "title": "Pokémon Jaune",
     "id": "g0260",
-    "cover": "/covers/g0260.png"
+    "cover": "/covers/g0260.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Pokémon Or / Argent",
     "id": "g0261",
-    "cover": "/covers/g0261.png"
+    "cover": "/covers/g0261.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Pokémon Cristal",
     "id": "g0262",
-    "cover": "/covers/g0262.png"
+    "cover": "/covers/g0262.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "The Legend of Zelda: Oracle of Seasons",
     "id": "g0263",
-    "cover": "/covers/g0263.png"
+    "cover": "/covers/g0263.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "The Legend of Zelda: Oracle of Ages",
     "id": "g0264",
-    "cover": "/covers/g0264.png"
+    "cover": "/covers/g0264.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Super Mario Bros. Deluxe",
     "id": "g0265",
-    "cover": "/covers/g0265.png"
+    "cover": "/covers/g0265.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Wario Land 3",
     "id": "g0266",
-    "cover": "/covers/g0266.png"
+    "cover": "/covers/g0266.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Mario Tennis",
     "id": "g0267",
-    "cover": "/covers/g0267.png"
+    "cover": "/covers/g0267.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
@@ -1943,35 +2106,40 @@
     "console": "Game Boy Color",
     "title": "Shantae",
     "id": "g0269",
-    "cover": "/covers/g0269.png"
+    "cover": "/covers/g0269.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Pokémon Pinball",
     "id": "g0270",
-    "cover": "/covers/g0270.png"
+    "cover": "/covers/g0270.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Super Mario 64",
     "id": "g0271",
-    "cover": "/covers/g0271.png"
+    "cover": "/covers/g0271.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "The Legend of Zelda: Ocarina of Time",
     "id": "g0272",
-    "cover": "/covers/g0272.png"
+    "cover": "/covers/g0272.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Mario Kart 64",
     "id": "g0273",
-    "cover": "/covers/g0273.png"
+    "cover": "/covers/g0273.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
@@ -1985,56 +2153,64 @@
     "console": "Nintendo 64",
     "title": "The Legend of Zelda: Majora's Mask",
     "id": "g0275",
-    "cover": "/covers/g0275.png"
+    "cover": "/covers/g0275.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Super Smash Bros.",
     "id": "g0276",
-    "cover": "/covers/g0276.png"
+    "cover": "/covers/g0276.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Banjo-Kazooie",
     "id": "g0277",
-    "cover": "/covers/g0277.png"
+    "cover": "/covers/g0277.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Donkey Kong 64",
     "id": "g0278",
-    "cover": "/covers/g0278.png"
+    "cover": "/covers/g0278.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Pokémon Stadium",
     "id": "g0279",
-    "cover": "/covers/g0279.png"
+    "cover": "/covers/g0279.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Star Fox 64",
     "id": "g0280",
-    "cover": "/covers/g0280.png"
+    "cover": "/covers/g0280.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Alex Kidd in Miracle World",
     "id": "g0281",
-    "cover": "/covers/g0281.png"
+    "cover": "/covers/g0281.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Wonder Boy III: The Dragon's Trap",
     "id": "g0282",
-    "cover": "/covers/g0282.png"
+    "cover": "/covers/g0282.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Sega",
@@ -2048,7 +2224,8 @@
     "console": "Master System",
     "title": "Phantasy Star",
     "id": "g0284",
-    "cover": "/covers/g0284.png"
+    "cover": "/covers/g0284.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Sega",
@@ -2062,21 +2239,24 @@
     "console": "Master System",
     "title": "Wonder Boy in Monster Land",
     "id": "g0286",
-    "cover": "/covers/g0286.png"
+    "cover": "/covers/g0286.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "R-Type",
     "id": "g0287",
-    "cover": "/covers/g0287.png"
+    "cover": "/covers/g0287.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Out Run",
     "id": "g0288",
-    "cover": "/covers/g0288.png"
+    "cover": "/covers/g0288.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Sega",
@@ -2090,7 +2270,8 @@
     "console": "Master System",
     "title": "Golden Axe Warrior",
     "id": "g0290",
-    "cover": "/covers/g0290.png"
+    "cover": "/covers/g0290.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
@@ -2104,49 +2285,56 @@
     "console": "Mega Drive / Genesis",
     "title": "Sonic 3 & Knuckles",
     "id": "g0292",
-    "cover": "/covers/g0292.png"
+    "cover": "/covers/g0292.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Streets of Rage 2",
     "id": "g0293",
-    "cover": "/covers/g0293.png"
+    "cover": "/covers/g0293.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Shinobi III: Return of the Ninja Master",
     "id": "g0294",
-    "cover": "/covers/g0294.png"
+    "cover": "/covers/g0294.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Gunstar Heroes",
     "id": "g0295",
-    "cover": "/covers/g0295.png"
+    "cover": "/covers/g0295.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Phantasy Star IV",
     "id": "g0296",
-    "cover": "/covers/g0296.png"
+    "cover": "/covers/g0296.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Disney's Aladdin",
     "id": "g0297",
-    "cover": "/covers/g0297.png"
+    "cover": "/covers/g0297.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Earthworm Jim",
     "id": "g0298",
-    "cover": "/covers/g0298.png"
+    "cover": "/covers/g0298.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
@@ -2174,21 +2362,24 @@
     "console": "Game Gear",
     "title": "Sonic Chaos",
     "id": "g0302",
-    "cover": "/covers/g0302.png"
+    "cover": "/covers/g0302.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Shining Force: The Sword of Hajya",
     "id": "g0303",
-    "cover": "/covers/g0303.png"
+    "cover": "/covers/g0303.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Columns",
     "id": "g0304",
-    "cover": "/covers/g0304.png"
+    "cover": "/covers/g0304.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Sega",
@@ -2209,7 +2400,8 @@
     "console": "Game Gear",
     "title": "Streets of Rage",
     "id": "g0307",
-    "cover": "/covers/g0307.png"
+    "cover": "/covers/g0307.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
@@ -2231,14 +2423,16 @@
     "console": "Game Gear",
     "title": "Ax Battler: A Legend of Golden Axe",
     "id": "g0310",
-    "cover": "/covers/g0310.png"
+    "cover": "/covers/g0310.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Sega Rally Championship",
     "id": "g0311",
-    "cover": "/covers/g0311.png"
+    "cover": "/covers/g0311.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
@@ -2259,7 +2453,8 @@
     "console": "Saturn",
     "title": "Panzer Dragoon Saga",
     "id": "g0314",
-    "cover": "/covers/g0314.png"
+    "cover": "/covers/g0314.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sega",
@@ -2273,49 +2468,56 @@
     "console": "Saturn",
     "title": "Dragon Force",
     "id": "g0316",
-    "cover": "/covers/g0316.png"
+    "cover": "/covers/g0316.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Virtua Cop 2",
     "id": "g0317",
-    "cover": "/covers/g0317.png"
+    "cover": "/covers/g0317.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Street Fighter Alpha 2",
     "id": "g0318",
-    "cover": "/covers/g0318.png"
+    "cover": "/covers/g0318.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Fighters Megamix",
     "id": "g0319",
-    "cover": "/covers/g0319.png"
+    "cover": "/covers/g0319.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Sonic Jam",
     "id": "g0320",
-    "cover": "/covers/g0320.png"
+    "cover": "/covers/g0320.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Sonic Adventure 2",
     "id": "g0321",
-    "cover": "/covers/g0321.png"
+    "cover": "/covers/g0321.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Shenmue",
     "id": "g0322",
-    "cover": "/covers/g0322.png"
+    "cover": "/covers/g0322.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
@@ -2329,7 +2531,8 @@
     "console": "Dreamcast",
     "title": "Crazy Taxi",
     "id": "g0324",
-    "cover": "/covers/g0324.png"
+    "cover": "/covers/g0324.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
@@ -2350,21 +2553,24 @@
     "console": "Dreamcast",
     "title": "Skies of Arcadia",
     "id": "g0327",
-    "cover": "/covers/g0327.png"
+    "cover": "/covers/g0327.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Resident Evil: Code Veronica",
     "id": "g0328",
-    "cover": "/covers/g0328.png"
+    "cover": "/covers/g0328.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Power Stone 2",
     "id": "g0329",
-    "cover": "/covers/g0329.png"
+    "cover": "/covers/g0329.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
@@ -2392,42 +2598,48 @@
     "console": "PlayStation",
     "title": "Gran Turismo 2",
     "id": "g0333",
-    "cover": "/covers/g0333.png"
+    "cover": "/covers/g0333.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Crash Bandicoot 3: Warped",
     "id": "g0334",
-    "cover": "/covers/g0334.png"
+    "cover": "/covers/g0334.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Tekken 3",
     "id": "g0335",
-    "cover": "/covers/g0335.png"
+    "cover": "/covers/g0335.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Resident Evil 2",
     "id": "g0336",
-    "cover": "/covers/g0336.png"
+    "cover": "/covers/g0336.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Tomb Raider",
     "id": "g0337",
-    "cover": "/covers/g0337.png"
+    "cover": "/covers/g0337.png",
+    "releaseYear": 2013
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Castlevania: Symphony of the Night",
     "id": "g0338",
-    "cover": "/covers/g0338.png"
+    "cover": "/covers/g0338.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sony",
@@ -2441,21 +2653,24 @@
     "console": "PlayStation",
     "title": "Spyro the Dragon",
     "id": "g0340",
-    "cover": "/covers/g0340.png"
+    "cover": "/covers/g0340.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Grand Theft Auto: San Andreas",
     "id": "g0341",
-    "cover": "/covers/g0341.png"
+    "cover": "/covers/g0341.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "God of War II",
     "id": "g0342",
-    "cover": "/covers/g0342.png"
+    "cover": "/covers/g0342.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Sony",
@@ -2469,56 +2684,64 @@
     "console": "PlayStation 2",
     "title": "Metal Gear Solid 3: Snake Eater",
     "id": "g0344",
-    "cover": "/covers/g0344.png"
+    "cover": "/covers/g0344.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Gran Turismo 4",
     "id": "g0345",
-    "cover": "/covers/g0345.png"
+    "cover": "/covers/g0345.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Final Fantasy X",
     "id": "g0346",
-    "cover": "/covers/g0346.png"
+    "cover": "/covers/g0346.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Kingdom Hearts",
     "id": "g0347",
-    "cover": "/covers/g0347.png"
+    "cover": "/covers/g0347.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Resident Evil 4",
     "id": "g0348",
-    "cover": "/covers/g0348.png"
+    "cover": "/covers/g0348.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Jak and Daxter: The Precursor Legacy",
     "id": "g0349",
-    "cover": "/covers/g0349.png"
+    "cover": "/covers/g0349.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Tekken 5",
     "id": "g0350",
-    "cover": "/covers/g0350.png"
+    "cover": "/covers/g0350.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "God of War: Chains of Olympus",
     "id": "g0351",
-    "cover": "/covers/g0351.png"
+    "cover": "/covers/g0351.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Sony",
@@ -2532,133 +2755,152 @@
     "console": "PSP",
     "title": "Monster Hunter Freedom Unite",
     "id": "g0353",
-    "cover": "/covers/g0353.png"
+    "cover": "/covers/g0353.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Crisis Core: Final Fantasy VII",
     "id": "g0354",
-    "cover": "/covers/g0354.png"
+    "cover": "/covers/g0354.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Daxter",
     "id": "g0355",
-    "cover": "/covers/g0355.png"
+    "cover": "/covers/g0355.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Tekken 6",
     "id": "g0356",
-    "cover": "/covers/g0356.png"
+    "cover": "/covers/g0356.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Patapon 2",
     "id": "g0357",
-    "cover": "/covers/g0357.png"
+    "cover": "/covers/g0357.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Gran Turismo",
     "id": "g0358",
-    "cover": "/covers/g0358.png"
+    "cover": "/covers/g0358.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Lumines",
     "id": "g0359",
-    "cover": "/covers/g0359.png"
+    "cover": "/covers/g0359.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Metal Gear Solid: Peace Walker",
     "id": "g0360",
-    "cover": "/covers/g0360.png"
+    "cover": "/covers/g0360.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Pokémon Trading Card Game",
     "id": "g0361",
-    "cover": "/covers/g0361.png"
+    "cover": "/covers/g0361.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "The Final Fantasy Legend",
     "id": "g0362",
-    "cover": "/covers/g0362.png"
+    "cover": "/covers/g0362.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Final Fantasy Adventure",
     "id": "g0363",
-    "cover": "/covers/g0363.png"
+    "cover": "/covers/g0363.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Kirby's Dream Land 2",
     "id": "g0364",
-    "cover": "/covers/g0364.png"
+    "cover": "/covers/g0364.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Balloon Kid",
     "id": "g0365",
-    "cover": "/covers/g0365.png"
+    "cover": "/covers/g0365.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Alleyway",
     "id": "g0366",
-    "cover": "/covers/g0366.png"
+    "cover": "/covers/g0366.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Qix",
     "id": "g0367",
-    "cover": "/covers/g0367.png"
+    "cover": "/covers/g0367.png",
+    "releaseYear": 1981
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Gargoyle's Quest",
     "id": "g0368",
-    "cover": "/covers/g0368.png"
+    "cover": "/covers/g0368.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Harvest Moon GB",
     "id": "g0369",
-    "cover": "/covers/g0369.png"
+    "cover": "/covers/g0369.png",
+    "releaseYear": 2012
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Mole Mania",
     "id": "g0370",
-    "cover": "/covers/g0370.png"
+    "cover": "/covers/g0370.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Dragon Warrior Monsters 2",
     "id": "g0371",
-    "cover": "/covers/g0371.png"
+    "cover": "/covers/g0371.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
@@ -2672,14 +2914,16 @@
     "console": "Game Boy Color",
     "title": "Mario Golf",
     "id": "g0373",
-    "cover": "/covers/g0373.png"
+    "cover": "/covers/g0373.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Pokémon Trading Card Game 2",
     "id": "g0374",
-    "cover": "/covers/g0374.png"
+    "cover": "/covers/g0374.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
@@ -2693,14 +2937,16 @@
     "console": "Game Boy Color",
     "title": "Toki Tori",
     "id": "g0376",
-    "cover": "/covers/g0376.png"
+    "cover": "/covers/g0376.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Survival Kids",
     "id": "g0377",
-    "cover": "/covers/g0377.png"
+    "cover": "/covers/g0377.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
@@ -2714,98 +2960,112 @@
     "console": "Game Boy Color",
     "title": "Tetris DX",
     "id": "g0379",
-    "cover": "/covers/g0379.png"
+    "cover": "/covers/g0379.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Dragon Warrior Monsters",
     "id": "g0380",
-    "cover": "/covers/g0380.png"
+    "cover": "/covers/g0380.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Perfect Dark",
     "id": "g0381",
-    "cover": "/covers/g0381.png"
+    "cover": "/covers/g0381.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Wave Race 64",
     "id": "g0382",
-    "cover": "/covers/g0382.png"
+    "cover": "/covers/g0382.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Diddy Kong Racing",
     "id": "g0383",
-    "cover": "/covers/g0383.png"
+    "cover": "/covers/g0383.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Mario Party 2",
     "id": "g0384",
-    "cover": "/covers/g0384.png"
+    "cover": "/covers/g0384.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Mario Tennis",
     "id": "g0385",
-    "cover": "/covers/g0385.png"
+    "cover": "/covers/g0385.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Pokémon Snap",
     "id": "g0386",
-    "cover": "/covers/g0386.png"
+    "cover": "/covers/g0386.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "1080° Snowboarding",
     "id": "g0387",
-    "cover": "/covers/g0387.png"
+    "cover": "/covers/g0387.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Conker's Bad Fur Day",
     "id": "g0388",
-    "cover": "/covers/g0388.png"
+    "cover": "/covers/g0388.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "F-Zero X",
     "id": "g0389",
-    "cover": "/covers/g0389.png"
+    "cover": "/covers/g0389.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Star Wars: Rogue Squadron",
     "id": "g0390",
-    "cover": "/covers/g0390.png"
+    "cover": "/covers/g0390.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Space Harrier",
     "id": "g0391",
-    "cover": "/covers/g0391.png"
+    "cover": "/covers/g0391.png",
+    "releaseYear": 1985
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Wonder Boy",
     "id": "g0392",
-    "cover": "/covers/g0392.png"
+    "cover": "/covers/g0392.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Sega",
@@ -2841,21 +3101,24 @@
     "console": "Master System",
     "title": "Castle of Illusion",
     "id": "g0397",
-    "cover": "/covers/g0397.png"
+    "cover": "/covers/g0397.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Land of Illusion",
     "id": "g0398",
-    "cover": "/covers/g0398.png"
+    "cover": "/covers/g0398.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Ghouls 'n Ghosts",
     "id": "g0399",
-    "cover": "/covers/g0399.png"
+    "cover": "/covers/g0399.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Sega",
@@ -2869,7 +3132,8 @@
     "console": "Mega Drive / Genesis",
     "title": "Sonic the Hedgehog 3",
     "id": "g0401",
-    "cover": "/covers/g0401.png"
+    "cover": "/covers/g0401.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
@@ -2883,35 +3147,40 @@
     "console": "Mega Drive / Genesis",
     "title": "Comix Zone",
     "id": "g0403",
-    "cover": "/covers/g0403.png"
+    "cover": "/covers/g0403.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "ToeJam & Earl",
     "id": "g0404",
-    "cover": "/covers/g0404.png"
+    "cover": "/covers/g0404.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Phantasy Star II",
     "id": "g0405",
-    "cover": "/covers/g0405.png"
+    "cover": "/covers/g0405.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Road Rash II",
     "id": "g0406",
-    "cover": "/covers/g0406.png"
+    "cover": "/covers/g0406.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Mickey Mania",
     "id": "g0407",
-    "cover": "/covers/g0407.png"
+    "cover": "/covers/g0407.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
@@ -2925,7 +3194,8 @@
     "console": "Mega Drive / Genesis",
     "title": "Thunder Force IV",
     "id": "g0409",
-    "cover": "/covers/g0409.png"
+    "cover": "/covers/g0409.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
@@ -2939,21 +3209,24 @@
     "console": "Game Gear",
     "title": "Columns III",
     "id": "g0411",
-    "cover": "/covers/g0411.png"
+    "cover": "/covers/g0411.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Defenders of Oasis",
     "id": "g0412",
-    "cover": "/covers/g0412.png"
+    "cover": "/covers/g0412.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "GG Aleste",
     "id": "g0413",
-    "cover": "/covers/g0413.png"
+    "cover": "/covers/g0413.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
@@ -2967,7 +3240,8 @@
     "console": "Game Gear",
     "title": "Mickey's Ultimate Challenge",
     "id": "g0415",
-    "cover": "/covers/g0415.png"
+    "cover": "/covers/g0415.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
@@ -2982,7 +3256,8 @@
     "console": "Game Gear",
     "title": "Streets of Rage 2",
     "id": "g0417",
-    "cover": "/covers/g0417.png"
+    "cover": "/covers/g0417.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
@@ -2996,133 +3271,152 @@
     "console": "Game Gear",
     "title": "Wonder Boy: The Dragon's Trap",
     "id": "g0419",
-    "cover": "/covers/g0419.png"
+    "cover": "/covers/g0419.png",
+    "releaseYear": 2017
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Woody Pop",
     "id": "g0420",
-    "cover": "/covers/g0420.png"
+    "cover": "/covers/g0420.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Radiant Silvergun",
     "id": "g0421",
-    "cover": "/covers/g0421.png"
+    "cover": "/covers/g0421.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Burning Rangers",
     "id": "g0422",
-    "cover": "/covers/g0422.png"
+    "cover": "/covers/g0422.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Sega Touring Car Championship",
     "id": "g0423",
-    "cover": "/covers/g0423.png"
+    "cover": "/covers/g0423.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Die Hard Arcade",
     "id": "g0424",
-    "cover": "/covers/g0424.png"
+    "cover": "/covers/g0424.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Daytona USA",
     "id": "g0425",
-    "cover": "/covers/g0425.png"
+    "cover": "/covers/g0425.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "The House of the Dead",
     "id": "g0426",
-    "cover": "/covers/g0426.png"
+    "cover": "/covers/g0426.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Fighting Vipers",
     "id": "g0427",
-    "cover": "/covers/g0427.png"
+    "cover": "/covers/g0427.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Shining the Holy Ark",
     "id": "g0428",
-    "cover": "/covers/g0428.png"
+    "cover": "/covers/g0428.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Dungeons & Dragons Collection",
     "id": "g0429",
-    "cover": "/covers/g0429.png"
+    "cover": "/covers/g0429.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Saturn",
     "title": "Albert Odyssey: Legend of Eldean",
     "id": "g0430",
-    "cover": "/covers/g0430.png"
+    "cover": "/covers/g0430.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Ikaruga",
     "id": "g0431",
-    "cover": "/covers/g0431.png"
+    "cover": "/covers/g0431.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Rez",
     "id": "g0432",
-    "cover": "/covers/g0432.png"
+    "cover": "/covers/g0432.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Sonic Adventure",
     "id": "g0433",
-    "cover": "/covers/g0433.png"
+    "cover": "/covers/g0433.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Virtua Tennis 2",
     "id": "g0434",
-    "cover": "/covers/g0434.png"
+    "cover": "/covers/g0434.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "ChuChu Rocket!",
     "id": "g0435",
-    "cover": "/covers/g0435.png"
+    "cover": "/covers/g0435.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "The Typing of the Dead",
     "id": "g0436",
-    "cover": "/covers/g0436.png"
+    "cover": "/covers/g0436.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Grandia II",
     "id": "g0437",
-    "cover": "/covers/g0437.png"
+    "cover": "/covers/g0437.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
@@ -3136,14 +3430,16 @@
     "console": "Dreamcast",
     "title": "Resident Evil 3: Nemesis",
     "id": "g0439",
-    "cover": "/covers/g0439.png"
+    "cover": "/covers/g0439.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Dead or Alive 2",
     "id": "g0440",
-    "cover": "/covers/g0440.png"
+    "cover": "/covers/g0440.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
@@ -3157,21 +3453,24 @@
     "console": "PlayStation",
     "title": "Final Fantasy VIII",
     "id": "g0442",
-    "cover": "/covers/g0442.png"
+    "cover": "/covers/g0442.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Gran Turismo",
     "id": "g0443",
-    "cover": "/covers/g0443.png"
+    "cover": "/covers/g0443.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Resident Evil 3: Nemesis",
     "id": "g0444",
-    "cover": "/covers/g0444.png"
+    "cover": "/covers/g0444.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
@@ -3185,7 +3484,8 @@
     "console": "PlayStation",
     "title": "Dino Crisis",
     "id": "g0446",
-    "cover": "/covers/g0446.png"
+    "cover": "/covers/g0446.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
@@ -3199,63 +3499,72 @@
     "console": "PlayStation",
     "title": "Crash Team Racing",
     "id": "g0448",
-    "cover": "/covers/g0448.png"
+    "cover": "/covers/g0448.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Vagrant Story",
     "id": "g0449",
-    "cover": "/covers/g0449.png"
+    "cover": "/covers/g0449.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Suikoden II",
     "id": "g0450",
-    "cover": "/covers/g0450.png"
+    "cover": "/covers/g0450.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Grand Theft Auto: Vice City",
     "id": "g0451",
-    "cover": "/covers/g0451.png"
+    "cover": "/covers/g0451.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Grand Theft Auto III",
     "id": "g0452",
-    "cover": "/covers/g0452.png"
+    "cover": "/covers/g0452.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Devil May Cry 3: Dante's Awakening",
     "id": "g0453",
-    "cover": "/covers/g0453.png"
+    "cover": "/covers/g0453.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Kingdom Hearts II",
     "id": "g0454",
-    "cover": "/covers/g0454.png"
+    "cover": "/covers/g0454.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Okami",
     "id": "g0455",
-    "cover": "/covers/g0455.png"
+    "cover": "/covers/g0455.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Bully",
     "id": "g0456",
-    "cover": "/covers/g0456.png"
+    "cover": "/covers/g0456.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
@@ -3276,7 +3585,8 @@
     "console": "PlayStation 2",
     "title": "Burnout 3: Takedown",
     "id": "g0459",
-    "cover": "/covers/g0459.png"
+    "cover": "/covers/g0459.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
@@ -3290,49 +3600,56 @@
     "console": "PSP",
     "title": "Grand Theft Auto: Vice City Stories",
     "id": "g0461",
-    "cover": "/covers/g0461.png"
+    "cover": "/covers/g0461.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Dissidia 012 Final Fantasy",
     "id": "g0462",
-    "cover": "/covers/g0462.png"
+    "cover": "/covers/g0462.png",
+    "releaseYear": 2011
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Persona 3 Portable",
     "id": "g0463",
-    "cover": "/covers/g0463.png"
+    "cover": "/covers/g0463.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "LittleBigPlanet",
     "id": "g0464",
-    "cover": "/covers/g0464.png"
+    "cover": "/covers/g0464.png",
+    "releaseYear": 2009
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Wipeout Pure",
     "id": "g0465",
-    "cover": "/covers/g0465.png"
+    "cover": "/covers/g0465.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Final Fantasy Tactics: The War of the Lions",
     "id": "g0466",
-    "cover": "/covers/g0466.png"
+    "cover": "/covers/g0466.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Jeanne d'Arc",
     "id": "g0467",
-    "cover": "/covers/g0467.png"
+    "cover": "/covers/g0467.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
@@ -3346,28 +3663,32 @@
     "console": "PSP",
     "title": "Midnight Club 3: DUB Edition",
     "id": "g0469",
-    "cover": "/covers/g0469.png"
+    "cover": "/covers/g0469.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Burnout Legends",
     "id": "g0470",
-    "cover": "/covers/g0470.png"
+    "cover": "/covers/g0470.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Pokémon Argent / Or",
     "id": "g0471",
-    "cover": "/covers/g0471.png"
+    "cover": "/covers/g0471.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Super Mario Land",
     "id": "g0472",
-    "cover": "/covers/g0472.png"
+    "cover": "/covers/g0472.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
@@ -3395,70 +3716,80 @@
     "console": "Game Boy",
     "title": "Donkey Kong Land",
     "id": "g0476",
-    "cover": "/covers/g0476.png"
+    "cover": "/covers/g0476.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Donkey Kong Land 2",
     "id": "g0477",
-    "cover": "/covers/g0477.png"
+    "cover": "/covers/g0477.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Donkey Kong Land III",
     "id": "g0478",
-    "cover": "/covers/g0478.png"
+    "cover": "/covers/g0478.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Wario Land II",
     "id": "g0479",
-    "cover": "/covers/g0479.png"
+    "cover": "/covers/g0479.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Wario Land 3",
     "id": "g0480",
-    "cover": "/covers/g0480.png"
+    "cover": "/covers/g0480.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Pokémon Pinball",
     "id": "g0481",
-    "cover": "/covers/g0481.png"
+    "cover": "/covers/g0481.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Pokémon Puzzle Challenge",
     "id": "g0482",
-    "cover": "/covers/g0482.png"
+    "cover": "/covers/g0482.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Pokémon Trading Card Game 2",
     "id": "g0483",
-    "cover": "/covers/g0483.png"
+    "cover": "/covers/g0483.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "The Legend of Zelda: Link’s Awakening",
     "id": "g0484",
-    "cover": "/covers/g0484.png"
+    "cover": "/covers/g0484.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Gargoyle’s Quest",
     "id": "g0485",
-    "cover": "/covers/g0485.png"
+    "cover": "/covers/g0485.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
@@ -3486,7 +3817,8 @@
     "console": "Game Boy",
     "title": "Operation C",
     "id": "g0489",
-    "cover": "/covers/g0489.png"
+    "cover": "/covers/g0489.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
@@ -3508,28 +3840,32 @@
     "console": "Game Boy",
     "title": "Mega Man II",
     "id": "g0492",
-    "cover": "/covers/g0492.png"
+    "cover": "/covers/g0492.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Mega Man III",
     "id": "g0493",
-    "cover": "/covers/g0493.png"
+    "cover": "/covers/g0493.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Mega Man IV",
     "id": "g0494",
-    "cover": "/covers/g0494.png"
+    "cover": "/covers/g0494.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy",
     "title": "Mega Man V",
     "id": "g0495",
-    "cover": "/covers/g0495.png"
+    "cover": "/covers/g0495.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
@@ -3558,7 +3894,8 @@
     "console": "Game Boy",
     "title": "The Sword of Hope II",
     "id": "g0499",
-    "cover": "/covers/g0499.png"
+    "cover": "/covers/g0499.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
@@ -3572,7 +3909,8 @@
     "console": "Game Boy Color",
     "title": "Pokémon Bleu",
     "id": "g0501",
-    "cover": "/covers/g0501.png"
+    "cover": "/covers/g0501.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
@@ -3586,14 +3924,16 @@
     "console": "Game Boy Color",
     "title": "Pokémon Puzzle Challenge",
     "id": "g0503",
-    "cover": "/covers/g0503.png"
+    "cover": "/covers/g0503.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Pokémon Puzzle League",
     "id": "g0504",
-    "cover": "/covers/g0504.png"
+    "cover": "/covers/g0504.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
@@ -3614,7 +3954,8 @@
     "console": "Game Boy Color",
     "title": "Wario Land II",
     "id": "g0507",
-    "cover": "/covers/g0507.png"
+    "cover": "/covers/g0507.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
@@ -3643,14 +3984,16 @@
     "console": "Game Boy Color",
     "title": "Perfect Dark",
     "id": "g0511",
-    "cover": "/covers/g0511.png"
+    "cover": "/covers/g0511.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Resident Evil Gaiden",
     "id": "g0512",
-    "cover": "/covers/g0512.png"
+    "cover": "/covers/g0512.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
@@ -3664,21 +4007,24 @@
     "console": "Game Boy Color",
     "title": "Cannon Fodder",
     "id": "g0514",
-    "cover": "/covers/g0514.png"
+    "cover": "/covers/g0514.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Tomb Raider: Curse of the Sword",
     "id": "g0515",
-    "cover": "/covers/g0515.png"
+    "cover": "/covers/g0515.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Bugs Bunny: Crazy Castle 3",
     "id": "g0516",
-    "cover": "/covers/g0516.png"
+    "cover": "/covers/g0516.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
@@ -3692,28 +4038,32 @@
     "console": "Game Boy Color",
     "title": "Hamtaro: Ham-Hams Unite!",
     "id": "g0518",
-    "cover": "/covers/g0518.png"
+    "cover": "/covers/g0518.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Hamtaro: Ham-Ham Heartbreak",
     "id": "g0519",
-    "cover": "/covers/g0519.png"
+    "cover": "/covers/g0519.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Mr. Driller",
     "id": "g0520",
-    "cover": "/covers/g0520.png"
+    "cover": "/covers/g0520.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "Rayman",
     "id": "g0521",
-    "cover": "/covers/g0521.png"
+    "cover": "/covers/g0521.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
@@ -3749,7 +4099,8 @@
     "console": "Game Boy Color",
     "title": "Pocket Bomberman",
     "id": "g0526",
-    "cover": "/covers/g0526.png"
+    "cover": "/covers/g0526.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Nintendo",
@@ -3770,28 +4121,32 @@
     "console": "Game Boy Color",
     "title": "Wendy: Every Witch Way",
     "id": "g0529",
-    "cover": "/covers/g0529.png"
+    "cover": "/covers/g0529.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
     "title": "The Fish Files",
     "id": "g0530",
-    "cover": "/covers/g0530.png"
+    "cover": "/covers/g0530.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Banjo-Tooie",
     "id": "g0531",
-    "cover": "/covers/g0531.png"
+    "cover": "/covers/g0531.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Paper Mario",
     "id": "g0532",
-    "cover": "/covers/g0532.png"
+    "cover": "/covers/g0532.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
@@ -3805,35 +4160,40 @@
     "console": "Nintendo 64",
     "title": "Mario Party",
     "id": "g0534",
-    "cover": "/covers/g0534.png"
+    "cover": "/covers/g0534.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Mario Party 3",
     "id": "g0535",
-    "cover": "/covers/g0535.png"
+    "cover": "/covers/g0535.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Pokémon Stadium 2",
     "id": "g0536",
-    "cover": "/covers/g0536.png"
+    "cover": "/covers/g0536.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Pokémon Puzzle League",
     "id": "g0537",
-    "cover": "/covers/g0537.png"
+    "cover": "/covers/g0537.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Kirby 64: The Crystal Shards",
     "id": "g0538",
-    "cover": "/covers/g0538.png"
+    "cover": "/covers/g0538.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
@@ -3847,7 +4207,8 @@
     "console": "Nintendo 64",
     "title": "Excitebike 64",
     "id": "g0540",
-    "cover": "/covers/g0540.png"
+    "cover": "/covers/g0540.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
@@ -3861,28 +4222,32 @@
     "console": "Nintendo 64",
     "title": "WWF No Mercy",
     "id": "g0542",
-    "cover": "/covers/g0542.png"
+    "cover": "/covers/g0542.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Mario Golf",
     "id": "g0543",
-    "cover": "/covers/g0543.png"
+    "cover": "/covers/g0543.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Harvest Moon 64",
     "id": "g0544",
-    "cover": "/covers/g0544.png"
+    "cover": "/covers/g0544.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Mischief Makers",
     "id": "g0545",
-    "cover": "/covers/g0545.png"
+    "cover": "/covers/g0545.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Nintendo",
@@ -3896,21 +4261,24 @@
     "console": "Nintendo 64",
     "title": "Mystical Ninja Starring Goemon",
     "id": "g0547",
-    "cover": "/covers/g0547.png"
+    "cover": "/covers/g0547.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Blast Corps",
     "id": "g0548",
-    "cover": "/covers/g0548.png"
+    "cover": "/covers/g0548.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Jet Force Gemini",
     "id": "g0549",
-    "cover": "/covers/g0549.png"
+    "cover": "/covers/g0549.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
@@ -3924,21 +4292,24 @@
     "console": "Nintendo 64",
     "title": "Doom 64",
     "id": "g0551",
-    "cover": "/covers/g0551.png"
+    "cover": "/covers/g0551.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Quake II",
     "id": "g0552",
-    "cover": "/covers/g0552.png"
+    "cover": "/covers/g0552.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Resident Evil 2",
     "id": "g0553",
-    "cover": "/covers/g0553.png"
+    "cover": "/covers/g0553.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
@@ -3952,42 +4323,48 @@
     "console": "Nintendo 64",
     "title": "Ridge Racer 64",
     "id": "g0555",
-    "cover": "/covers/g0555.png"
+    "cover": "/covers/g0555.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "International Superstar Soccer 64",
     "id": "g0556",
-    "cover": "/covers/g0556.png"
+    "cover": "/covers/g0556.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Pilotwings 64",
     "id": "g0557",
-    "cover": "/covers/g0557.png"
+    "cover": "/covers/g0557.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Body Harvest",
     "id": "g0558",
-    "cover": "/covers/g0558.png"
+    "cover": "/covers/g0558.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Beetle Adventure Racing",
     "id": "g0559",
-    "cover": "/covers/g0559.png"
+    "cover": "/covers/g0559.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Nintendo",
     "console": "Nintendo 64",
     "title": "Snowboard Kids 2",
     "id": "g0560",
-    "cover": "/covers/g0560.png"
+    "cover": "/covers/g0560.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
@@ -4001,28 +4378,32 @@
     "console": "Master System",
     "title": "Sonic Chaos",
     "id": "g0562",
-    "cover": "/covers/g0562.png"
+    "cover": "/covers/g0562.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Sonic Blast",
     "id": "g0563",
-    "cover": "/covers/g0563.png"
+    "cover": "/covers/g0563.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Wonder Boy in Monster World",
     "id": "g0564",
-    "cover": "/covers/g0564.png"
+    "cover": "/covers/g0564.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Wonder Boy III: The Dragon’s Trap",
     "id": "g0565",
-    "cover": "/covers/g0565.png"
+    "cover": "/covers/g0565.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Sega",
@@ -4036,7 +4417,8 @@
     "console": "Master System",
     "title": "Asterix and the Great Rescue",
     "id": "g0567",
-    "cover": "/covers/g0567.png"
+    "cover": "/covers/g0567.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
@@ -4050,7 +4432,8 @@
     "console": "Master System",
     "title": "Deep Duck Trouble Starring Donald Duck",
     "id": "g0569",
-    "cover": "/covers/g0569.png"
+    "cover": "/covers/g0569.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
@@ -4064,28 +4447,32 @@
     "console": "Master System",
     "title": "Land of Illusion Starring Mickey Mouse",
     "id": "g0571",
-    "cover": "/covers/g0571.png"
+    "cover": "/covers/g0571.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "The Ninja",
     "id": "g0572",
-    "cover": "/covers/g0572.png"
+    "cover": "/covers/g0572.png",
+    "releaseYear": 2022
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Kenseiden",
     "id": "g0573",
-    "cover": "/covers/g0573.png"
+    "cover": "/covers/g0573.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Power Strike",
     "id": "g0574",
-    "cover": "/covers/g0574.png"
+    "cover": "/covers/g0574.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Sega",
@@ -4113,14 +4500,16 @@
     "console": "Master System",
     "title": "Rastan",
     "id": "g0578",
-    "cover": "/covers/g0578.png"
+    "cover": "/covers/g0578.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Psycho Fox",
     "id": "g0579",
-    "cover": "/covers/g0579.png"
+    "cover": "/covers/g0579.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Sega",
@@ -4163,14 +4552,16 @@
     "console": "Master System",
     "title": "Choplifter",
     "id": "g0585",
-    "cover": "/covers/g0585.png"
+    "cover": "/covers/g0585.png",
+    "releaseYear": 1982
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Enduro Racer",
     "id": "g0586",
-    "cover": "/covers/g0586.png"
+    "cover": "/covers/g0586.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Sega",
@@ -4184,21 +4575,24 @@
     "console": "Master System",
     "title": "Master of Darkness",
     "id": "g0588",
-    "cover": "/covers/g0588.png"
+    "cover": "/covers/g0588.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Lemmings",
     "id": "g0589",
-    "cover": "/covers/g0589.png"
+    "cover": "/covers/g0589.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sega",
     "console": "Master System",
     "title": "Aerial Assault",
     "id": "g0590",
-    "cover": "/covers/g0590.png"
+    "cover": "/covers/g0590.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
@@ -4233,14 +4627,16 @@
     "console": "Mega Drive / Genesis",
     "title": "Streets of Rage",
     "id": "g0595",
-    "cover": "/covers/g0595.png"
+    "cover": "/covers/g0595.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Streets of Rage 3",
     "id": "g0596",
-    "cover": "/covers/g0596.png"
+    "cover": "/covers/g0596.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
@@ -4254,7 +4650,8 @@
     "console": "Mega Drive / Genesis",
     "title": "Shining in the Darkness",
     "id": "g0598",
-    "cover": "/covers/g0598.png"
+    "cover": "/covers/g0598.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
@@ -4268,56 +4665,64 @@
     "console": "Mega Drive / Genesis",
     "title": "Beyond Oasis",
     "id": "g0600",
-    "cover": "/covers/g0600.png"
+    "cover": "/covers/g0600.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Light Crusader",
     "id": "g0601",
-    "cover": "/covers/g0601.png"
+    "cover": "/covers/g0601.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Dynamite Headdy",
     "id": "g0602",
-    "cover": "/covers/g0602.png"
+    "cover": "/covers/g0602.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Rocket Knight Adventures",
     "id": "g0603",
-    "cover": "/covers/g0603.png"
+    "cover": "/covers/g0603.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Castlevania: Bloodlines",
     "id": "g0604",
-    "cover": "/covers/g0604.png"
+    "cover": "/covers/g0604.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Contra: Hard Corps",
     "id": "g0605",
-    "cover": "/covers/g0605.png"
+    "cover": "/covers/g0605.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Ecco the Dolphin",
     "id": "g0606",
-    "cover": "/covers/g0606.png"
+    "cover": "/covers/g0606.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Ecco: The Tides of Time",
     "id": "g0607",
-    "cover": "/covers/g0607.png"
+    "cover": "/covers/g0607.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
@@ -4338,7 +4743,8 @@
     "console": "Mega Drive / Genesis",
     "title": "World of Illusion Starring Mickey Mouse and Donald Duck",
     "id": "g0610",
-    "cover": "/covers/g0610.png"
+    "cover": "/covers/g0610.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
@@ -4352,42 +4758,48 @@
     "console": "Mega Drive / Genesis",
     "title": "Earthworm Jim 2",
     "id": "g0612",
-    "cover": "/covers/g0612.png"
+    "cover": "/covers/g0612.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Alien Soldier",
     "id": "g0613",
-    "cover": "/covers/g0613.png"
+    "cover": "/covers/g0613.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Thunder Force III",
     "id": "g0614",
-    "cover": "/covers/g0614.png"
+    "cover": "/covers/g0614.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Herzog Zwei",
     "id": "g0615",
-    "cover": "/covers/g0615.png"
+    "cover": "/covers/g0615.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "General Chaos",
     "id": "g0616",
-    "cover": "/covers/g0616.png"
+    "cover": "/covers/g0616.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Micro Machines 2: Turbo Tournament",
     "id": "g0617",
-    "cover": "/covers/g0617.png"
+    "cover": "/covers/g0617.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Sega",
@@ -4401,14 +4813,16 @@
     "console": "Mega Drive / Genesis",
     "title": "Splatterhouse 2",
     "id": "g0619",
-    "cover": "/covers/g0619.png"
+    "cover": "/covers/g0619.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
     "console": "Mega Drive / Genesis",
     "title": "Alien 3",
     "id": "g0620",
-    "cover": "/covers/g0620.png"
+    "cover": "/covers/g0620.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
@@ -4429,21 +4843,24 @@
     "console": "Game Gear",
     "title": "Sonic Blast",
     "id": "g0623",
-    "cover": "/covers/g0623.png"
+    "cover": "/covers/g0623.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Sonic Drift 2",
     "id": "g0624",
-    "cover": "/covers/g0624.png"
+    "cover": "/covers/g0624.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Sonic Labyrinth",
     "id": "g0625",
-    "cover": "/covers/g0625.png"
+    "cover": "/covers/g0625.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
@@ -4457,7 +4874,8 @@
     "console": "Game Gear",
     "title": "Shining Force Gaiden: Final Conflict",
     "id": "g0627",
-    "cover": "/covers/g0627.png"
+    "cover": "/covers/g0627.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
@@ -4478,21 +4896,24 @@
     "console": "Game Gear",
     "title": "Wonder Boy: The Dragon’s Trap",
     "id": "g0630",
-    "cover": "/covers/g0630.png"
+    "cover": "/covers/g0630.png",
+    "releaseYear": 2017
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Wonder Boy in Monster World",
     "id": "g0631",
-    "cover": "/covers/g0631.png"
+    "cover": "/covers/g0631.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Land of Illusion Starring Mickey Mouse",
     "id": "g0632",
-    "cover": "/covers/g0632.png"
+    "cover": "/covers/g0632.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Sega",
@@ -4506,7 +4927,8 @@
     "console": "Game Gear",
     "title": "Deep Duck Trouble Starring Donald Duck",
     "id": "g0634",
-    "cover": "/covers/g0634.png"
+    "cover": "/covers/g0634.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Sega",
@@ -4534,14 +4956,16 @@
     "console": "Game Gear",
     "title": "Out Run",
     "id": "g0638",
-    "cover": "/covers/g0638.png"
+    "cover": "/covers/g0638.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Space Harrier",
     "id": "g0639",
-    "cover": "/covers/g0639.png"
+    "cover": "/covers/g0639.png",
+    "releaseYear": 1985
   },
   {
     "maker": "Sega",
@@ -4569,14 +4993,16 @@
     "console": "Game Gear",
     "title": "Tails Adventure",
     "id": "g0643",
-    "cover": "/covers/g0643.png"
+    "cover": "/covers/g0643.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Baku Baku Animal",
     "id": "g0644",
-    "cover": "/covers/g0644.png"
+    "cover": "/covers/g0644.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
@@ -4590,21 +5016,24 @@
     "console": "Game Gear",
     "title": "Crystal Warriors",
     "id": "g0646",
-    "cover": "/covers/g0646.png"
+    "cover": "/covers/g0646.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Factory Panic",
     "id": "g0647",
-    "cover": "/covers/g0647.png"
+    "cover": "/covers/g0647.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
     "console": "Game Gear",
     "title": "Sylvan Tale",
     "id": "g0648",
-    "cover": "/covers/g0648.png"
+    "cover": "/covers/g0648.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sega",
@@ -4618,21 +5047,24 @@
     "console": "Game Gear",
     "title": "Arena: Maze of Death",
     "id": "g0650",
-    "cover": "/covers/g0650.png"
+    "cover": "/covers/g0650.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Shenmue II",
     "id": "g0681",
-    "cover": "/covers/g0681.png"
+    "cover": "/covers/g0681.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Power Stone",
     "id": "g0682",
-    "cover": "/covers/g0682.png"
+    "cover": "/covers/g0682.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
@@ -4646,7 +5078,8 @@
     "console": "Dreamcast",
     "title": "Street Fighter III: 3rd Strike",
     "id": "g0684",
-    "cover": "/covers/g0684.png"
+    "cover": "/covers/g0684.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
@@ -4660,14 +5093,16 @@
     "console": "Dreamcast",
     "title": "Garou: Mark of the Wolves",
     "id": "g0686",
-    "cover": "/covers/g0686.png"
+    "cover": "/covers/g0686.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Guilty Gear X",
     "id": "g0687",
-    "cover": "/covers/g0687.png"
+    "cover": "/covers/g0687.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
@@ -4688,14 +5123,16 @@
     "console": "Dreamcast",
     "title": "Metropolis Street Racer",
     "id": "g0690",
-    "cover": "/covers/g0690.png"
+    "cover": "/covers/g0690.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "F355 Challenge",
     "id": "g0691",
-    "cover": "/covers/g0691.png"
+    "cover": "/covers/g0691.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
@@ -4709,28 +5146,32 @@
     "console": "Dreamcast",
     "title": "Space Channel 5",
     "id": "g0693",
-    "cover": "/covers/g0693.png"
+    "cover": "/covers/g0693.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Space Channel 5: Part 2",
     "id": "g0694",
-    "cover": "/covers/g0694.png"
+    "cover": "/covers/g0694.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Samba de Amigo",
     "id": "g0695",
-    "cover": "/covers/g0695.png"
+    "cover": "/covers/g0695.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Seaman",
     "id": "g0696",
-    "cover": "/covers/g0696.png"
+    "cover": "/covers/g0696.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
@@ -4751,28 +5192,32 @@
     "console": "Dreamcast",
     "title": "Bangai-O",
     "id": "g0699",
-    "cover": "/covers/g0699.png"
+    "cover": "/covers/g0699.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Giga Wing 2",
     "id": "g0700",
-    "cover": "/covers/g0700.png"
+    "cover": "/covers/g0700.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Zero Gunner 2",
     "id": "g0701",
-    "cover": "/covers/g0701.png"
+    "cover": "/covers/g0701.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Mars Matrix",
     "id": "g0702",
-    "cover": "/covers/g0702.png"
+    "cover": "/covers/g0702.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
@@ -4786,42 +5231,48 @@
     "console": "Dreamcast",
     "title": "Dynamite Cop",
     "id": "g0704",
-    "cover": "/covers/g0704.png"
+    "cover": "/covers/g0704.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Blue Stinger",
     "id": "g0705",
-    "cover": "/covers/g0705.png"
+    "cover": "/covers/g0705.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Illbleed",
     "id": "g0706",
-    "cover": "/covers/g0706.png"
+    "cover": "/covers/g0706.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Toy Commander",
     "id": "g0707",
-    "cover": "/covers/g0707.png"
+    "cover": "/covers/g0707.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Pen Pen TriIcelon",
     "id": "g0708",
-    "cover": "/covers/g0708.png"
+    "cover": "/covers/g0708.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sega",
     "console": "Dreamcast",
     "title": "Tokyo Xtreme Racer 2",
     "id": "g0709",
-    "cover": "/covers/g0709.png"
+    "cover": "/covers/g0709.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sega",
@@ -4842,21 +5293,24 @@
     "console": "PlayStation",
     "title": "Chrono Cross",
     "id": "g0712",
-    "cover": "/covers/g0712.png"
+    "cover": "/covers/g0712.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Xenogears",
     "id": "g0713",
-    "cover": "/covers/g0713.png"
+    "cover": "/covers/g0713.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Suikoden",
     "id": "g0714",
-    "cover": "/covers/g0714.png"
+    "cover": "/covers/g0714.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sony",
@@ -4877,56 +5331,64 @@
     "console": "PlayStation",
     "title": "Breath of Fire III",
     "id": "g0717",
-    "cover": "/covers/g0717.png"
+    "cover": "/covers/g0717.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Breath of Fire IV",
     "id": "g0718",
-    "cover": "/covers/g0718.png"
+    "cover": "/covers/g0718.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Alundra",
     "id": "g0719",
-    "cover": "/covers/g0719.png"
+    "cover": "/covers/g0719.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Parasite Eve",
     "id": "g0720",
-    "cover": "/covers/g0720.png"
+    "cover": "/covers/g0720.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Parasite Eve II",
     "id": "g0721",
-    "cover": "/covers/g0721.png"
+    "cover": "/covers/g0721.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Dino Crisis 2",
     "id": "g0722",
-    "cover": "/covers/g0722.png"
+    "cover": "/covers/g0722.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Resident Evil",
     "id": "g0723",
-    "cover": "/covers/g0723.png"
+    "cover": "/covers/g0723.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Ape Escape",
     "id": "g0724",
-    "cover": "/covers/g0724.png"
+    "cover": "/covers/g0724.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
@@ -4947,14 +5409,16 @@
     "console": "PlayStation",
     "title": "Spyro 2: Gateway to Glimmer",
     "id": "g0727",
-    "cover": "/covers/g0727.png"
+    "cover": "/covers/g0727.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Spyro: Year of the Dragon",
     "id": "g0728",
-    "cover": "/covers/g0728.png"
+    "cover": "/covers/g0728.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sony",
@@ -4968,21 +5432,24 @@
     "console": "PlayStation",
     "title": "Crash Bandicoot 2: Cortex Strikes Back",
     "id": "g0730",
-    "cover": "/covers/g0730.png"
+    "cover": "/covers/g0730.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Tomb Raider II",
     "id": "g0731",
-    "cover": "/covers/g0731.png"
+    "cover": "/covers/g0731.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Tomb Raider III",
     "id": "g0732",
-    "cover": "/covers/g0732.png"
+    "cover": "/covers/g0732.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sony",
@@ -5010,7 +5477,8 @@
     "console": "PlayStation",
     "title": "Driver",
     "id": "g0736",
-    "cover": "/covers/g0736.png"
+    "cover": "/covers/g0736.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
@@ -5024,21 +5492,24 @@
     "console": "PlayStation",
     "title": "Bushido Blade",
     "id": "g0738",
-    "cover": "/covers/g0738.png"
+    "cover": "/covers/g0738.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Tenchu: Stealth Assassins",
     "id": "g0739",
-    "cover": "/covers/g0739.png"
+    "cover": "/covers/g0739.png",
+    "releaseYear": 1998
   },
   {
     "maker": "Sony",
     "console": "PlayStation",
     "title": "Klonoa: Door to Phantomile",
     "id": "g0740",
-    "cover": "/covers/g0740.png"
+    "cover": "/covers/g0740.png",
+    "releaseYear": 1997
   },
   {
     "maker": "Sony",
@@ -5052,28 +5523,32 @@
     "console": "PlayStation 2",
     "title": "Kingdom Hearts: Chain of Memories",
     "id": "g0742",
-    "cover": "/covers/g0742.png"
+    "cover": "/covers/g0742.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Final Fantasy XII",
     "id": "g0743",
-    "cover": "/covers/g0743.png"
+    "cover": "/covers/g0743.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Final Fantasy X-2",
     "id": "g0744",
-    "cover": "/covers/g0744.png"
+    "cover": "/covers/g0744.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Persona 4",
     "id": "g0745",
-    "cover": "/covers/g0745.png"
+    "cover": "/covers/g0745.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Sony",
@@ -5094,14 +5569,16 @@
     "console": "PlayStation 2",
     "title": "Ōkami",
     "id": "g0748",
-    "cover": "/covers/g0748.png"
+    "cover": "/covers/g0748.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Jak 3",
     "id": "g0749",
-    "cover": "/covers/g0749.png"
+    "cover": "/covers/g0749.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
@@ -5115,70 +5592,80 @@
     "console": "PlayStation 2",
     "title": "Ratchet & Clank: Going Commando",
     "id": "g0751",
-    "cover": "/covers/g0751.png"
+    "cover": "/covers/g0751.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Ratchet & Clank: Up Your Arsenal",
     "id": "g0752",
-    "cover": "/covers/g0752.png"
+    "cover": "/covers/g0752.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Sly 2: Band of Thieves",
     "id": "g0753",
-    "cover": "/covers/g0753.png"
+    "cover": "/covers/g0753.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Sly 3: Honor Among Thieves",
     "id": "g0754",
-    "cover": "/covers/g0754.png"
+    "cover": "/covers/g0754.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Prince of Persia: The Two Thrones",
     "id": "g0755",
-    "cover": "/covers/g0755.png"
+    "cover": "/covers/g0755.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Beyond Good & Evil",
     "id": "g0756",
-    "cover": "/covers/g0756.png"
+    "cover": "/covers/g0756.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Viewtiful Joe",
     "id": "g0757",
-    "cover": "/covers/g0757.png"
+    "cover": "/covers/g0757.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Devil May Cry",
     "id": "g0758",
-    "cover": "/covers/g0758.png"
+    "cover": "/covers/g0758.png",
+    "releaseYear": 2001
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Devil May Cry 2",
     "id": "g0759",
-    "cover": "/covers/g0759.png"
+    "cover": "/covers/g0759.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "SSX 3",
     "id": "g0760",
-    "cover": "/covers/g0760.png"
+    "cover": "/covers/g0760.png",
+    "releaseYear": 2003
   },
   {
     "maker": "Sony",
@@ -5192,49 +5679,56 @@
     "console": "PlayStation 2",
     "title": "TimeSplitters 2",
     "id": "g0762",
-    "cover": "/covers/g0762.png"
+    "cover": "/covers/g0762.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "TimeSplitters: Future Perfect",
     "id": "g0763",
-    "cover": "/covers/g0763.png"
+    "cover": "/covers/g0763.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Soulcalibur II",
     "id": "g0764",
-    "cover": "/covers/g0764.png"
+    "cover": "/covers/g0764.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Ace Combat 5: The Unsung War",
     "id": "g0765",
-    "cover": "/covers/g0765.png"
+    "cover": "/covers/g0765.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Persona 3",
     "id": "g0766",
-    "cover": "/covers/g0766.png"
+    "cover": "/covers/g0766.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Ratchet: Deadlocked",
     "id": "g0767",
-    "cover": "/covers/g0767.png"
+    "cover": "/covers/g0767.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PlayStation 2",
     "title": "Sly Cooper and the Thievius Raccoonus",
     "id": "g0768",
-    "cover": "/covers/g0768.png"
+    "cover": "/covers/g0768.png",
+    "releaseYear": 2002
   },
   {
     "maker": "Sony",
@@ -5248,42 +5742,48 @@
     "console": "PlayStation 2",
     "title": "Grand Theft Auto: Vice City Stories",
     "id": "g0770",
-    "cover": "/covers/g0770.png"
+    "cover": "/covers/g0770.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "God of War: Ghost of Sparta",
     "id": "g0771",
-    "cover": "/covers/g0771.png"
+    "cover": "/covers/g0771.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Monster Hunter Freedom",
     "id": "g0772",
-    "cover": "/covers/g0772.png"
+    "cover": "/covers/g0772.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Monster Hunter Freedom 2",
     "id": "g0773",
-    "cover": "/covers/g0773.png"
+    "cover": "/covers/g0773.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Monster Hunter Portable 3rd",
     "id": "g0774",
-    "cover": "/covers/g0774.png"
+    "cover": "/covers/g0774.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Tactics Ogre: Let Us Cling Together",
     "id": "g0775",
-    "cover": "/covers/g0775.png"
+    "cover": "/covers/g0775.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Sony",
@@ -5298,7 +5798,8 @@
     "console": "PSP",
     "title": "Final Fantasy II",
     "id": "g0777",
-    "cover": "/covers/g0777.png"
+    "cover": "/covers/g0777.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Sony",
@@ -5312,21 +5813,24 @@
     "console": "PSP",
     "title": "Final Fantasy IV: The Complete Collection",
     "id": "g0779",
-    "cover": "/covers/g0779.png"
+    "cover": "/covers/g0779.png",
+    "releaseYear": 2011
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Persona 2: Innocent Sin",
     "id": "g0780",
-    "cover": "/covers/g0780.png"
+    "cover": "/covers/g0780.png",
+    "releaseYear": 1999
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Persona 2: Eternal Punishment",
     "id": "g0781",
-    "cover": "/covers/g0781.png"
+    "cover": "/covers/g0781.png",
+    "releaseYear": 2000
   },
   {
     "maker": "Sony",
@@ -5340,7 +5844,8 @@
     "console": "PSP",
     "title": "The 3rd Birthday",
     "id": "g0783",
-    "cover": "/covers/g0783.png"
+    "cover": "/covers/g0783.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Sony",
@@ -5361,14 +5866,16 @@
     "console": "PSP",
     "title": "Dissidia Final Fantasy",
     "id": "g0786",
-    "cover": "/covers/g0786.png"
+    "cover": "/covers/g0786.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Kingdom Hearts: Birth by Sleep",
     "id": "g0787",
-    "cover": "/covers/g0787.png"
+    "cover": "/covers/g0787.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Sony",
@@ -5382,7 +5889,8 @@
     "console": "PSP",
     "title": "Valkyria Chronicles II",
     "id": "g0789",
-    "cover": "/covers/g0789.png"
+    "cover": "/covers/g0789.png",
+    "releaseYear": 2010
   },
   {
     "maker": "Sony",
@@ -5403,21 +5911,24 @@
     "console": "PSP",
     "title": "Jeanne d’Arc",
     "id": "g0792",
-    "cover": "/covers/g0792.png"
+    "cover": "/covers/g0792.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "LocoRoco",
     "id": "g0793",
-    "cover": "/covers/g0793.png"
+    "cover": "/covers/g0793.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "LocoRoco 2",
     "id": "g0794",
-    "cover": "/covers/g0794.png"
+    "cover": "/covers/g0794.png",
+    "releaseYear": 2008
   },
   {
     "maker": "Sony",
@@ -5431,34 +5942,39 @@
     "console": "PSP",
     "title": "Wipeout Pulse",
     "id": "g0796",
-    "cover": "/covers/g0796.png"
+    "cover": "/covers/g0796.png",
+    "releaseYear": 2007
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Metal Gear Acid 2",
     "id": "g0797",
-    "cover": "/covers/g0797.png"
+    "cover": "/covers/g0797.png",
+    "releaseYear": 2005
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Ridge Racer",
     "id": "g0798",
-    "cover": "/covers/g0798.png"
+    "cover": "/covers/g0798.png",
+    "releaseYear": 2004
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Syphon Filter: Dark Mirror",
     "id": "g0799",
-    "cover": "/covers/g0799.png"
+    "cover": "/covers/g0799.png",
+    "releaseYear": 2006
   },
   {
     "maker": "Sony",
     "console": "PSP",
     "title": "Exit",
     "id": "g0800",
-    "cover": "/covers/g0800.png"
+    "cover": "/covers/g0800.png",
+    "releaseYear": 2005
   }
 ]
