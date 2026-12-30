@@ -17,6 +17,7 @@ export default function PokemonRadar() {
   const [history, setHistory] = useState(loadHistory);
   const [soundOn, setSoundOn] = useState(true);
   const [historyOpen, setHistoryOpen] = useState(false);
+  const [resetConfirmOpen, setResetConfirmOpen] = useState(false);
   const timer = useRef(null);
   const scanAudio = useRef(null);
   const foundAudio = useRef(null);
@@ -65,14 +66,15 @@ export default function PokemonRadar() {
     document.body.appendChild(link);
     link.click();
     link.remove();
-    URL.revokeObjectURL(url);
+    // Laisser au moteur Chromium d'OBS le temps de prendre en charge le téléchargement.
+    window.setTimeout(() => URL.revokeObjectURL(url), 1500);
   }
 
   function resetHistory() {
-    if (!window.confirm("Supprimer définitivement tout l’historique des scans ?")) return;
     setHistory([]);
     setPokemonId(null);
     localStorage.removeItem(HISTORY_KEY);
+    setResetConfirmOpen(false);
   }
 
   return <main className="radar-page">
@@ -121,7 +123,7 @@ export default function PokemonRadar() {
         </div>
         <div className="history-drawer-actions">
           <button onClick={saveHistory} disabled={!history.length}>↓ SAUVEGARDER</button>
-          <button className="reset-history" onClick={resetHistory} disabled={!history.length}>↺ RESET</button>
+          <button className="reset-history" onClick={() => setResetConfirmOpen(true)} disabled={!history.length}>↺ RESET</button>
         </div>
         <div className="history-list">
           {!history.length ? <div className="history-empty"><span>✦</span><b>Aucune rencontre pour le moment</b><small>Les Pokémon détectés apparaîtront ici.</small></div> :
@@ -133,6 +135,17 @@ export default function PokemonRadar() {
         </div>
         <div className="history-drawer-foot">SAUVEGARDE AUTOMATIQUE SUR CET APPAREIL</div>
       </aside>
+    </div>}
+    {resetConfirmOpen && <div className="radar-confirm-backdrop" onClick={() => setResetConfirmOpen(false)}>
+      <section className="radar-confirm" role="dialog" aria-modal="true" aria-labelledby="radar-confirm-title" onClick={event => event.stopPropagation()}>
+        <div className="radar-confirm-kicker">ACTION IRRÉVERSIBLE</div>
+        <h2 id="radar-confirm-title">VIDER L’HISTORIQUE ?</h2>
+        <p>Les {history.length} rencontres enregistrées seront supprimées de cet appareil.</p>
+        <div className="radar-confirm-actions">
+          <button type="button" onClick={() => setResetConfirmOpen(false)}>ANNULER</button>
+          <button type="button" className="radar-confirm-danger" onClick={resetHistory}>CONFIRMER LE RESET</button>
+        </div>
+      </section>
     </div>}
   </main>;
 }

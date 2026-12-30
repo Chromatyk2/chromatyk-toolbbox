@@ -82,3 +82,13 @@
 .history-empty{margin:auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;color:#d9ecff}.history-empty span{font-size:48px;color:#ffdc68}.history-empty b{font-size:13px}.history-empty small{font-size:11px;color:#9ebbd8}
 .history-drawer-foot{border-top:1px solid #8cecff55;padding-top:13px;text-align:center;color:#8cecff;font-size:8px;font-weight:900;letter-spacing:1.2px}
 @media(max-width:800px){.radar-header-actions{gap:8px}.history-toggle{font-size:8px;padding:10px}.history-drawer{padding:20px 14px 12px}}
+
+/* Confirmation intégrée : évite window.confirm, non pris en charge de façon fiable dans OBS. */
+.radar-confirm-backdrop{position:fixed;z-index:11000;inset:0;display:grid;place-items:center;padding:20px;background:#020817cc;backdrop-filter:blur(5px)}
+.radar-confirm{width:min(420px,92vw);padding:24px;background:linear-gradient(160deg,#102c51,#07152d);border:2px solid #ff8da8;border-radius:10px;box-shadow:0 18px 55px #000b;color:#eff8ff}
+.radar-confirm-kicker{font-size:9px;font-weight:900;letter-spacing:2px;color:#ff8da8}
+.radar-confirm h2{margin:10px 0;font:22px "Archivo Black",Impact}
+.radar-confirm p{font-size:12px;line-height:1.6;color:#c5d8ed}
+.radar-confirm-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;flex-wrap:wrap}
+.radar-confirm-actions button{padding:11px 13px;border:1px solid #8cecff;border-radius:5px;background:#173a60;color:#eff8ff;font-size:10px;font-weight:900;cursor:pointer}
+.radar-confirm-actions .radar-confirm-danger{border-color:#ff8da8;background:#ff8da8;color:#142747}
