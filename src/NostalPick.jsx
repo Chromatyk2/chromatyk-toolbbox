@@ -205,9 +205,11 @@ export default function App() {
         </div>
         <div className="result-caption">
           {revealed && result ? <>
-            <span className="result-console">{result.maker} · {result.console}</span>
+            <span className="result-console">
+              {result.maker} · {result.console}
+              {result.releaseYear && <span className="result-release-year"> · {result.releaseYear}</span>}
+            </span>
             <h2>{result.title}</h2>
-            {result.releaseYear && <span className="result-year">SORTIE : {result.releaseYear}</span>}
             <p>Le hasard a choisi. À toi de jouer !</p>
           </> : <p>{phase === "shaking" ? "Quelque chose remue à l'intérieur…" : phase === "opening" ? "Le coffre révèle son secret !" : "Quel jeu culte vas-tu découvrir ?"}</p>}
         </div>

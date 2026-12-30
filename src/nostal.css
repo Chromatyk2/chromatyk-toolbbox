@@ -103,3 +103,6 @@ button{font:inherit}
 
 .result-year{display:inline-block;margin-top:7px;padding:5px 10px;border:1px solid #67ffe277;background:#071b21cc;color:#67ffe2;font:11px "DM Mono";letter-spacing:.14em;text-shadow:0 0 12px #00f5d055}
 .archive-details .archive-year{display:inline-block;align-self:flex-start;margin-top:1px;padding:3px 6px;border:1px solid #67ffe255;color:#67ffe2;font:8px "DM Mono";letter-spacing:.1em}
+
+/* Année de sortie affichée sur la même ligne que l'éditeur et la console. */
+.result-release-year{color:#fff;font-weight:700;letter-spacing:.08em;text-shadow:0 0 9px #67ffe277}

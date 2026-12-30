@@ -94,7 +94,12 @@ export default function ChromaScene() {
       <div className="game-meta">
         <div className="info-kicker">LE JEU DU MOMENT</div>
         <h1>{game?.title || "EN ATTENTE DU PROCHAIN PICK"}</h1>
-        <div className="console-name">{game ? `${game.maker}  /  ${game.console}` : "LANCE UN TIRAGE SUR NOSTAL’PICK"}</div>
+        <div className="console-name">
+          {game ? <>
+            {game.maker}  /  {game.console}
+            {game.releaseYear && <span className="scene-release-year">  /  {game.releaseYear}</span>}
+          </> : "LANCE UN TIRAGE SUR NOSTAL’PICK"}
+        </div>
       </div>
       <div className="rating-block">
         <div className="info-kicker">NOTE DU CHAT</div>

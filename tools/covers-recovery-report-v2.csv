@@ -1,0 +1,801 @@
+﻿ID;Jeu;Console;Résultat
+g0001;Super Mario Bros. 3;NES;Déjà valide
+g0002;The Legend of Zelda;NES;Déjà valide
+g0003;Super Mario Bros.;NES;Déjà valide
+g0004;Mega Man 2;NES;Déjà valide
+g0005;Metroid;NES;Déjà valide
+g0006;Castlevania III: Dracula's Curse;NES;Déjà valide
+g0007;Kirby's Adventure;NES;Déjà valide
+g0008;DuckTales;NES;Déjà valide
+g0009;Punch-Out!!;NES;Déjà valide
+g0010;Ninja Gaiden;NES;Déjà valide
+g0011;Contra / Probotector;NES;Déjà valide
+g0012;Super Mario Bros. 2;NES;Déjà valide
+g0013;Zelda II: The Adventure of Link;NES;Déjà valide
+g0014;Castlevania;NES;Déjà valide
+g0015;Final Fantasy;NES;Déjà valide
+g0016;Dragon Quest / Dragon Warrior;NES;Déjà valide
+g0017;Tetris;NES;Déjà valide
+g0018;Dr. Mario;NES;Déjà valide
+g0019;Mega Man 3;NES;Déjà valide
+g0020;Mega Man 4;NES;Déjà valide
+g0021;River City Ransom;NES;Déjà valide
+g0022;Double Dragon II: The Revenge;NES;Déjà valide
+g0023;Blaster Master;NES;Déjà valide
+g0024;Bionic Commando;NES;Déjà valide
+g0025;Batman: The Video Game;NES;Déjà valide
+g0026;Teenage Mutant Ninja Turtles II: The Arcade Game;NES;Déjà valide
+g0027;Teenage Mutant Ninja Turtles III: The Manhattan Project;NES;Déjà valide
+g0028;Battletoads;NES;Déjà valide
+g0029;Chip 'n Dale: Rescue Rangers;NES;Déjà valide
+g0030;Little Nemo: The Dream Master;NES;Déjà valide
+g0031;The Goonies II;NES;Déjà valide
+g0032;Bucky O’Hare;NES;Déjà valide
+g0033;Shadow of the Ninja;NES;Déjà valide
+g0034;Gargoyle's Quest II;NES;Déjà valide
+g0035;Crystalis;NES;Déjà valide
+g0036;Kid Icarus;NES;Déjà valide
+g0037;Excitebike;NES;Déjà valide
+g0038;RC Pro-Am;NES;Déjà valide
+g0039;Micro Machines;NES;Déjà valide
+g0040;Ice Climber;NES;Déjà valide
+g0041;Bubble Bobble;NES;Déjà valide
+g0042;Bomberman II;NES;Déjà valide
+g0043;Lode Runner;NES;Déjà valide
+g0044;Solomon's Key;NES;Déjà valide
+g0045;Puyo Puyo;NES;Déjà valide
+g0046;Pro Wrestling;NES;Déjà valide
+g0047;Goal!;NES;Déjà valide
+g0048;Track & Field II;NES;Déjà valide
+g0049;Gradius;NES;Déjà valide
+g0050;Life Force / Salamander;NES;Déjà valide
+g0051;Super Mario World;SNES;Déjà valide
+g0052;The Legend of Zelda: A Link to the Past;SNES;Déjà valide
+g0053;Super Metroid;SNES;Déjà valide
+g0054;Chrono Trigger;SNES;Déjà valide
+g0055;Super Mario World 2: Yoshi's Island;SNES;Déjà valide
+g0056;Donkey Kong Country;SNES;Déjà valide
+g0057;Donkey Kong Country 2: Diddy's Kong Quest;SNES;Déjà valide
+g0058;Final Fantasy VI;SNES;Déjà valide
+g0059;Super Mario RPG: Legend of the Seven Stars;SNES;Déjà valide
+g0060;Street Fighter II Turbo: Hyper Fighting;SNES;Récupérée — LaunchBox — Super Nintendo Entertainment System — alias « Street Fighter II Turbo »
+g0061;Secret of Mana;SNES;Déjà valide
+g0062;EarthBound;SNES;Déjà valide
+g0063;Mega Man X;SNES;Déjà valide
+g0064;Super Mario Kart;SNES;Déjà valide
+g0065;Super Castlevania IV;SNES;Déjà valide
+g0066;Contra III: The Alien Wars;SNES;Déjà valide
+g0067;Teenage Mutant Ninja Turtles IV: Turtles in Time;SNES;Déjà valide
+g0068;F-Zero;SNES;Déjà valide
+g0069;Star Fox;SNES;Déjà valide
+g0070;Kirby Super Star;SNES;Déjà valide
+g0071;Super Punch-Out!!;SNES;Déjà valide
+g0072;Super Mario All-Stars;SNES;Déjà valide
+g0073;ActRaiser;SNES;Déjà valide
+g0074;Illusion of Time (Illusion of Gaia);SNES;Déjà valide
+g0075;Terranigma;SNES;Déjà valide
+g0076;Lufia II: Rise of the Sinistrals;SNES;Déjà valide
+g0077;Secret of Evermore;SNES;Déjà valide
+g0078;Breath of Fire II;SNES;Déjà valide
+g0079;Final Fantasy IV;SNES;Déjà valide
+g0080;Final Fantasy V;SNES;Déjà valide
+g0081;Dragon Quest V: Hand of the Heavenly Bride;SNES;Récupérée — LaunchBox — Super Nintendo Entertainment System — alias « Dragon Quest V: Hand of the Heavenly Bride »
+g0082;Tales of Phantasia;SNES;Déjà valide
+g0083;Seiken Densetsu 3 (Trials of Mana);SNES;Récupérée — LaunchBox — Super Nintendo Entertainment System — alias « Seiken Densetsu 3 »
+g0084;Phantasy Star IV;SNES;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0085;The Legend of the Mystical Ninja;SNES;Déjà valide
+g0086;Sunset Riders;SNES;Déjà valide
+g0087;Zombies Ate My Neighbors;SNES;Déjà valide
+g0088;Goof Troop;SNES;Déjà valide
+g0089;Disney's Aladdin;SNES;Déjà valide
+g0090;The Lion King;SNES;Déjà valide
+g0091;Mickey Mania;SNES;Déjà valide
+g0092;Pocky & Rocky;SNES;Déjà valide
+g0093;Pocky & Rocky 2;SNES;Déjà valide
+g0094;Wild Guns;SNES;Déjà valide
+g0095;Killer Instinct;SNES;Déjà valide
+g0096;Mortal Kombat II;SNES;Déjà valide
+g0097;NBA Jam Tournament Edition;SNES;Déjà valide
+g0098;Super Bomberman;SNES;Déjà valide
+g0099;Tetris Attack;SNES;Déjà valide
+g0100;Harvest Moon;SNES;Déjà valide
+g0101;Pokémon Émeraude;Game Boy Advance;Récupérée — LaunchBox — Nintendo Game Boy Advance — alias « Pokemon Emerald »
+g0102;Pokémon Rouge Feu / Vert Feuille;Game Boy Advance;Récupérée — LaunchBox — Nintendo Game Boy Advance — alias « Pokemon FireRed »
+g0103;Pokémon Rubis / Saphir;Game Boy Advance;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0104;The Legend of Zelda: The Minish Cap;Game Boy Advance;Déjà valide
+g0105;Metroid: Zero Mission;Game Boy Advance;Déjà valide
+g0106;Metroid Fusion;Game Boy Advance;Déjà valide
+g0107;Golden Sun;Game Boy Advance;Déjà valide
+g0108;Golden Sun: The Lost Age;Game Boy Advance;Déjà valide
+g0109;Castlevania: Aria of Sorrow;Game Boy Advance;Déjà valide
+g0110;Castlevania: Circle of the Moon;Game Boy Advance;Déjà valide
+g0111;Castlevania: Harmony of Dissonance;Game Boy Advance;Déjà valide
+g0112;Fire Emblem;Game Boy Advance;Déjà valide
+g0113;Fire Emblem: The Sacred Stones;Game Boy Advance;Déjà valide
+g0114;Advance Wars;Game Boy Advance;Déjà valide
+g0115;Advance Wars 2;Game Boy Advance;Déjà valide
+g0116;Mario & Luigi: Superstar Saga;Game Boy Advance;Déjà valide
+g0117;Mario Kart: Super Circuit;Game Boy Advance;Déjà valide
+g0118;Super Mario Advance 4: Super Mario Bros. 3;Game Boy Advance;Déjà valide
+g0119;Yoshi's Island: Super Mario Advance 3;Game Boy Advance;Déjà valide
+g0120;The Legend of Zelda: A Link to the Past & Four Swords;Game Boy Advance;Déjà valide
+g0121;Final Fantasy VI Advance;Game Boy Advance;Déjà valide
+g0122;Final Fantasy Tactics Advance;Game Boy Advance;Déjà valide
+g0123;Tactics Ogre: The Knight of Lodis;Game Boy Advance;Déjà valide
+g0124;Pokémon Donjon Mystère: Équipe de Secours Rouge;Game Boy Advance;Récupérée — LaunchBox — Nintendo Game Boy Advance — alias « Pokemon Mystery Dungeon Red Rescue Team »
+g0125;Pokémon Pinball: Rubis & Saphir;Game Boy Advance;Récupérée — LaunchBox — Nintendo Game Boy Advance — alias « Pokemon Pinball Ruby & Sapphire »
+g0126;Mario vs. Donkey Kong;Game Boy Advance;Déjà valide
+g0127;Wario Land 4;Game Boy Advance;Déjà valide
+g0128;WarioWare, Inc.;Game Boy Advance;Déjà valide
+g0129;WarioWare: Twisted!;Game Boy Advance;Déjà valide
+g0130;Kirby & The Amazing Mirror;Game Boy Advance;Déjà valide
+g0131;Kirby: Nightmare in Dream Land;Game Boy Advance;Déjà valide
+g0132;Klonoa: Empire of Dreams;Game Boy Advance;Déjà valide
+g0133;Astro Boy: Omega Factor;Game Boy Advance;Déjà valide
+g0134;Advance Guardian Heroes;Game Boy Advance;Déjà valide
+g0135;Ninja Five-O;Game Boy Advance;Déjà valide
+g0136;Gunstar Super Heroes;Game Boy Advance;Déjà valide
+g0137;Mega Man Zero;Game Boy Advance;Déjà valide
+g0138;Mega Man Zero 2;Game Boy Advance;Déjà valide
+g0139;Mega Man Zero 3;Game Boy Advance;Déjà valide
+g0140;Sonic Advance;Game Boy Advance;Déjà valide
+g0141;Sonic Advance 2;Game Boy Advance;Déjà valide
+g0142;Sonic Advance 3;Game Boy Advance;Déjà valide
+g0143;F-Zero: Maximum Velocity;Game Boy Advance;Déjà valide
+g0144;F-Zero: GP Legend;Game Boy Advance;Déjà valide
+g0145;Tony Hawk's Pro Skater 2;Game Boy Advance;Déjà valide
+g0146;Mario Golf: Advance Tour;Game Boy Advance;Déjà valide
+g0147;Mario Tennis: Power Tour;Game Boy Advance;Déjà valide
+g0148;Harvest Moon: Friends of Mineral Town;Game Boy Advance;Déjà valide
+g0149;Dragon Ball Z: Supersonic Warriors;Game Boy Advance;Déjà valide
+g0150;Mother 3;Game Boy Advance;Déjà valide
+g0151;Pokémon HeartGold / SoulSilver;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Pokemon SoulSilver »
+g0152;Pokémon Platine;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Pokemon Platinum Version »
+g0153;Pokémon Noir / Blanc;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Pokemon Black Version »
+g0154;Pokémon Noir 2 / Blanc 2;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Pokemon Black 2 »
+g0155;Pokémon Diamant / Perle;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Pokemon Diamond »
+g0156;The Legend of Zelda: Phantom Hourglass;Nintendo DS;Déjà valide
+g0157;The Legend of Zelda: Spirit Tracks;Nintendo DS;Déjà valide
+g0158;Chrono Trigger;Nintendo DS;Déjà valide
+g0159;Castlevania: Dawn of Sorrow;Nintendo DS;Déjà valide
+g0160;Castlevania: Portrait of Ruin;Nintendo DS;Déjà valide
+g0161;Castlevania: Order of Ecclesia;Nintendo DS;Déjà valide
+g0162;The World Ends with You;Nintendo DS;Déjà valide
+g0163;Professor Layton and the Curious Village;Nintendo DS;Déjà valide
+g0164;Professor Layton and the Diabolical Box;Nintendo DS;Déjà valide
+g0165;Professor Layton and the Unwound Future;Nintendo DS;Déjà valide
+g0166;Phoenix Wright: Ace Attorney;Nintendo DS;Déjà valide
+g0167;Apollo Justice: Ace Attorney;Nintendo DS;Déjà valide
+g0168;Ghost Trick: Phantom Detective;Nintendo DS;Déjà valide
+g0169;Animal Crossing: Wild World;Nintendo DS;Déjà valide
+g0170;Mario Party DS;Nintendo DS;Déjà valide
+g0171;Pokémon Donjon Mystère: Explorateurs du Temps / Ombre;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Pokemon Mystery Dungeon Explorers of Time »
+g0172;Pokémon Ranger;Nintendo DS;Déjà valide
+g0173;Pokémon Ranger: Nuit sur Almia;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Pokemon Ranger Shadows of Almia »
+g0174;Pokémon Conquest;Nintendo DS;Déjà valide
+g0175;Pokémon Dash;Nintendo DS;Déjà valide
+g0176;Mario & Luigi: Partners in Time;Nintendo DS;Déjà valide
+g0177;Mario & Luigi: Bowser's Inside Story;Nintendo DS;Déjà valide
+g0178;New Super Mario Bros.;Nintendo DS;Déjà valide
+g0179;Super Mario 64 DS;Nintendo DS;Déjà valide
+g0180;Mario Kart DS;Nintendo DS;Déjà valide
+g0181;WarioWare: Touched!;Nintendo DS;Déjà valide
+g0182;Kirby: Super Star Ultra;Nintendo DS;Déjà valide
+g0183;Kirby: Canvas Curse;Nintendo DS;Déjà valide
+g0184;Kirby Mass Attack;Nintendo DS;Déjà valide
+g0185;Sonic Rush;Nintendo DS;Déjà valide
+g0186;Sonic Rush Adventure;Nintendo DS;Déjà valide
+g0187;Dragon Quest IX;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Dragon Quest IX Sentinels of the Starry Skies »
+g0188;Dragon Quest V;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Dragon Quest 5: Hand of the Heavenly Bride »
+g0189;Final Fantasy IV;Nintendo DS;Déjà valide
+g0190;Final Fantasy Tactics A2;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Final Fantasy Tactics A2 Grimoire of the Rift »
+g0191;Radiant Historia;Nintendo DS;Déjà valide
+g0192;Shin Megami Tensei: Devil Survivor;Nintendo DS;Déjà valide
+g0193;Advance Wars: Dual Strike;Nintendo DS;Déjà valide
+g0194;Advance Wars: Days of Ruin;Nintendo DS;Déjà valide
+g0195;Elite Beat Agents;Nintendo DS;Déjà valide
+g0196;Nintendogs;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Nintendogs: Best Friends »
+g0197;Hotel Dusk: Room 215;Nintendo DS;Déjà valide
+g0198;Another Code: Two Memories;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Trace Memory »
+g0199;GTA: Chinatown Wars;Nintendo DS;Récupérée — LaunchBox — Nintendo DS — alias « Grand Theft Auto Chinatown Wars »
+g0200;Aliens: Infestation;Nintendo DS;Déjà valide
+g0201;The Legend of Zelda: The Wind Waker;GameCube;Déjà valide
+g0202;The Legend of Zelda: Twilight Princess;GameCube;Déjà valide
+g0203;Metroid Prime;GameCube;Déjà valide
+g0204;Super Smash Bros. Melee;GameCube;Déjà valide
+g0205;Resident Evil 4;GameCube;Déjà valide
+g0206;Paper Mario: La Porte Millénaire;GameCube;Récupérée — LaunchBox — Nintendo GameCube — alias « Paper Mario The Thousand-Year Door »
+g0207;Super Mario Sunshine;GameCube;Déjà valide
+g0208;Mario Kart: Double Dash!!;GameCube;Déjà valide
+g0209;F-Zero GX;GameCube;Déjà valide
+g0210;Pokémon Colosseum;GameCube;Déjà valide
+g0211;Pokémon XD: Le Souffle des Ténèbres;GameCube;Récupérée — LaunchBox — Nintendo GameCube — alias « Pokemon XD Gale of Darkness »
+g0212;Metroid Prime 2: Echoes;GameCube;Déjà valide
+g0213;Fire Emblem: Path of Radiance;GameCube;Déjà valide
+g0214;Tales of Symphonia;GameCube;Déjà valide
+g0215;Baten Kaitos;GameCube;Déjà valide
+g0216;Baten Kaitos Origins;GameCube;Déjà valide
+g0217;Skies of Arcadia Legends;GameCube;Déjà valide
+g0218;Star Wars Rogue Squadron II;GameCube;Déjà valide
+g0219;Star Wars Rogue Squadron III;GameCube;Déjà valide
+g0220;Viewtiful Joe;GameCube;Déjà valide
+g0221;Donkey Kong Jungle Beat;GameCube;Déjà valide
+g0222;Donkey Konga;GameCube;Déjà valide
+g0223;Mario Party 4;GameCube;Déjà valide
+g0224;Mario Party 6;GameCube;Déjà valide
+g0225;Mario Golf: Toadstool Tour;GameCube;Déjà valide
+g0226;Luigi's Mansion;GameCube;Déjà valide
+g0227;Pikmin;GameCube;Déjà valide
+g0228;Pikmin 2;GameCube;Déjà valide
+g0229;Animal Crossing;GameCube;Déjà valide
+g0230;Eternal Darkness: Sanity’s Requiem;GameCube;Déjà valide
+g0231;Mario Party 5;GameCube;Déjà valide
+g0232;Viewtiful Joe 2;GameCube;Déjà valide
+g0233;Killer7;GameCube;Déjà valide
+g0234;Beyond Good & Evil;GameCube;Déjà valide
+g0235;Prince of Persia: The Sands of Time;GameCube;Déjà valide
+g0236;Prince of Persia: Warrior Within;GameCube;Déjà valide
+g0237;SoulCalibur II;GameCube;Déjà valide
+g0238;Super Monkey Ball;GameCube;Déjà valide
+g0239;Super Monkey Ball 2;GameCube;Déjà valide
+g0240;TimeSplitters 2;GameCube;Déjà valide
+g0241;TimeSplitters: Future Perfect;GameCube;Déjà valide
+g0242;XIII;GameCube;Déjà valide
+g0243;SSX 3;GameCube;Déjà valide
+g0244;Tony Hawk's Underground;GameCube;Déjà valide
+g0245;NBA Street Vol. 2;GameCube;Déjà valide
+g0246;Metal Gear Solid: The Twin Snakes;GameCube;Déjà valide
+g0247;Resident Evil (Remake);GameCube;Déjà valide
+g0248;Resident Evil Zero;GameCube;Déjà valide
+g0249;Ikaruga;GameCube;Déjà valide
+g0250;Chibi-Robo!;GameCube;Déjà valide
+g0251;Pokémon Rouge / Bleu;Game Boy;Déjà valide
+g0252;Tetris;Game Boy;Déjà valide
+g0253;The Legend of Zelda: Link's Awakening;Game Boy;Déjà valide
+g0254;Super Mario Land 2: 6 Golden Coins;Game Boy;Déjà valide
+g0255;Kirby's Dream Land;Game Boy;Déjà valide
+g0256;Donkey Kong (1994);Game Boy;Déjà valide
+g0257;Wario Land: Super Mario Land 3;Game Boy;Déjà valide
+g0258;Metroid II: Return of Samus;Game Boy;Déjà valide
+g0259;Dr. Mario;Game Boy;Déjà valide
+g0260;Pokémon Jaune;Game Boy;Déjà valide
+g0261;Pokémon Or / Argent;Game Boy Color;Récupérée — LaunchBox — Nintendo Game Boy Color — alias « Pokemon Gold »
+g0262;Pokémon Cristal;Game Boy Color;Récupérée — LaunchBox — Nintendo Game Boy Color — alias « Pokemon Crystal »
+g0263;The Legend of Zelda: Oracle of Seasons;Game Boy Color;Déjà valide
+g0264;The Legend of Zelda: Oracle of Ages;Game Boy Color;Déjà valide
+g0265;Super Mario Bros. Deluxe;Game Boy Color;Déjà valide
+g0266;Wario Land 3;Game Boy Color;Déjà valide
+g0267;Mario Tennis;Game Boy Color;Déjà valide
+g0268;Dragon Warrior III;Game Boy Color;Déjà valide
+g0269;Shantae;Game Boy Color;Déjà valide
+g0270;Pokémon Pinball;Game Boy Color;Déjà valide
+g0271;Super Mario 64;Nintendo 64;Déjà valide
+g0272;The Legend of Zelda: Ocarina of Time;Nintendo 64;Déjà valide
+g0273;Mario Kart 64;Nintendo 64;Déjà valide
+g0274;GoldenEye 007;Nintendo 64;Déjà valide
+g0275;The Legend of Zelda: Majora's Mask;Nintendo 64;Déjà valide
+g0276;Super Smash Bros.;Nintendo 64;Déjà valide
+g0277;Banjo-Kazooie;Nintendo 64;Déjà valide
+g0278;Donkey Kong 64;Nintendo 64;Déjà valide
+g0279;Pokémon Stadium;Nintendo 64;Déjà valide
+g0280;Star Fox 64;Nintendo 64;Déjà valide
+g0281;Alex Kidd in Miracle World;Master System;Déjà valide
+g0282;Wonder Boy III: The Dragon's Trap;Master System;Déjà valide
+g0283;Sonic the Hedgehog;Master System;Déjà valide
+g0284;Phantasy Star;Master System;Déjà valide
+g0285;Shinobi;Master System;Déjà valide
+g0286;Wonder Boy in Monster Land;Master System;Déjà valide
+g0287;R-Type;Master System;Déjà valide
+g0288;Out Run;Master System;Déjà valide
+g0289;Fantasy Zone;Master System;Déjà valide
+g0290;Golden Axe Warrior;Master System;Déjà valide
+g0291;Sonic the Hedgehog 2;Mega Drive / Genesis;Déjà valide
+g0292;Sonic 3 & Knuckles;Mega Drive / Genesis;Déjà valide
+g0293;Streets of Rage 2;Mega Drive / Genesis;Déjà valide
+g0294;Shinobi III: Return of the Ninja Master;Mega Drive / Genesis;Déjà valide
+g0295;Gunstar Heroes;Mega Drive / Genesis;Déjà valide
+g0296;Phantasy Star IV;Mega Drive / Genesis;Déjà valide
+g0297;Disney's Aladdin;Mega Drive / Genesis;Déjà valide
+g0298;Earthworm Jim;Mega Drive / Genesis;Déjà valide
+g0299;Golden Axe;Mega Drive / Genesis;Déjà valide
+g0300;Mortal Kombat II;Mega Drive / Genesis;Déjà valide
+g0301;Sonic the Hedgehog 2;Game Gear;Déjà valide
+g0302;Sonic Chaos;Game Gear;Récupérée — LaunchBox — Sega Game Gear — alias « Sonic Chaos »
+g0303;Shining Force: The Sword of Hajya;Game Gear;Déjà valide
+g0304;Columns;Game Gear;Déjà valide
+g0305;The GG Shinobi;Game Gear;Déjà valide
+g0306;Mortal Kombat;Game Gear;Déjà valide
+g0307;Streets of Rage;Game Gear;Déjà valide
+g0308;Ristar;Game Gear;Déjà valide
+g0309;Ninja Gaiden;Game Gear;Déjà valide
+g0310;Ax Battler: A Legend of Golden Axe;Game Gear;Déjà valide
+g0311;Sega Rally Championship;Saturn;Déjà valide
+g0312;Virtua Fighter 2;Saturn;Déjà valide
+g0313;Nights into Dreams...;Saturn;Déjà valide
+g0314;Panzer Dragoon Saga;Saturn;Déjà valide
+g0315;Guardian Heroes;Saturn;Déjà valide
+g0316;Dragon Force;Saturn;Déjà valide
+g0317;Virtua Cop 2;Saturn;Déjà valide
+g0318;Street Fighter Alpha 2;Saturn;Déjà valide
+g0319;Fighters Megamix;Saturn;Déjà valide
+g0320;Sonic Jam;Saturn;Déjà valide
+g0321;Sonic Adventure 2;Dreamcast;Déjà valide
+g0322;Shenmue;Dreamcast;Déjà valide
+g0323;Soulcalibur;Dreamcast;Déjà valide
+g0324;Crazy Taxi;Dreamcast;Déjà valide
+g0325;Jet Set Radio;Dreamcast;Déjà valide
+g0326;Marvel vs. Capcom 2;Dreamcast;Déjà valide
+g0327;Skies of Arcadia;Dreamcast;Déjà valide
+g0328;Resident Evil: Code Veronica;Dreamcast;Déjà valide
+g0329;Power Stone 2;Dreamcast;Déjà valide
+g0330;Phantasy Star Online;Dreamcast;Déjà valide
+g0331;Final Fantasy VII;PlayStation;Déjà valide
+g0332;Metal Gear Solid;PlayStation;Déjà valide
+g0333;Gran Turismo 2;PlayStation;Déjà valide
+g0334;Crash Bandicoot 3: Warped;PlayStation;Déjà valide
+g0335;Tekken 3;PlayStation;Déjà valide
+g0336;Resident Evil 2;PlayStation;Déjà valide
+g0337;Tomb Raider;PlayStation;Déjà valide
+g0338;Castlevania: Symphony of the Night;PlayStation;Déjà valide
+g0339;Tony Hawk's Pro Skater 2;PlayStation;Déjà valide
+g0340;Spyro the Dragon;PlayStation;Déjà valide
+g0341;Grand Theft Auto: San Andreas;PlayStation 2;Déjà valide
+g0342;God of War II;PlayStation 2;Déjà valide
+g0343;Shadow of the Colossus;PlayStation 2;Déjà valide
+g0344;Metal Gear Solid 3: Snake Eater;PlayStation 2;Déjà valide
+g0345;Gran Turismo 4;PlayStation 2;Déjà valide
+g0346;Final Fantasy X;PlayStation 2;Déjà valide
+g0347;Kingdom Hearts;PlayStation 2;Déjà valide
+g0348;Resident Evil 4;PlayStation 2;Déjà valide
+g0349;Jak and Daxter: The Precursor Legacy;PlayStation 2;Déjà valide
+g0350;Tekken 5;PlayStation 2;Déjà valide
+g0351;God of War: Chains of Olympus;PSP;Déjà valide
+g0352;Grand Theft Auto: Liberty City Stories;PSP;Déjà valide
+g0353;Monster Hunter Freedom Unite;PSP;Déjà valide
+g0354;Crisis Core: Final Fantasy VII;PSP;Déjà valide
+g0355;Daxter;PSP;Déjà valide
+g0356;Tekken 6;PSP;Déjà valide
+g0357;Patapon 2;PSP;Déjà valide
+g0358;Gran Turismo;PSP;Déjà valide
+g0359;Lumines;PSP;Déjà valide
+g0360;Metal Gear Solid: Peace Walker;PSP;Déjà valide
+g0361;Pokémon Trading Card Game;Game Boy;Déjà valide
+g0362;The Final Fantasy Legend;Game Boy;Déjà valide
+g0363;Final Fantasy Adventure;Game Boy;Déjà valide
+g0364;Kirby's Dream Land 2;Game Boy;Déjà valide
+g0365;Balloon Kid;Game Boy;Déjà valide
+g0366;Alleyway;Game Boy;Déjà valide
+g0367;Qix;Game Boy;Déjà valide
+g0368;Gargoyle's Quest;Game Boy;Déjà valide
+g0369;Harvest Moon GB;Game Boy;Déjà valide
+g0370;Mole Mania;Game Boy;Déjà valide
+g0371;Dragon Warrior Monsters 2;Game Boy Color;Déjà valide
+g0372;Harvest Moon 3 GBC;Game Boy Color;Déjà valide
+g0373;Mario Golf;Game Boy Color;Déjà valide
+g0374;Pokémon Trading Card Game 2;Game Boy Color;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0375;Metal Gear: Ghost Babel;Game Boy Color;Déjà valide
+g0376;Toki Tori;Game Boy Color;Déjà valide
+g0377;Survival Kids;Game Boy Color;Déjà valide
+g0378;Legend of the River King 2;Game Boy Color;Déjà valide
+g0379;Tetris DX;Game Boy Color;Déjà valide
+g0380;Dragon Warrior Monsters;Game Boy Color;Déjà valide
+g0381;Perfect Dark;Nintendo 64;Déjà valide
+g0382;Wave Race 64;Nintendo 64;Déjà valide
+g0383;Diddy Kong Racing;Nintendo 64;Déjà valide
+g0384;Mario Party 2;Nintendo 64;Déjà valide
+g0385;Mario Tennis;Nintendo 64;Déjà valide
+g0386;Pokémon Snap;Nintendo 64;Déjà valide
+g0387;1080° Snowboarding;Nintendo 64;Déjà valide
+g0388;Conker's Bad Fur Day;Nintendo 64;Déjà valide
+g0389;F-Zero X;Nintendo 64;Déjà valide
+g0390;Star Wars: Rogue Squadron;Nintendo 64;Déjà valide
+g0391;Space Harrier;Master System;Déjà valide
+g0392;Wonder Boy;Master System;Déjà valide
+g0393;Bubble Bobble;Master System;Déjà valide
+g0394;Double Dragon;Master System;Déjà valide
+g0395;Asterix;Master System;Déjà valide
+g0396;The Lucky Dime Caper;Master System;Récupérée — LaunchBox — Sega Master System — alias « The Lucky Dime Caper Starring Donald Duck »
+g0397;Castle of Illusion;Master System;Récupérée — LaunchBox — Sega Master System — alias « Castle of Illusion Starring Mickey Mouse »
+g0398;Land of Illusion;Master System;Déjà valide
+g0399;Ghouls 'n Ghosts;Master System;Déjà valide
+g0400;Road Rash;Master System;Déjà valide
+g0401;Sonic the Hedgehog 3;Mega Drive / Genesis;Déjà valide
+g0402;Shining Force II;Mega Drive / Genesis;Déjà valide
+g0403;Comix Zone;Mega Drive / Genesis;Déjà valide
+g0404;ToeJam & Earl;Mega Drive / Genesis;Déjà valide
+g0405;Phantasy Star II;Mega Drive / Genesis;Déjà valide
+g0406;Road Rash II;Mega Drive / Genesis;Déjà valide
+g0407;Mickey Mania;Mega Drive / Genesis;Déjà valide
+g0408;Ristar;Mega Drive / Genesis;Déjà valide
+g0409;Thunder Force IV;Mega Drive / Genesis;Déjà valide
+g0410;The Revenge of Shinobi;Mega Drive / Genesis;Déjà valide
+g0411;Columns III;Game Gear;Déjà valide
+g0412;Defenders of Oasis;Game Gear;Déjà valide
+g0413;GG Aleste;Game Gear;Déjà valide
+g0414;Mickey Mouse: Castle of Illusion;Game Gear;Récupérée — LaunchBox — Sega Game Gear — alias « Castle of Illusion Starring Mickey Mouse »
+g0415;Mickey's Ultimate Challenge;Game Gear;Déjà valide
+g0416;Puyo Puyo;Game Gear;Déjà valide
+g0417;Streets of Rage 2;Game Gear;Déjà valide
+g0418;The Lion King;Game Gear;Déjà valide
+g0419;Wonder Boy: The Dragon's Trap;Game Gear;Déjà valide
+g0420;Woody Pop;Game Gear;Déjà valide
+g0421;Radiant Silvergun;Saturn;Déjà valide
+g0422;Burning Rangers;Saturn;Déjà valide
+g0423;Sega Touring Car Championship;Saturn;Déjà valide
+g0424;Die Hard Arcade;Saturn;Déjà valide
+g0425;Daytona USA;Saturn;Déjà valide
+g0426;The House of the Dead;Saturn;Déjà valide
+g0427;Fighting Vipers;Saturn;Déjà valide
+g0428;Shining the Holy Ark;Saturn;Déjà valide
+g0429;Dungeons & Dragons Collection;Saturn;Déjà valide
+g0430;Albert Odyssey: Legend of Eldean;Saturn;Déjà valide
+g0431;Ikaruga;Dreamcast;Déjà valide
+g0432;Rez;Dreamcast;Déjà valide
+g0433;Sonic Adventure;Dreamcast;Déjà valide
+g0434;Virtua Tennis 2;Dreamcast;Déjà valide
+g0435;ChuChu Rocket!;Dreamcast;Déjà valide
+g0436;The Typing of the Dead;Dreamcast;Déjà valide
+g0437;Grandia II;Dreamcast;Déjà valide
+g0438;Ecco the Dolphin: Defender of the Future;Dreamcast;Déjà valide
+g0439;Resident Evil 3: Nemesis;Dreamcast;Déjà valide
+g0440;Dead or Alive 2;Dreamcast;Déjà valide
+g0441;Final Fantasy IX;PlayStation;Déjà valide
+g0442;Final Fantasy VIII;PlayStation;Déjà valide
+g0443;Gran Turismo;PlayStation;Déjà valide
+g0444;Resident Evil 3: Nemesis;PlayStation;Déjà valide
+g0445;Silent Hill;PlayStation;Déjà valide
+g0446;Dino Crisis;PlayStation;Déjà valide
+g0447;Wipeout 3;PlayStation;Déjà valide
+g0448;Crash Team Racing;PlayStation;Récupérée — LaunchBox — Sony Playstation — alias « Crash Team Racing »
+g0449;Vagrant Story;PlayStation;Déjà valide
+g0450;Suikoden II;PlayStation;Déjà valide
+g0451;Grand Theft Auto: Vice City;PlayStation 2;Déjà valide
+g0452;Grand Theft Auto III;PlayStation 2;Déjà valide
+g0453;Devil May Cry 3: Dante's Awakening;PlayStation 2;Déjà valide
+g0454;Kingdom Hearts II;PlayStation 2;Déjà valide
+g0455;Okami;PlayStation 2;Déjà valide
+g0456;Bully;PlayStation 2;Déjà valide
+g0457;Ratchet & Clank 3;PlayStation 2;Déjà valide
+g0458; Jak II;PlayStation 2;Déjà valide
+g0459;Burnout 3: Takedown;PlayStation 2;Déjà valide
+g0460;Dragon Quest VIII: Journey of the Cursed King;PlayStation 2;Déjà valide
+g0461;Grand Theft Auto: Vice City Stories;PSP;Déjà valide
+g0462;Dissidia 012 Final Fantasy;PSP;Déjà valide
+g0463;Persona 3 Portable;PSP;Déjà valide
+g0464;LittleBigPlanet;PSP;Déjà valide
+g0465;Wipeout Pure;PSP;Déjà valide
+g0466;Final Fantasy Tactics: The War of the Lions;PSP;Déjà valide
+g0467;Jeanne d'Arc;PSP;Déjà valide
+g0468;Tekken: Dark Resurrection;PSP;Déjà valide
+g0469;Midnight Club 3: DUB Edition;PSP;Déjà valide
+g0470;Burnout Legends;PSP;Déjà valide
+g0471;Pokémon Argent / Or;Game Boy;Déjà valide
+g0472;Super Mario Land;Game Boy;Déjà valide
+g0473;The Legend of Zelda: Link’s Awakening DX;Game Boy;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0474;Kirby’s Block Ball;Game Boy;Déjà valide
+g0475;Kirby’s Star Stacker;Game Boy;Déjà valide
+g0476;Donkey Kong Land;Game Boy;Déjà valide
+g0477;Donkey Kong Land 2;Game Boy;Déjà valide
+g0478;Donkey Kong Land III;Game Boy;Déjà valide
+g0479;Wario Land II;Game Boy;Déjà valide
+g0480;Wario Land 3;Game Boy;Déjà valide
+g0481;Pokémon Pinball;Game Boy;Déjà valide
+g0482;Pokémon Puzzle Challenge;Game Boy;Déjà valide
+g0483;Pokémon Trading Card Game 2;Game Boy;Déjà valide
+g0484;The Legend of Zelda: Link’s Awakening (DX);Game Boy;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0485;Gargoyle’s Quest;Game Boy;Déjà valide
+g0486;Castlevania II: Belmont’s Revenge;Game Boy;Déjà valide
+g0487;Castlevania: The Adventure;Game Boy;Déjà valide
+g0488;Kid Icarus: Of Myths and Monsters;Game Boy;Déjà valide
+g0489;Operation C;Game Boy;Déjà valide
+g0490;Bionic Commando;Game Boy;Déjà valide
+g0491;Mega Man: Dr. Wily’s Revenge;Game Boy;Déjà valide
+g0492;Mega Man II;Game Boy;Déjà valide
+g0493;Mega Man III;Game Boy;Déjà valide
+g0494;Mega Man IV;Game Boy;Déjà valide
+g0495;Mega Man V;Game Boy;Déjà valide
+g0496;DuckTales;Game Boy;Déjà valide
+g0497;For the Frog the Bell Tolls;Game Boy;Déjà valide
+g0498;Navy SEALs;Game Boy;Déjà valide
+g0499;The Sword of Hope II;Game Boy;Déjà valide
+g0500;Kirby’s Pinball Land;Game Boy;Déjà valide
+g0501;Pokémon Rouge / Bleu (GBC compatible);Game Boy Color;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0502;The Legend of Zelda: Link’s Awakening DX;Game Boy Color;Déjà valide
+g0503;Pokémon Puzzle Challenge;Game Boy Color;Déjà valide
+g0504;Pokémon Puzzle League;Game Boy Color;Récupérée — LaunchBox — Nintendo Game Boy Color — alias « Pokemon Puzzle Challenge »
+g0505;Dragon Warrior Monsters 2: Cobi’s Journey;Game Boy Color;Déjà valide
+g0506;Dragon Warrior Monsters 2: Tara’s Adventure;Game Boy Color;Déjà valide
+g0507;Wario Land II;Game Boy Color;Déjà valide
+g0508;Donkey Kong Country;Game Boy Color;Déjà valide
+g0509;Donkey Kong Country 2;Game Boy Color;Déjà valide
+g0510;Donkey Kong Country 3;Game Boy Color;Déjà valide
+g0511;Perfect Dark;Game Boy Color;Déjà valide
+g0512;Resident Evil Gaiden;Game Boy Color;Déjà valide
+g0513;Azure Dreams;Game Boy Color;Déjà valide
+g0514;Cannon Fodder;Game Boy Color;Déjà valide
+g0515;Tomb Raider: Curse of the Sword;Game Boy Color;Déjà valide
+g0516;Bugs Bunny: Crazy Castle 3;Game Boy Color;Déjà valide
+g0517;The Smurfs’ Nightmare;Game Boy Color;Déjà valide
+g0518;Hamtaro: Ham-Hams Unite!;Game Boy Color;Déjà valide
+g0519;Hamtaro: Ham-Ham Heartbreak;Game Boy Color;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0520;Mr. Driller;Game Boy Color;Déjà valide
+g0521;Rayman;Game Boy Color;Déjà valide
+g0522;Survival Kids 2;Game Boy Color;Déjà valide
+g0523;Crystalis;Game Boy Color;Déjà valide
+g0524;Dragon Quest Monsters;Game Boy Color;Déjà valide
+g0525;Conker’s Pocket Tales;Game Boy Color;Déjà valide
+g0526;Pocket Bomberman;Game Boy Color;Déjà valide
+g0527;Bomberman Max: Blue Champion;Game Boy Color;Déjà valide
+g0528;Bomberman Max: Red Challenger;Game Boy Color;Déjà valide
+g0529;Wendy: Every Witch Way;Game Boy Color;Déjà valide
+g0530;The Fish Files;Game Boy Color;Déjà valide
+g0531;Banjo-Tooie;Nintendo 64;Déjà valide
+g0532;Paper Mario;Nintendo 64;Déjà valide
+g0533;The Legend of Zelda: Ocarina of Time – Master Quest;Nintendo 64;Déjà valide
+g0534;Mario Party;Nintendo 64;Déjà valide
+g0535;Mario Party 3;Nintendo 64;Déjà valide
+g0536;Pokémon Stadium 2;Nintendo 64;Déjà valide
+g0537;Pokémon Puzzle League;Nintendo 64;Déjà valide
+g0538;Kirby 64: The Crystal Shards;Nintendo 64;Déjà valide
+g0539;Yoshi’s Story;Nintendo 64;Déjà valide
+g0540;Excitebike 64;Nintendo 64;Déjà valide
+g0541;1080° Avalanche;Nintendo 64;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0542;WWF No Mercy;Nintendo 64;Déjà valide
+g0543;Mario Golf;Nintendo 64;Déjà valide
+g0544;Harvest Moon 64;Nintendo 64;Déjà valide
+g0545;Mischief Makers;Nintendo 64;Déjà valide
+g0546;Goemon’s Great Adventure;Nintendo 64;Déjà valide
+g0547;Mystical Ninja Starring Goemon;Nintendo 64;Déjà valide
+g0548;Blast Corps;Nintendo 64;Déjà valide
+g0549;Jet Force Gemini;Nintendo 64;Déjà valide
+g0550;Turok 2: Seeds of Evil;Nintendo 64;Déjà valide
+g0551;Doom 64;Nintendo 64;Déjà valide
+g0552;Quake II;Nintendo 64;Déjà valide
+g0553;Resident Evil 2;Nintendo 64;Déjà valide
+g0554;Star Wars: Episode I Racer;Nintendo 64;Déjà valide
+g0555;Ridge Racer 64;Nintendo 64;Déjà valide
+g0556;International Superstar Soccer 64;Nintendo 64;Déjà valide
+g0557;Pilotwings 64;Nintendo 64;Déjà valide
+g0558;Body Harvest;Nintendo 64;Déjà valide
+g0559;Beetle Adventure Racing;Nintendo 64;Déjà valide
+g0560;Snowboard Kids 2;Nintendo 64;Déjà valide
+g0561;Sonic the Hedgehog 2;Master System;Déjà valide
+g0562;Sonic Chaos;Master System;Déjà valide
+g0563;Sonic Blast;Master System;Déjà valide
+g0564;Wonder Boy in Monster World;Master System;Déjà valide
+g0565;Wonder Boy III: The Dragon’s Trap;Master System;Déjà valide
+g0566;Asterix and the Secret Mission;Master System;Déjà valide
+g0567;Asterix and the Great Rescue;Master System;Déjà valide
+g0568;The Lucky Dime Caper Starring Donald Duck;Master System;Déjà valide
+g0569;Deep Duck Trouble Starring Donald Duck;Master System;Déjà valide
+g0570;Castle of Illusion Starring Mickey Mouse;Master System;Déjà valide
+g0571;Land of Illusion Starring Mickey Mouse;Master System;Déjà valide
+g0572;The Ninja;Master System;Déjà valide
+g0573;Kenseiden;Master System;Déjà valide
+g0574;Power Strike;Master System;Déjà valide
+g0575;Power Strike II;Master System;Déjà valide
+g0576;Zillion;Master System;Déjà valide
+g0577;Zillion II: The Tri Formation;Master System;Déjà valide
+g0578;Rastan;Master System;Déjà valide
+g0579;Psycho Fox;Master System;Déjà valide
+g0580;Krusty’s Fun House;Master System;Déjà valide
+g0581;Micro Machines;Master System;Déjà valide
+g0582;California Games;Master System;Déjà valide
+g0583;Fantasy Zone II;Master System;Déjà valide
+g0584;Fantasy Zone: The Maze;Master System;Déjà valide
+g0585;Choplifter;Master System;Déjà valide
+g0586;Enduro Racer;Master System;Déjà valide
+g0587;Golvellius: Valley of Doom;Master System;Déjà valide
+g0588;Master of Darkness;Master System;Déjà valide
+g0589;Lemmings;Master System;Déjà valide
+g0590;Aerial Assault;Master System;Déjà valide
+g0591;Sonic the Hedgehog;Mega Drive / Genesis;Déjà valide
+g0592;Sonic the Hedgehog  CD;Mega Drive / Genesis;Déjà valide
+g0593;Sonic 3D: Flickies’ Island;Mega Drive / Genesis;Déjà valide
+g0594;Sonic Spinball;Mega Drive / Genesis;Déjà valide
+g0595;Streets of Rage;Mega Drive / Genesis;Déjà valide
+g0596;Streets of Rage 3;Mega Drive / Genesis;Déjà valide
+g0597;Shining Force;Mega Drive / Genesis;Déjà valide
+g0598;Shining in the Darkness;Mega Drive / Genesis;Déjà valide
+g0599;Landstalker: The Treasures of King Nole;Mega Drive / Genesis;Déjà valide
+g0600;Beyond Oasis;Mega Drive / Genesis;Déjà valide
+g0601;Light Crusader;Mega Drive / Genesis;Déjà valide
+g0602;Dynamite Headdy;Mega Drive / Genesis;Déjà valide
+g0603;Rocket Knight Adventures;Mega Drive / Genesis;Déjà valide
+g0604;Castlevania: Bloodlines;Mega Drive / Genesis;Déjà valide
+g0605;Contra: Hard Corps;Mega Drive / Genesis;Déjà valide
+g0606;Ecco the Dolphin;Mega Drive / Genesis;Déjà valide
+g0607;Ecco: The Tides of Time;Mega Drive / Genesis;Déjà valide
+g0608;Aladdin;Mega Drive / Genesis;Déjà valide
+g0609;The Lion King;Mega Drive / Genesis;Déjà valide
+g0610;World of Illusion Starring Mickey Mouse and Donald Duck;Mega Drive / Genesis;Déjà valide
+g0611;QuackShot Starring Donald Duck;Mega Drive / Genesis;Déjà valide
+g0612;Earthworm Jim 2;Mega Drive / Genesis;Déjà valide
+g0613;Alien Soldier;Mega Drive / Genesis;Déjà valide
+g0614;Thunder Force III;Mega Drive / Genesis;Déjà valide
+g0615;Herzog Zwei;Mega Drive / Genesis;Déjà valide
+g0616;General Chaos;Mega Drive / Genesis;Déjà valide
+g0617;Micro Machines 2: Turbo Tournament;Mega Drive / Genesis;Déjà valide
+g0618;M.U.S.H.A.;Mega Drive / Genesis;Récupérée — LaunchBox — Sega Genesis — alias « MUSHA »
+g0619;Splatterhouse 2;Mega Drive / Genesis;Déjà valide
+g0620;Alien 3;Mega Drive / Genesis;Déjà valide
+g0621;Sonic the Hedgehog;Game Gear;Déjà valide
+g0622;Sonic the Hedgehog: Triple Trouble;Game Gear;Déjà valide
+g0623;Sonic Blast;Game Gear;Déjà valide
+g0624;Sonic Drift 2;Game Gear;Déjà valide
+g0625;Sonic Labyrinth;Game Gear;Déjà valide
+g0626;Shining Force II: The Sword of Hajya;Game Gear;Récupérée — LaunchBox — Sega Game Gear — alias « Shining Force The Sword of Hajya »
+g0627;Shining Force Gaiden: Final Conflict;Game Gear;Déjà valide
+g0628;The GG Shinobi II;Game Gear;Déjà valide
+g0629;Shinobi;Game Gear;Déjà valide
+g0630;Wonder Boy: The Dragon’s Trap;Game Gear;Déjà valide
+g0631;Wonder Boy in Monster World;Game Gear;Déjà valide
+g0632;Land of Illusion Starring Mickey Mouse;Game Gear;Déjà valide
+g0633;Castle of Illusion Starring Mickey Mouse;Game Gear;Déjà valide
+g0634;Deep Duck Trouble Starring Donald Duck;Game Gear;Déjà valide
+g0635;The Lucky Dime Caper Starring Donald Duck;Game Gear;Déjà valide
+g0636;Dr. Robotnik’s Mean Bean Machine;Game Gear;Déjà valide
+g0637;Mortal Kombat II;Game Gear;Déjà valide
+g0638;Out Run;Game Gear;Déjà valide
+g0639;Space Harrier;Game Gear;Déjà valide
+g0640;Fantasy Zone;Game Gear;Déjà valide
+g0641;Power Strike II;Game Gear;Déjà valide
+g0642;GG Aleste 2;Game Gear;Déjà valide
+g0643;Tails Adventure;Game Gear;Déjà valide
+g0644;Baku Baku Animal;Game Gear;Déjà valide
+g0645;Nazo Puyo;Game Gear;Déjà valide
+g0646;Crystal Warriors;Game Gear;Déjà valide
+g0647;Factory Panic;Game Gear;Déjà valide
+g0648;Sylvan Tale;Game Gear;Déjà valide
+g0649;Panzer Dragoon Mini;Game Gear;Déjà valide
+g0650;Arena: Maze of Death;Game Gear;Déjà valide
+g0651;Panzer Dragoon;Saturn;Déjà valide
+g0652;Panzer Dragoon II Zwei;Saturn;Déjà valide
+g0653;Virtua Fighter;Saturn;Déjà valide
+g0654;Virtua Fighter Kids;Saturn;Déjà valide
+g0655;Last Bronx;Saturn;Déjà valide
+g0656;Daytona USA: Championship Circuit Edition;Saturn;Déjà valide
+g0657;Manx TT Super Bike;Saturn;Déjà valide
+g0658;Christmas Nights into Dreams;Saturn;Déjà valide
+g0659;Dragon Force II;Saturn;Déjà valide
+g0660;Shining Force III;Saturn;Déjà valide
+g0661;Shining Wisdom;Saturn;Déjà valide
+g0662;Grandia;Saturn;Déjà valide
+g0663;D;Saturn;Déjà valide
+g0664;Enemy Zero;Saturn;Déjà valide
+g0665;Virtua Cop;Saturn;Déjà valide
+g0666;Battle Garegga;Saturn;Déjà valide
+g0667;Street Fighter Alpha 3;Saturn;Récupérée — LaunchBox — Sega Saturn — alias « Street Fighter Alpha 3 »
+g0668;Marvel Super Heroes vs. Street Fighter;Saturn;Déjà valide
+g0669;Sega Ages: OutRun;Saturn;Déjà valide
+g0670;Sega Ages: After Burner II;Saturn;Déjà valide
+g0671;Sega Ages: Space Harrier;Saturn;Déjà valide
+g0672;Shining Force III: Scenario 2;Saturn;Déjà valide
+g0673;Shining Force III: Scenario 3;Saturn;Déjà valide
+g0674;Bulk Slash;Saturn;Déjà valide
+g0675;Soukyugurentai;Saturn;Échec LaunchBox + Libretro (aucune correspondance exacte dans Libretro)
+g0676;DoDonPachi;Saturn;Déjà valide
+g0677;Batsugun;Saturn;Déjà valide
+g0678;Layer Section;Saturn;Déjà valide
+g0679;Thunder Force V;Saturn;Déjà valide
+g0680;Sakura Wars;Saturn;Déjà valide
+g0681;Shenmue II;Dreamcast;Déjà valide
+g0682;Power Stone;Dreamcast;Déjà valide
+g0683;Marvel vs. Capcom;Dreamcast;Déjà valide
+g0684;Street Fighter III: 3rd Strike;Dreamcast;Déjà valide
+g0685;Capcom vs. SNK 2;Dreamcast;Déjà valide
+g0686;Garou: Mark of the Wolves;Dreamcast;Déjà valide
+g0687;Guilty Gear X;Dreamcast;Déjà valide
+g0688;Virtua Fighter 3tb;Dreamcast;Déjà valide
+g0689;Daytona USA 2001;Dreamcast;Déjà valide
+g0690;Metropolis Street Racer;Dreamcast;Déjà valide
+g0691;F355 Challenge;Dreamcast;Déjà valide
+g0692;Crazy Taxi 2;Dreamcast;Déjà valide
+g0693;Space Channel 5;Dreamcast;Déjà valide
+g0694;Space Channel 5: Part 2;Dreamcast;Déjà valide
+g0695;Samba de Amigo;Dreamcast;Déjà valide
+g0696;Seaman;Dreamcast;Déjà valide
+g0697;Phantasy Star Online Ver. 2;Dreamcast;Déjà valide
+g0698;Record of Lodoss War;Dreamcast;Déjà valide
+g0699;Bangai-O;Dreamcast;Déjà valide
+g0700;Giga Wing 2;Dreamcast;Déjà valide
+g0701;Zero Gunner 2;Dreamcast;Déjà valide
+g0702;Mars Matrix;Dreamcast;Déjà valide
+g0703;The King of Fighters  Dream Match 1999;Dreamcast;Déjà valide
+g0704;Dynamite Cop;Dreamcast;Déjà valide
+g0705;Blue Stinger;Dreamcast;Déjà valide
+g0706;Illbleed;Dreamcast;Déjà valide
+g0707;Toy Commander;Dreamcast;Déjà valide
+g0708;Pen Pen TriIcelon;Dreamcast;Déjà valide
+g0709;Tokyo Xtreme Racer 2;Dreamcast;Déjà valide
+g0710;E.G.G.: Elemental Gimmick Gear;Dreamcast;Déjà valide
+g0711;Final Fantasy Tactics;PlayStation;Déjà valide
+g0712;Chrono Cross;PlayStation;Déjà valide
+g0713;Xenogears;PlayStation;Déjà valide
+g0714;Suikoden;PlayStation;Déjà valide
+g0715;Valkyrie Profile;PlayStation;Déjà valide
+g0716;Legend of Dragoon;PlayStation;Déjà valide
+g0717;Breath of Fire III;PlayStation;Déjà valide
+g0718;Breath of Fire IV;PlayStation;Déjà valide
+g0719;Alundra;PlayStation;Déjà valide
+g0720;Parasite Eve;PlayStation;Déjà valide
+g0721;Parasite Eve II;PlayStation;Déjà valide
+g0722;Dino Crisis 2;PlayStation;Déjà valide
+g0723;Resident Evil;PlayStation;Déjà valide
+g0724;Ape Escape;PlayStation;Déjà valide
+g0725;Medievil;PlayStation;Déjà valide
+g0726;Medievil 2;PlayStation;Déjà valide
+g0727;Spyro 2: Gateway to Glimmer;PlayStation;Déjà valide
+g0728;Spyro: Year of the Dragon;PlayStation;Déjà valide
+g0729;Crash Bandicoot;PlayStation;Déjà valide
+g0730;Crash Bandicoot 2: Cortex Strikes Back;PlayStation;Déjà valide
+g0731;Tomb Raider II;PlayStation;Déjà valide
+g0732;Tomb Raider III;PlayStation;Déjà valide
+g0733;Wipeout;PlayStation;Déjà valide
+g0734;Wipeout 2097;PlayStation;Déjà valide
+g0735;Ridge Racer Type 4;PlayStation;Déjà valide
+g0736;Driver;PlayStation;Déjà valide
+g0737;Einhander;PlayStation;Déjà valide
+g0738;Bushido Blade;PlayStation;Déjà valide
+g0739;Tenchu: Stealth Assassins;PlayStation;Déjà valide
+g0740;Klonoa: Door to Phantomile;PlayStation;Déjà valide
+g0741;ICO;PlayStation 2;Déjà valide
+g0742;Kingdom Hearts: Chain of Memories;PlayStation 2;Déjà valide
+g0743;Final Fantasy XII;PlayStation 2;Déjà valide
+g0744;Final Fantasy X-2;PlayStation 2;Déjà valide
+g0745;Persona 4;PlayStation 2;Déjà valide
+g0746;Shin Megami Tensei: Nocturne;PlayStation 2;Déjà valide
+g0747;Dragon Quest V: Hand of the Heavenly Bride;PlayStation 2;Déjà valide
+g0748;Ōkami;PlayStation 2;Déjà valide
+g0749;Jak 3;PlayStation 2;Déjà valide
+g0750;Ratchet & Clank;PlayStation 2;Déjà valide
+g0751;Ratchet & Clank: Going Commando;PlayStation 2;Déjà valide
+g0752;Ratchet & Clank: Up Your Arsenal;PlayStation 2;Déjà valide
+g0753;Sly 2: Band of Thieves;PlayStation 2;Déjà valide
+g0754;Sly 3: Honor Among Thieves;PlayStation 2;Déjà valide
+g0755;Prince of Persia: The Two Thrones;PlayStation 2;Déjà valide
+g0756;Beyond Good & Evil;PlayStation 2;Déjà valide
+g0757;Viewtiful Joe;PlayStation 2;Déjà valide
+g0758;Devil May Cry;PlayStation 2;Déjà valide
+g0759;Devil May Cry 2;PlayStation 2;Déjà valide
+g0760;SSX 3;PlayStation 2;Déjà valide
+g0761;Tony Hawk’s Underground 2;PlayStation 2;Déjà valide
+g0762;TimeSplitters 2;PlayStation 2;Déjà valide
+g0763;TimeSplitters: Future Perfect;PlayStation 2;Déjà valide
+g0764;Soulcalibur II;PlayStation 2;Déjà valide
+g0765;Ace Combat 5: The Unsung War;PlayStation 2;Déjà valide
+g0766;Persona 3;PlayStation 2;Déjà valide
+g0767;Ratchet: Deadlocked;PlayStation 2;Déjà valide
+g0768;Sly Cooper and the Thievius Raccoonus;PlayStation 2;Déjà valide
+g0769;Grand Theft Auto: Liberty City Stories;PlayStation 2;Déjà valide
+g0770;Grand Theft Auto: Vice City Stories;PlayStation 2;Déjà valide
+g0771;God of War: Ghost of Sparta;PSP;Déjà valide
+g0772;Monster Hunter Freedom;PSP;Déjà valide
+g0773;Monster Hunter Freedom 2;PSP;Déjà valide
+g0774;Monster Hunter Portable 3rd;PSP;Déjà valide
+g0775;Tactics Ogre: Let Us Cling Together;PSP;Déjà valide
+g0776;Final Fantasy;PSP;Déjà valide
+g0777;Final Fantasy II;PSP;Déjà valide
+g0778;Final Fantasy III;PSP;Déjà valide
+g0779;Final Fantasy IV: The Complete Collection;PSP;Déjà valide
+g0780;Persona 2: Innocent Sin;PSP;Déjà valide
+g0781;Persona 2: Eternal Punishment;PSP;Déjà valide
+g0782;Persona;PSP;Déjà valide
+g0783;The 3rd Birthday;PSP;Déjà valide
+g0784;Ys: The Oath in Felghana;PSP;Déjà valide
+g0785;Ys Seven;PSP;Déjà valide
+g0786;Dissidia Final Fantasy;PSP;Déjà valide
+g0787;Kingdom Hearts: Birth by Sleep;PSP;Déjà valide
+g0788;Kingdom Hearts: Birth by Sleep Final Mix;PSP;Déjà valide
+g0789;Valkyria Chronicles II;PSP;Déjà valide
+g0790;Disgaea: Afternoon of Darkness;PSP;Déjà valide
+g0791;Disgaea 2: Dark Hero Days;PSP;Déjà valide
+g0792;Jeanne d’Arc;PSP;Déjà valide
+g0793;LocoRoco;PSP;Déjà valide
+g0794;LocoRoco 2;PSP;Déjà valide
+g0795;Everybody’s Golf;PSP;Déjà valide
+g0796;Wipeout Pulse;PSP;Déjà valide
+g0797;Metal Gear Acid 2;PSP;Déjà valide
+g0798;Ridge Racer;PSP;Déjà valide
+g0799;Syphon Filter: Dark Mirror;PSP;Déjà valide
+g0800;Exit;PSP;Déjà valide

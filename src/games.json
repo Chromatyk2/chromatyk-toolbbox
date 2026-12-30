@@ -3449,7 +3449,7 @@
   {
     "maker": "Nintendo",
     "console": "Game Boy",
-    "title": "The Legend of Zelda: Link’s Awakening (DX)",
+    "title": "The Legend of Zelda: Link’s Awakening",
     "id": "g0484",
     "cover": "/covers/g0484.png"
   },
@@ -3570,7 +3570,7 @@
   {
     "maker": "Nintendo",
     "console": "Game Boy Color",
-    "title": "Pokémon Rouge / Bleu (GBC compatible)",
+    "title": "Pokémon Bleu",
     "id": "g0501",
     "cover": "/covers/g0501.png"
   },
@@ -3851,7 +3851,7 @@
   },
   {
     "maker": "Nintendo",
-    "console": "Nintendo 64",
+    "console": "GameCube",
     "title": "1080° Avalanche",
     "id": "g0541",
     "cover": "/covers/g0541.png"
@@ -4619,216 +4619,6 @@
     "title": "Arena: Maze of Death",
     "id": "g0650",
     "cover": "/covers/g0650.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Panzer Dragoon",
-    "id": "g0651",
-    "cover": "/covers/g0651.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Panzer Dragoon II Zwei",
-    "id": "g0652",
-    "cover": "/covers/g0652.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Virtua Fighter",
-    "id": "g0653",
-    "cover": "/covers/g0653.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Virtua Fighter Kids",
-    "id": "g0654",
-    "cover": "/covers/g0654.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Last Bronx",
-    "id": "g0655",
-    "cover": "/covers/g0655.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Daytona USA: Championship Circuit Edition",
-    "id": "g0656",
-    "cover": "/covers/g0656.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Manx TT Super Bike",
-    "id": "g0657",
-    "cover": "/covers/g0657.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Christmas Nights into Dreams",
-    "id": "g0658",
-    "cover": "/covers/g0658.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Dragon Force II",
-    "id": "g0659",
-    "cover": "/covers/g0659.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Shining Force III",
-    "id": "g0660",
-    "cover": "/covers/g0660.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Shining Wisdom",
-    "id": "g0661",
-    "cover": "/covers/g0661.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Grandia",
-    "id": "g0662",
-    "cover": "/covers/g0662.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "D",
-    "id": "g0663",
-    "cover": "/covers/g0663.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Enemy Zero",
-    "id": "g0664",
-    "cover": "/covers/g0664.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Virtua Cop",
-    "id": "g0665",
-    "cover": "/covers/g0665.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Battle Garegga",
-    "id": "g0666",
-    "cover": "/covers/g0666.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Street Fighter Alpha 3",
-    "id": "g0667",
-    "cover": "/covers/g0667.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Marvel Super Heroes vs. Street Fighter",
-    "id": "g0668",
-    "cover": "/covers/g0668.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Sega Ages: OutRun",
-    "id": "g0669",
-    "cover": "/covers/g0669.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Sega Ages: After Burner II",
-    "id": "g0670",
-    "cover": "/covers/g0670.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Sega Ages: Space Harrier",
-    "id": "g0671",
-    "cover": "/covers/g0671.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Shining Force III: Scenario 2",
-    "id": "g0672",
-    "cover": "/covers/g0672.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Shining Force III: Scenario 3",
-    "id": "g0673",
-    "cover": "/covers/g0673.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Bulk Slash",
-    "id": "g0674",
-    "cover": "/covers/g0674.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Soukyugurentai",
-    "id": "g0675",
-    "cover": "/covers/g0675.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "DoDonPachi",
-    "id": "g0676",
-    "cover": "/covers/g0676.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Batsugun",
-    "id": "g0677",
-    "cover": "/covers/g0677.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Layer Section",
-    "id": "g0678",
-    "cover": "/covers/g0678.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Thunder Force V",
-    "id": "g0679",
-    "cover": "/covers/g0679.png"
-  },
-  {
-    "maker": "Sega",
-    "console": "Saturn",
-    "title": "Sakura Wars",
-    "id": "g0680",
-    "cover": "/covers/g0680.png"
   },
   {
     "maker": "Sega",
