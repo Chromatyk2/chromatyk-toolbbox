@@ -71,13 +71,63 @@ function ZoukerieHome() {
     <section className="zouk-activities" id="activites">
       <div className="zouk-heading"><div><span className="zouk-overline">LE PROGRAMME</span><h2>À chacun son <em>petit plaisir</em></h2></div><p>Choisis ton activité,<br/>on s’occupe de l’ambiance.</p></div>
       <div className="zouk-activity-grid">
-        <article className="zouk-activity music-card"><div className="zouk-activity-top"><span>01 — À L’OREILLE</span><span className="zouk-mini-icon">♫</span></div><div className="zouk-illustration music-illustration"><span className="zouk-disc disc-one"></span><span className="zouk-disc disc-two"></span><span className="zouk-mic">🎤</span><i>♪</i><b>♫</b></div><h3>Blindtest</h3><p>Les intros cultes, les refrains qu’on hurle et les réponses données beaucoup trop vite.</p><span className="zouk-coming">On prépare les playlists</span></article>
+        <a href="/zoukerie/blindtest/" className="zouk-activity music-card"><div className="zouk-activity-top"><span>01 — À L’OREILLE</span><span className="zouk-mini-icon">♫</span></div><div className="zouk-illustration music-illustration"><span className="zouk-disc disc-one"></span><span className="zouk-disc disc-two"></span><span className="zouk-mic">🎤</span><i>♪</i><b>♫</b></div><h3>Blindtest</h3><p>Les intros cultes, les refrains qu’on hurle et les réponses données beaucoup trop vite.</p><span className="zouk-coming">Ouvrir le carnet de scores ↗</span></a>
         <article className="zouk-activity darts-card"><div className="zouk-activity-top"><span>02 — À LA CIBLE</span><span className="zouk-mini-icon">✳</span></div><div className="zouk-illustration darts-illustration"><div className="zouk-board"><i></i><b>🎯</b></div><span className="zouk-dart dart-a">➤</span><span className="zouk-dart dart-b">➤</span></div><h3>Fléchettes</h3><p>Un peu d’adresse, beaucoup de mauvaise foi et toujours une revanche à prendre.</p><span className="zouk-coming">La cible se prépare</span></article>
         <article className="zouk-activity chill-card"><div className="zouk-activity-top"><span>03 — TRANQUILLOU</span><span className="zouk-mini-icon">☼</span></div><div className="zouk-illustration chill-illustration"><span className="zouk-beer">🍺</span><span className="zouk-stars">✦ ✧ ✦</span><span className="zouk-heart">♥</span></div><h3>Le coin chill</h3><p>Des jeux, des petits défis et de quoi faire durer les soirées entre amis.</p><span className="zouk-coming">Installe-toi, ça arrive</span></article>
       </div>
     </section>
     <section className="zouk-manifesto" id="esprit"><span>🍻</span><div><span className="zouk-overline">LA PHILOSOPHIE MAISON</span><h2>Pas besoin d’occasion.<br/><em>Juste d’être ensemble.</em></h2></div><p>De la bonne humeur, des classiques musicaux et des souvenirs à fabriquer. Bienvenue dans la Zoukerie.</p></section>
     <footer className="zouk-footer"><span>LA ZOUKERIE</span><span>FAIT AVEC ♥ POUR LES COPAINS</span><a href="/">Retour au portail ↑</a></footer>
+  </main>;
+}
+
+
+function BlindtestPage() {
+  const KEY = "la-zoukerie-blindtests-v1";
+  const [sessions, setSessions] = useState(() => { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; } });
+  const [activeId, setActiveId] = useState(null);
+  const [creating, setCreating] = useState(false);
+  const [title, setTitle] = useState("");
+  const [date, setDate] = useState(new Date().toISOString().slice(0,10));
+  const [roundCount, setRoundCount] = useState(2);
+  const [participantsText, setParticipantsText] = useState("");
+  const [themes, setThemes] = useState(["","",]);
+  const active = sessions.find(s => s.id === activeId);
+  function persist(next) { setSessions(next); localStorage.setItem(KEY, JSON.stringify(next)); }
+  function createSession(e) {
+    e.preventDefault();
+    const people = participantsText.split(/[,;\n]/).map(x=>x.trim()).filter(Boolean);
+    if (!people.length) return;
+    const rounds = Array.from({length:roundCount},(_,i)=>({theme:themes[i]||"",scores:{}}));
+    const item = {id:Date.now().toString(),title:title.trim()||"Blindtest",date,participants:people.map((name,i)=>({id:`p${i}-${Date.now()}`,name})),rounds,createdAt:Date.now()};
+    persist([item,...sessions]); setActiveId(item.id); setCreating(false); setTitle(""); setParticipantsText(""); setThemes(["","",""]);
+  }
+  function updateActive(patch) { persist(sessions.map(s=>s.id===activeId?{...s,...patch}:s)); }
+  function updateTheme(index,value) { updateActive({rounds:active.rounds.map((r,i)=>i===index?{...r,theme:value}:r)}); }
+  function updateScore(roundIndex,personId,value) {
+    const score = value === "" ? "" : Math.max(0, Number(value)||0);
+    updateActive({rounds:active.rounds.map((r,i)=>i===roundIndex?{...r,scores:{...r.scores,[personId]:score}}:r)});
+  }
+  function total(personId) { return active.rounds.reduce((sum,r)=>sum+(Number(r.scores[personId])||0),0); }
+  function deleteSession(id) { if(window.confirm("Supprimer ce blindtest et tous ses scores ?")) { persist(sessions.filter(s=>s.id!==id)); if(activeId===id)setActiveId(null); } }
+  return <main className="zouk-page bt-page">
+    <nav className="zouk-nav"><a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a><a href="/zoukerie/" className="zouk-back">← Le QG</a></nav>
+    <section className="bt-wrap">
+      <div className="bt-page-heading"><div><span className="zouk-overline">LE CARNET DES SOIRÉES</span><h1>Nos <em>blindtests</em> 🎤</h1><p>Garde une trace des manches, des thèmes et des scores entre copains.</p></div><button className="bt-primary" onClick={()=>{setCreating(true);setActiveId(null);}}>＋ Nouveau blindtest</button></div>
+      {creating && <form className="bt-create" onSubmit={createSession}>
+        <div className="bt-form-head"><div><span className="zouk-overline">NOUVELLE SOIRÉE</span><h2>On sort le buzzer !</h2></div><button type="button" className="bt-close" onClick={()=>setCreating(false)}>×</button></div>
+        <div className="bt-fields"><label>Nom de la soirée<input value={title} onChange={e=>setTitle(e.target.value)} placeholder="Ex. Blindtest du vendredi"/></label><label>Date<input type="date" value={date} onChange={e=>setDate(e.target.value)}/></label></div>
+        <label>Participants <small>(un nom par ligne ou séparé par une virgule)</small><textarea rows="3" value={participantsText} onChange={e=>setParticipantsText(e.target.value)} placeholder={"Chloé\\nMax\\nAlex"} required/></label>
+        <div className="bt-round-choice"><span>Nombre de manches</span><div><button type="button" className={roundCount===2?"selected":""} onClick={()=>setRoundCount(2)}>2 manches</button><button type="button" className={roundCount===3?"selected":""} onClick={()=>setRoundCount(3)}>3 manches</button></div></div>
+        <div className="bt-theme-fields">{Array.from({length:roundCount},(_,i)=><label key={i}>Thème de la manche {i+1}<input value={themes[i]||""} onChange={e=>setThemes(t=>t.map((v,j)=>j===i?e.target.value:v))} placeholder={["Années 2000, dessins animés…","Génériques, rap français…","Manche surprise…"][i]}/></label>)}</div>
+        <button className="bt-primary" type="submit">Créer le blindtest →</button>
+      </form>}
+      {active ? <section className="bt-detail">
+        <div className="bt-detail-head"><div><button className="bt-text-button" onClick={()=>setActiveId(null)}>← Tous les blindtests</button><h2>{active.title}</h2><p>{new Date(active.date+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})} · {active.participants.length} participant{active.participants.length>1?"s":""} · {active.rounds.length} manches</p></div><button className="bt-delete" onClick={()=>deleteSession(active.id)}>Supprimer</button></div>
+        {active.rounds.map((round,i)=><div className="bt-round" key={i}><div className="bt-round-title"><span>MANCHE {i+1}</span><input aria-label={`Thème manche ${i+1}`} value={round.theme} onChange={e=>updateTheme(i,e.target.value)} placeholder="Ajouter un thème à cette manche"/></div><div className="bt-score-table"><div className="bt-score-row bt-score-header"><span>Participant</span><span>Points</span></div>{active.participants.map(p=><label className="bt-score-row" key={p.id}><span>{p.name}</span><input type="number" min="0" step="1" value={round.scores[p.id]??""} onChange={e=>updateScore(i,p.id,e.target.value)} placeholder="0"/></label>)}</div></div>)}
+        <div className="bt-ranking"><h3>🏆 Classement général</h3>{[...active.participants].sort((a,b)=>total(b.id)-total(a.id)).map((p,i)=><div className="bt-rank-row" key={p.id}><span><b>{i+1}.</b> {p.name}</span><strong>{total(p.id)} pts</strong></div>)}</div>
+      </section> : !creating && <section className="bt-list"><div className="bt-list-heading"><h2>Les soirées enregistrées</h2><span>{sessions.length} blindtest{sessions.length>1?"s":""}</span></div>{sessions.length===0?<div className="bt-empty"><span>🎶</span><h3>Pas encore de blindtest enregistré</h3><p>Crée ta première soirée pour garder les thèmes et les scores sous la main.</p><button className="bt-primary" onClick={()=>setCreating(true)}>Créer mon premier blindtest</button></div>:sessions.map(s=><button className="bt-session" key={s.id} onClick={()=>setActiveId(s.id)}><span className="bt-session-icon">♫</span><span className="bt-session-info"><b>{s.title}</b><small>{new Date(s.date+"T12:00:00").toLocaleDateString("fr-FR")} · {s.participants.length} joueurs · {s.rounds.length} manches</small></span><span className="bt-session-arrow">↗</span></button>)}</section>}
+    </section>
   </main>;
 }
 
@@ -104,6 +154,7 @@ export default function App() {
     if (path.startsWith("/chroma-scene")) return <Suspense fallback={<div className="loading">PRÉPARATION DE LA SCÈNE…</div>}><ChromaScene/></Suspense>;
     return <Dashboard/>;
   }
+  if (path.startsWith("/zoukerie/blindtest")) return <BlindtestPage/>;
   if (path.startsWith("/zoukerie")) return <ZoukerieHome/>;
   if (path === "/") return <Portal/>;
   return <Portal/>;
