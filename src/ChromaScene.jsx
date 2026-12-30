@@ -205,7 +205,7 @@ export default function ChromaScene() {
       </div>
       <div className="rating-block">
         <div className="info-kicker">NOTE DU CHAT</div>
-        <div className="rating-value"><AnimatedRating value={averageRating} /> <small>/ 20</small></div>
+        <div className={`rating-value ${averageRating === null ? "rating-empty" : averageRating < 10 ? "rating-low" : averageRating < 15 ? "rating-medium" : "rating-high"}`}><AnimatedRating value={averageRating} /> <small>/ 20</small></div>
         <div className="rating-caption">
           {gameRatings.length
             ? `${gameRatings.length} VOTANT${gameRatings.length > 1 ? "S" : ""} · DERNIÈRE NOTE PAR VIEWER`
