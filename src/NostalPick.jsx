@@ -181,8 +181,8 @@ export default function App() {
       <section className="scene-controls">
         <div className="scene-kicker">SÉLECTIONNE TON UNIVERS</div>
         <div className="selector">
-          <label>Constructeur
-            <Dropdown value={maker} options={makers.map(item => ({ value: item, label: item }))} onChange={changeMaker} ariaLabel="Constructeur" />
+          <label className="maker-filter">Editeur
+            <Dropdown value={maker} options={makers.map(item => ({ value: item, label: item }))} onChange={changeMaker} ariaLabel="Editeur" />
           </label>
           <label>Console
             <Dropdown value={safeConsole} options={consoles.map(item => ({ value: item, label: item }))} onChange={changeConsole} ariaLabel="Console" />

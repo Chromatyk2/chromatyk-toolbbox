@@ -1,4 +1,5 @@
 .custom-dropdown{position:relative;width:100%;min-width:0;font:inherit;z-index:20}
+.custom-dropdown.is-open{z-index:10000}
 .custom-dropdown-trigger{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;padding:10px 13px;border:1px solid #5d3981;border-radius:5px;background:#130d25;color:#fff;text-align:left;font:inherit;cursor:pointer;outline:none}
 .custom-dropdown-trigger:focus,.custom-dropdown.is-open .custom-dropdown-trigger{border-color:#67ffe2;box-shadow:0 0 0 2px #00f5d022}
 .custom-dropdown-trigger:disabled{opacity:.42;cursor:not-allowed}

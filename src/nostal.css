@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 :root{font-family:"Space Grotesk",sans-serif;color:#f8f2ff;background:#080510;font-synthesis:none}
 *{box-sizing:border-box}
-html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}
+html,body{margin:0;width:100%;min-height:100%;overflow-x:hidden;overflow-y:auto}#root{min-height:100vh}
 body{min-width:320px;background:#080510}
 button{font:inherit}
 .nostal-scene{position:relative;width:1920px;height:1080px;overflow:hidden;background:#100719;isolation:isolate}
@@ -105,3 +105,7 @@ button{font:inherit}
 .archive-details .archive-year{display:inline-block;align-self:flex-start;margin-top:1px;padding:3px 6px;border:1px solid #67ffe255;color:#67ffe2;font:8px "DM Mono";letter-spacing:.1em}
 
 .archive-details .archive-rating{display:inline-block;align-self:flex-start;margin-top:2px;padding:3px 6px;border:1px solid #d66bff66;background:#210d2b;color:#f0b5ff;font:8px "DM Mono";letter-spacing:.1em}
+
+/* Le menu Editeur doit rester au-dessus du filtre Console lorsqu'il est ouvert. */
+.selector label.maker-filter{position:relative;z-index:40}
+.selector label:not(.maker-filter){position:relative;z-index:10}
