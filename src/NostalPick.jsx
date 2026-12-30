@@ -53,7 +53,7 @@ export default function App() {
       : []
   );
   const [historyConsole, setHistoryConsole] = useState("Toutes");
-  const [historyOpen, setHistoryOpen] = useState(false);
+  const [historyOpen, setHistoryOpen] = useState(true);
   const [ratings, setRatings] = useState(readRatings);
   const [drawnIds, setDrawnIds] = useState(() => {
     const savedIds = Array.isArray(saved.drawnIds) ? saved.drawnIds : [];

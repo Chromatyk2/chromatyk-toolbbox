@@ -4,7 +4,8 @@ import "./scene.css";
 import Dropdown from "./Dropdown.jsx";
 
 const STORAGE_KEY = "chroma-retro-roulette-v2";
-const SCENE_SETTINGS_KEY = "chroma-scene-layout-v1";
+const SCENE_SETTINGS_KEY = "chroma-scene-layout-v2";
+const LEGACY_SCENE_SETTINGS_KEY = "chroma-scene-layout-v1";
 const RATINGS_STORAGE_KEY = "chroma-nostal-ratings-v1";
 
 function readRatings() {
@@ -104,13 +105,15 @@ function readLatest() {
 function readSettings() {
   try {
     const saved = JSON.parse(localStorage.getItem(SCENE_SETTINGS_KEY) || "null");
+    const legacy = JSON.parse(localStorage.getItem(LEGACY_SCENE_SETTINGS_KEY) || "null");
     return {
-      mode: saved?.mode === "manual" ? "manual" : "auto",
-      console: saved?.console || "NES",
-      panelOpen: saved?.panelOpen !== false
+      mode: (saved || legacy)?.mode === "manual" ? "manual" : "auto",
+      console: (saved || legacy)?.console || "NES",
+      // Le volet démarre fermé sur cette version, puis mémorise le choix de l'utilisateur.
+      panelOpen: saved?.panelOpen === true
     };
   } catch {
-    return { mode: "auto", console: "NES", panelOpen: true };
+    return { mode: "auto", console: "NES", panelOpen: false };
   }
 }
 
@@ -144,7 +147,8 @@ export default function ChromaScene() {
           ...current,
           [game.id]: {
             ...(current[game.id] || {}),
-            [received.pseudo]: received.note
+            [received.pseudo]: received.note,
+            __lastPseudo: received.pseudo
           }
         };
         try { localStorage.setItem(RATINGS_STORAGE_KEY, JSON.stringify(next)); } catch {}
@@ -208,7 +212,7 @@ export default function ChromaScene() {
         <div className={`rating-value ${averageRating === null ? "rating-empty" : averageRating < 10 ? "rating-low" : averageRating < 15 ? "rating-medium" : "rating-high"}`}><AnimatedRating value={averageRating} /> <small>/ 20</small></div>
         <div className="rating-caption">
           {gameRatings.length
-            ? `${gameRatings.length} VOTANT${gameRatings.length > 1 ? "S" : ""} · DERNIÈRE NOTE PAR VIEWER`
+            ? `${gameRatings.length} VOTANT${gameRatings.length > 1 ? "S" : ""} · DERNIÈRE NOTE PAR ${ratings?.[game?.id]?.__lastPseudo || "—"}`
             : "EN ATTENTE DES NOTES"} 
         </div>
       </div>
