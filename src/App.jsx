@@ -48,30 +48,36 @@ function Portal() {
 }
 
 function ZoukerieHome() {
-  return <main className="zoukerie-dashboard">
-    <header className="zouk-topbar">
-      <a href="/" className="zouk-brand"><img src="/assets/la-zoukerie-logo.png" alt="Logo La Zoukerie"/><span>LA ZOUKERIE</span></a>
-      <a href="/" className="zouk-switch">← CHANGER D’UNIVERS</a>
-    </header>
-    <section className="zouk-hero">
-      <div className="zouk-hero-copy">
-        <span className="zouk-eyebrow">LE QG DES COPAINS</span>
-        <h1>ON EST<br/><em>BIEN ICI.</em></h1>
-        <p>Blindtests, fléchettes et bonnes bières :<br/>tout est meilleur entre potes.</p>
-        <a href="#zouk-activities" className="zouk-cta">DÉCOUVRIR LE QG <span>↓</span></a>
+  return <main className="zouk-page">
+    <nav className="zouk-nav">
+      <a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a>
+      <div className="zouk-nav-links"><a href="#activites">Nos activités</a><a href="#esprit">L’esprit Zoukerie</a></div>
+      <a href="/" className="zouk-back">Changer d’univers <span>↗</span></a>
+    </nav>
+    <section className="zouk-welcome">
+      <div className="zouk-welcome-copy">
+        <span className="zouk-pill">✦ BIENVENUE À LA MAISON ✦</span>
+        <h1>Les soirées<br/>qui font du <em>bien.</em></h1>
+        <p>Un peu de musique, quelques fléchettes, une bonne bière… et surtout les copains. Installe-toi, t’es chez toi.</p>
+        <a className="zouk-main-link" href="#activites">On fait quoi ce soir ? <span>↓</span></a>
       </div>
-      <div className="zouk-logo-wrap"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie — blindtests, fléchettes et bières"/></div>
-      <span className="zouk-sparkle sparkle-a">✦</span><span className="zouk-sparkle sparkle-b">✳</span>
+      <div className="zouk-welcome-art">
+        <div className="zouk-sun"></div><span className="zouk-doodle doodle-one">✳</span><span className="zouk-doodle doodle-two">♫</span>
+        <div className="zouk-logo-frame"><img src="/assets/la-zoukerie-logo.png" alt="Logo illustré La Zoukerie"/></div>
+        <span className="zouk-note">ENTRE POTES<br/>C’EST ENCORE MIEUX ♥</span>
+      </div>
+      <div className="zouk-wave"></div>
     </section>
-    <section className="zouk-activities" id="zouk-activities">
-      <div className="zouk-section-title"><div><span className="zouk-eyebrow">À VOUS DE JOUER</span><h2>LE COIN DES <em>POTES</em></h2></div><p>Choisis ton terrain de jeu.<br/>La soirée ne fait que commencer !</p></div>
-      <div className="zouk-card-grid">
-        <article className="zouk-card zouk-music"><div className="zouk-card-top"><span>01 · MUSIQUE</span><b>♫</b></div><div className="zouk-card-icon">🎤</div><h3>BLINDTEST</h3><p>Les oreilles affûtées, les souvenirs qui chantent et la mauvaise foi qui va avec.</p><span className="zouk-card-status">BIENTÔT DISPONIBLE</span></article>
-        <article className="zouk-card zouk-darts"><div className="zouk-card-top"><span>02 · PRÉCISION</span><b>🎯</b></div><div className="zouk-card-icon">🎯</div><h3>FLÉCHETTES</h3><p>Vise juste, compte les points et prends ta revanche sur les copains.</p><span className="zouk-card-status">BIENTÔT DISPONIBLE</span></article>
-        <article className="zouk-card zouk-chill"><div className="zouk-card-top"><span>03 · DÉTENTE</span><b>☻</b></div><div className="zouk-card-icon">🍻</div><h3>LE COIN CHILL</h3><p>De la bonne humeur, des défis et de quoi prolonger la soirée.</p><span className="zouk-card-status">BIENTÔT DISPONIBLE</span></article>
+    <section className="zouk-activities" id="activites">
+      <div className="zouk-heading"><div><span className="zouk-overline">LE PROGRAMME</span><h2>À chacun son <em>petit plaisir</em></h2></div><p>Choisis ton activité,<br/>on s’occupe de l’ambiance.</p></div>
+      <div className="zouk-activity-grid">
+        <article className="zouk-activity music-card"><div className="zouk-activity-top"><span>01 — À L’OREILLE</span><span className="zouk-mini-icon">♫</span></div><div className="zouk-illustration music-illustration"><span className="zouk-disc disc-one"></span><span className="zouk-disc disc-two"></span><span className="zouk-mic">🎤</span><i>♪</i><b>♫</b></div><h3>Blindtest</h3><p>Les intros cultes, les refrains qu’on hurle et les réponses données beaucoup trop vite.</p><span className="zouk-coming">On prépare les playlists</span></article>
+        <article className="zouk-activity darts-card"><div className="zouk-activity-top"><span>02 — À LA CIBLE</span><span className="zouk-mini-icon">✳</span></div><div className="zouk-illustration darts-illustration"><div className="zouk-board"><i></i><b>🎯</b></div><span className="zouk-dart dart-a">➤</span><span className="zouk-dart dart-b">➤</span></div><h3>Fléchettes</h3><p>Un peu d’adresse, beaucoup de mauvaise foi et toujours une revanche à prendre.</p><span className="zouk-coming">La cible se prépare</span></article>
+        <article className="zouk-activity chill-card"><div className="zouk-activity-top"><span>03 — TRANQUILLOU</span><span className="zouk-mini-icon">☼</span></div><div className="zouk-illustration chill-illustration"><span className="zouk-beer">🍺</span><span className="zouk-stars">✦ ✧ ✦</span><span className="zouk-heart">♥</span></div><h3>Le coin chill</h3><p>Des jeux, des petits défis et de quoi faire durer les soirées entre amis.</p><span className="zouk-coming">Installe-toi, ça arrive</span></article>
       </div>
     </section>
-    <footer className="zouk-footer"><span>LA ZOUKERIE · FAIT POUR LES BONNES SOIRÉES</span><span>🍺 🎶 🎯</span></footer>
+    <section className="zouk-manifesto" id="esprit"><span>🍻</span><div><span className="zouk-overline">LA PHILOSOPHIE MAISON</span><h2>Pas besoin d’occasion.<br/><em>Juste d’être ensemble.</em></h2></div><p>De la bonne humeur, des classiques musicaux et des souvenirs à fabriquer. Bienvenue dans la Zoukerie.</p></section>
+    <footer className="zouk-footer"><span>LA ZOUKERIE</span><span>FAIT AVEC ♥ POUR LES COPAINS</span><a href="/">Retour au portail ↑</a></footer>
   </main>;
 }
 

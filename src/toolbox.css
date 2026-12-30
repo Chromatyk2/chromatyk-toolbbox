@@ -61,3 +61,55 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .zouk-card-status{margin-top:auto;align-self:flex-start;border:1px solid #c5d9cd;border-radius:20px;padding:7px 10px;font-size:8px;font-weight:900;letter-spacing:1px;color:#779687;background:#ffffff80}
 .zouk-footer{padding:19px 9%;border-top:1px solid #c9ded3;display:flex;justify-content:space-between;align-items:center;color:#8ba295;font-size:9px;font-weight:900;letter-spacing:1.2px}
 @media(max-width:760px){.zouk-topbar{height:72px;padding:0 5%}.zouk-brand{font-size:15px}.zouk-brand img{width:44px;height:44px}.zouk-switch{font-size:8px}.zouk-hero{grid-template-columns:1fr;padding:42px 7% 32px;min-height:0}.zouk-hero h1{font-size:60px}.zouk-logo-wrap img{width:min(78%,320px);margin-top:22px}.zouk-activities{padding:38px 7% 50px}.zouk-section-title{align-items:flex-start;gap:12px;flex-direction:column}.zouk-section-title>p{text-align:left}.zouk-card-grid{grid-template-columns:1fr}.zouk-card{min-height:235px}.zouk-footer{padding:18px 7%;font-size:8px}}
+
+/* LA ZOUKERIE — nouvelle identité éditoriale, chaleureuse et indépendante */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap');
+.zouk-page{--z-ink:#455b50;--z-muted:#7d9183;--z-green:#91b6a1;--z-pink:#e7a4ae;--z-cream:#fff8ed;--z-paper:#f6efe3;min-height:100vh;background:var(--z-paper);color:var(--z-ink);font-family:"DM Sans",sans-serif;overflow:hidden}
+.zouk-nav{height:82px;padding:0 7.5%;display:flex;align-items:center;justify-content:space-between;background:#fffaf1;border-bottom:1px solid #e8dfd1;position:relative;z-index:3}
+.zouk-nav-logo{display:flex;align-items:center;gap:10px;font:600 24px "Fredoka",sans-serif;color:#597866}.zouk-nav-logo img{width:48px;height:48px;object-fit:cover;border-radius:50%}
+.zouk-nav-links{display:flex;gap:30px}.zouk-nav-links a,.zouk-back{font-size:12px;font-weight:700;color:#7a8e80}.zouk-nav-links a:hover,.zouk-back:hover{color:#d58e9b}
+.zouk-back{padding:10px 15px;border:1px solid #d9e3d8;border-radius:30px;background:#fffdf8}.zouk-back span{margin-left:7px}
+.zouk-welcome{min-height:535px;padding:65px 10% 75px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;position:relative;background:linear-gradient(112deg,#f8f0e3 0%,#f8f0e3 48%,#e6f0e7 48%,#e6f0e7 100%)}
+.zouk-welcome-copy{max-width:510px;position:relative;z-index:2}.zouk-pill{display:inline-block;background:#fffaf1;border:1px solid #e8d8c9;border-radius:30px;padding:9px 14px;color:#b78389;font-size:9px;font-weight:800;letter-spacing:1.6px}
+.zouk-welcome h1{font:600 clamp(54px,6.4vw,82px)/.98 "Fredoka",sans-serif;letter-spacing:-2.8px;color:#526e5d;margin:23px 0 17px}
+.zouk-welcome h1 em{font-style:normal;color:#d994a2}
+.zouk-welcome-copy>p{max-width:420px;color:#7e8d7f;font-size:14px;line-height:1.85;margin:0 0 27px}
+.zouk-main-link{display:inline-flex;gap:24px;align-items:center;background:#739984;color:white;padding:13px 20px;border-radius:30px;font-size:12px;font-weight:800;box-shadow:0 5px 0 #587c68;transition:.2s}
+.zouk-main-link:hover{transform:translateY(2px);box-shadow:0 3px 0 #587c68}
+.zouk-welcome-art{height:390px;position:relative;display:grid;place-items:center}
+.zouk-sun{position:absolute;width:340px;height:340px;border-radius:50%;background:#f3d9c9;right:9%;top:5%;opacity:.8}
+.zouk-logo-frame{position:relative;z-index:1;width:min(78%,350px);aspect-ratio:1;border:9px solid #fff9ef;border-radius:34% 34% 30% 30%;overflow:hidden;transform:rotate(3deg);box-shadow:0 18px 35px #6c806b25;background:#fff9ef}
+.zouk-logo-frame img{width:100%;height:100%;object-fit:cover}
+.zouk-doodle{position:absolute;z-index:2;color:#d994a2;font-size:42px}.doodle-one{left:8%;top:9%;transform:rotate(-15deg)}.doodle-two{right:3%;bottom:18%;font:600 48px "Fredoka";color:#789d87;transform:rotate(12deg)}
+.zouk-note{position:absolute;z-index:2;bottom:2%;left:3%;background:#fffaf1;color:#b78389;padding:12px 16px;border-radius:5px;font:600 10px/1.5 "Fredoka";letter-spacing:1px;transform:rotate(-5deg);box-shadow:0 5px 14px #61776518}
+.zouk-wave{position:absolute;bottom:-1px;left:-2%;right:-2%;height:24px;background:var(--z-paper);border-radius:50% 50% 0 0/100% 100% 0 0}
+.zouk-activities{padding:65px 9% 80px;background:var(--z-paper)}
+.zouk-heading{display:flex;justify-content:space-between;align-items:end;margin:0 1% 30px}
+.zouk-overline{font-size:9px;letter-spacing:2.5px;font-weight:800;color:#b78389}
+.zouk-heading h2{font:600 clamp(32px,4vw,48px)/1.1 "Fredoka",sans-serif;letter-spacing:-1px;margin:9px 0 0;color:#526e5d}
+.zouk-heading h2 em{font-style:normal;color:#d994a2}
+.zouk-heading>p{font-size:12px;line-height:1.7;color:#8a998c;text-align:right;margin:0}
+.zouk-activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.zouk-activity{border-radius:24px;padding:22px 23px 24px;min-height:360px;display:flex;flex-direction:column;position:relative;overflow:hidden;box-shadow:0 10px 28px #536e5c0b;border:1px solid #e9e2d6}
+.music-card{background:#fff8f1}.darts-card{background:#edf4ec}.chill-card{background:#f8e9e8}
+.zouk-activity-top{display:flex;align-items:center;justify-content:space-between;font-size:9px;font-weight:800;letter-spacing:1.4px;color:#8c9b8e}
+.zouk-mini-icon{font:600 21px "Fredoka";color:#d994a2}
+.zouk-illustration{height:150px;position:relative;display:grid;place-items:center;margin:10px 0 8px}
+.zouk-disc{position:absolute;width:112px;height:112px;border-radius:50%;background:repeating-radial-gradient(circle,#455b50 0 3px,#657b6a 4px 7px);box-shadow:0 7px 12px #354a3c22}
+.disc-one{transform:translate(-24px,0) rotate(-13deg)}.disc-two{transform:translate(24px,0) rotate(13deg);background:repeating-radial-gradient(circle,#d994a2 0 3px,#eab6b8 4px 7px)}
+.zouk-mic{z-index:1;font-size:54px;filter:drop-shadow(0 5px 3px #344b3b22)}.music-illustration i,.music-illustration b{position:absolute;color:#d994a2;font:600 36px "Fredoka"}.music-illustration i{top:12px;right:18%}.music-illustration b{bottom:0;left:15%;color:#83a48d}
+.zouk-board{width:125px;height:125px;border-radius:50%;display:grid;place-items:center;background:repeating-conic-gradient(#f6e5d8 0deg 30deg,#d994a2 30deg 60deg);border:8px solid #fffaf1;box-shadow:0 7px 14px #536e5c20;position:relative}
+.zouk-board:before{content:"";position:absolute;inset:15px;border:5px solid #668b77;border-radius:50%}.zouk-board i{position:absolute;inset:39px;border:5px solid #fff8ed;border-radius:50%;background:#e5a0aa}.zouk-board b{z-index:1;font-size:24px}
+.zouk-dart{position:absolute;font-size:27px;color:#6d927b;transform:rotate(-35deg)}.dart-a{top:15px;right:17%}.dart-b{bottom:12px;left:17%;transform:rotate(145deg);color:#d994a2}
+.zouk-beer{font-size:74px;filter:drop-shadow(0 7px 4px #536e5c22);transform:rotate(-7deg)}.zouk-stars{position:absolute;top:15px;right:13%;font-size:20px;color:#d5a66f;letter-spacing:5px}.zouk-heart{position:absolute;bottom:10px;left:17%;font-size:27px;color:#d994a2}
+.zouk-activity h3{font:600 25px "Fredoka",sans-serif;color:#526e5d;margin:5px 0 8px}
+.zouk-activity p{font-size:11px;line-height:1.7;color:#839186;margin:0 0 18px;max-width:310px}
+.zouk-coming{margin-top:auto;align-self:flex-start;border-radius:30px;background:#f3e8dc;color:#a7837c;padding:8px 12px;font-size:9px;font-weight:800;letter-spacing:.5px}
+.darts-card .zouk-coming{background:#dce9dc;color:#6d927b}.chill-card .zouk-coming{background:#f1dada;color:#b77f89}
+.zouk-manifesto{padding:45px 10%;background:#dce9dc;display:flex;align-items:center;gap:30px;color:#557663}
+.zouk-manifesto>span{font-size:58px}.zouk-manifesto h2{font:600 clamp(25px,3.4vw,40px)/1.15 "Fredoka",sans-serif;margin:8px 0 0}.zouk-manifesto h2 em{font-style:normal;color:#d18e9a}
+.zouk-manifesto>p{margin-left:auto;max-width:280px;font-size:12px;line-height:1.8;color:#7b9383}
+.zouk-footer{padding:22px 9%;background:#fffaf1;display:flex;align-items:center;justify-content:space-between;color:#91a092;font-size:9px;font-weight:800;letter-spacing:1.3px}
+.zouk-footer>span:first-child{font:600 18px "Fredoka";color:#6e907b}.zouk-footer a{color:#b78389}
+@media(max-width:800px){.zouk-nav{padding:0 5%;height:72px}.zouk-nav-links{display:none}.zouk-nav-logo{font-size:20px}.zouk-welcome{grid-template-columns:1fr;padding:45px 8% 55px;gap:5px;background:linear-gradient(160deg,#f8f0e3 0%,#f8f0e3 55%,#e6f0e7 55%,#e6f0e7 100%)}.zouk-welcome h1{font-size:62px}.zouk-welcome-art{height:300px}.zouk-sun{width:260px;height:260px;right:10%}.zouk-logo-frame{width:250px}.zouk-activities{padding:45px 7% 55px}.zouk-heading{align-items:flex-start;flex-direction:column;gap:12px}.zouk-heading>p{text-align:left}.zouk-activity-grid{grid-template-columns:1fr}.zouk-activity{min-height:300px}.zouk-manifesto{padding:35px 7%;gap:16px;flex-wrap:wrap}.zouk-manifesto>p{margin:0 0 0 70px;max-width:none}.zouk-footer{padding:18px 6%;font-size:8px;gap:10px;flex-wrap:wrap}}
+@media(max-width:420px){.zouk-back{font-size:9px;padding:8px 10px}.zouk-nav-logo span{display:none}.zouk-welcome h1{font-size:53px}.zouk-footer{letter-spacing:.6px}}
