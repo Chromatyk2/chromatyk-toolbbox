@@ -48,7 +48,31 @@ function Portal() {
 }
 
 function ZoukerieHome() {
-  return <main className="zoukerie-home"><a href="/" className="zoukerie-back">← CHANGER D’UNIVERS</a><div className="zoukerie-content"><span>🍻 🎯 🎵</span><h1>LA ZOUKERIE</h1><p>Le QG des blindtests, des fléchettes et des soirées entre potes.</p><small>LES OUTILS ARRIVENT BIENTÔT</small></div></main>;
+  return <main className="zoukerie-dashboard">
+    <header className="zouk-topbar">
+      <a href="/" className="zouk-brand"><img src="/assets/la-zoukerie-logo.png" alt="Logo La Zoukerie"/><span>LA ZOUKERIE</span></a>
+      <a href="/" className="zouk-switch">← CHANGER D’UNIVERS</a>
+    </header>
+    <section className="zouk-hero">
+      <div className="zouk-hero-copy">
+        <span className="zouk-eyebrow">LE QG DES COPAINS</span>
+        <h1>ON EST<br/><em>BIEN ICI.</em></h1>
+        <p>Blindtests, fléchettes et bonnes bières :<br/>tout est meilleur entre potes.</p>
+        <a href="#zouk-activities" className="zouk-cta">DÉCOUVRIR LE QG <span>↓</span></a>
+      </div>
+      <div className="zouk-logo-wrap"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie — blindtests, fléchettes et bières"/></div>
+      <span className="zouk-sparkle sparkle-a">✦</span><span className="zouk-sparkle sparkle-b">✳</span>
+    </section>
+    <section className="zouk-activities" id="zouk-activities">
+      <div className="zouk-section-title"><div><span className="zouk-eyebrow">À VOUS DE JOUER</span><h2>LE COIN DES <em>POTES</em></h2></div><p>Choisis ton terrain de jeu.<br/>La soirée ne fait que commencer !</p></div>
+      <div className="zouk-card-grid">
+        <article className="zouk-card zouk-music"><div className="zouk-card-top"><span>01 · MUSIQUE</span><b>♫</b></div><div className="zouk-card-icon">🎤</div><h3>BLINDTEST</h3><p>Les oreilles affûtées, les souvenirs qui chantent et la mauvaise foi qui va avec.</p><span className="zouk-card-status">BIENTÔT DISPONIBLE</span></article>
+        <article className="zouk-card zouk-darts"><div className="zouk-card-top"><span>02 · PRÉCISION</span><b>🎯</b></div><div className="zouk-card-icon">🎯</div><h3>FLÉCHETTES</h3><p>Vise juste, compte les points et prends ta revanche sur les copains.</p><span className="zouk-card-status">BIENTÔT DISPONIBLE</span></article>
+        <article className="zouk-card zouk-chill"><div className="zouk-card-top"><span>03 · DÉTENTE</span><b>☻</b></div><div className="zouk-card-icon">🍻</div><h3>LE COIN CHILL</h3><p>De la bonne humeur, des défis et de quoi prolonger la soirée.</p><span className="zouk-card-status">BIENTÔT DISPONIBLE</span></article>
+      </div>
+    </section>
+    <footer className="zouk-footer"><span>LA ZOUKERIE · FAIT POUR LES BONNES SOIRÉES</span><span>🍺 🎶 🎯</span></footer>
+  </main>;
 }
 
 function Dashboard() {
