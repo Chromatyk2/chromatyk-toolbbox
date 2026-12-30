@@ -4,420 +4,480 @@
     "console": "NES",
     "title": "Super Mario Bros. 3",
     "id": "g0001",
-    "cover": "/covers/g0001.png"
+    "cover": "/covers/g0001.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "The Legend of Zelda",
     "id": "g0002",
-    "cover": "/covers/g0002.png"
+    "cover": "/covers/g0002.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Super Mario Bros.",
     "id": "g0003",
-    "cover": "/covers/g0003.png"
+    "cover": "/covers/g0003.png",
+    "releaseYear": 1985
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Mega Man 2",
     "id": "g0004",
-    "cover": "/covers/g0004.png"
+    "cover": "/covers/g0004.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Metroid",
     "id": "g0005",
-    "cover": "/covers/g0005.png"
+    "cover": "/covers/g0005.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Castlevania III: Dracula's Curse",
     "id": "g0006",
-    "cover": "/covers/g0006.png"
+    "cover": "/covers/g0006.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Kirby's Adventure",
     "id": "g0007",
-    "cover": "/covers/g0007.png"
+    "cover": "/covers/g0007.png",
+    "releaseYear": 1993
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "DuckTales",
     "id": "g0008",
-    "cover": "/covers/g0008.png"
+    "cover": "/covers/g0008.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Punch-Out!!",
     "id": "g0009",
-    "cover": "/covers/g0009.png"
+    "cover": "/covers/g0009.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Ninja Gaiden",
     "id": "g0010",
-    "cover": "/covers/g0010.png"
+    "cover": "/covers/g0010.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Contra / Probotector",
     "id": "g0011",
-    "cover": "/covers/g0011.png"
+    "cover": "/covers/g0011.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Super Mario Bros. 2",
     "id": "g0012",
-    "cover": "/covers/g0012.png"
+    "cover": "/covers/g0012.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Zelda II: The Adventure of Link",
     "id": "g0013",
-    "cover": "/covers/g0013.png"
+    "cover": "/covers/g0013.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Castlevania",
     "id": "g0014",
-    "cover": "/covers/g0014.png"
+    "cover": "/covers/g0014.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Final Fantasy",
     "id": "g0015",
-    "cover": "/covers/g0015.png"
+    "cover": "/covers/g0015.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Dragon Quest / Dragon Warrior",
     "id": "g0016",
-    "cover": "/covers/g0016.png"
+    "cover": "/covers/g0016.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Tetris",
     "id": "g0017",
-    "cover": "/covers/g0017.png"
+    "cover": "/covers/g0017.png",
+    "releaseYear": 1984
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Dr. Mario",
     "id": "g0018",
-    "cover": "/covers/g0018.png"
+    "cover": "/covers/g0018.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Mega Man 3",
     "id": "g0019",
-    "cover": "/covers/g0019.png"
+    "cover": "/covers/g0019.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Mega Man 4",
     "id": "g0020",
-    "cover": "/covers/g0020.png"
+    "cover": "/covers/g0020.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "River City Ransom",
     "id": "g0021",
-    "cover": "/covers/g0021.png"
+    "cover": "/covers/g0021.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Double Dragon II: The Revenge",
     "id": "g0022",
-    "cover": "/covers/g0022.png"
+    "cover": "/covers/g0022.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Blaster Master",
     "id": "g0023",
-    "cover": "/covers/g0023.png"
+    "cover": "/covers/g0023.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Bionic Commando",
     "id": "g0024",
-    "cover": "/covers/g0024.png"
+    "cover": "/covers/g0024.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Batman: The Video Game",
     "id": "g0025",
-    "cover": "/covers/g0025.png"
+    "cover": "/covers/g0025.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Teenage Mutant Ninja Turtles II: The Arcade Game",
     "id": "g0026",
-    "cover": "/covers/g0026.png"
+    "cover": "/covers/g0026.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Teenage Mutant Ninja Turtles III: The Manhattan Project",
     "id": "g0027",
-    "cover": "/covers/g0027.png"
+    "cover": "/covers/g0027.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Battletoads",
     "id": "g0028",
-    "cover": "/covers/g0028.png"
+    "cover": "/covers/g0028.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Chip 'n Dale: Rescue Rangers",
     "id": "g0029",
-    "cover": "/covers/g0029.png"
+    "cover": "/covers/g0029.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Little Nemo: The Dream Master",
     "id": "g0030",
-    "cover": "/covers/g0030.png"
+    "cover": "/covers/g0030.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "The Goonies II",
     "id": "g0031",
-    "cover": "/covers/g0031.png"
+    "cover": "/covers/g0031.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Bucky O’Hare",
     "id": "g0032",
-    "cover": "/covers/g0032.png"
+    "cover": "/covers/g0032.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Shadow of the Ninja",
     "id": "g0033",
-    "cover": "/covers/g0033.png"
+    "cover": "/covers/g0033.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Gargoyle's Quest II",
     "id": "g0034",
-    "cover": "/covers/g0034.png"
+    "cover": "/covers/g0034.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Crystalis",
     "id": "g0035",
-    "cover": "/covers/g0035.png"
+    "cover": "/covers/g0035.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Kid Icarus",
     "id": "g0036",
-    "cover": "/covers/g0036.png"
+    "cover": "/covers/g0036.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Excitebike",
     "id": "g0037",
-    "cover": "/covers/g0037.png"
+    "cover": "/covers/g0037.png",
+    "releaseYear": 1984
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "RC Pro-Am",
     "id": "g0038",
-    "cover": "/covers/g0038.png"
+    "cover": "/covers/g0038.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Micro Machines",
     "id": "g0039",
-    "cover": "/covers/g0039.png"
+    "cover": "/covers/g0039.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Ice Climber",
     "id": "g0040",
-    "cover": "/covers/g0040.png"
+    "cover": "/covers/g0040.png",
+    "releaseYear": 1985
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Bubble Bobble",
     "id": "g0041",
-    "cover": "/covers/g0041.png"
+    "cover": "/covers/g0041.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Bomberman II",
     "id": "g0042",
-    "cover": "/covers/g0042.png"
+    "cover": "/covers/g0042.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Lode Runner",
     "id": "g0043",
-    "cover": "/covers/g0043.png"
+    "cover": "/covers/g0043.png",
+    "releaseYear": 1983
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Solomon's Key",
     "id": "g0044",
-    "cover": "/covers/g0044.png"
+    "cover": "/covers/g0044.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Puyo Puyo",
     "id": "g0045",
-    "cover": "/covers/g0045.png"
+    "cover": "/covers/g0045.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Pro Wrestling",
     "id": "g0046",
-    "cover": "/covers/g0046.png"
+    "cover": "/covers/g0046.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Goal!",
     "id": "g0047",
-    "cover": "/covers/g0047.png"
+    "cover": "/covers/g0047.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Track & Field II",
     "id": "g0048",
-    "cover": "/covers/g0048.png"
+    "cover": "/covers/g0048.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Gradius",
     "id": "g0049",
-    "cover": "/covers/g0049.png"
+    "cover": "/covers/g0049.png",
+    "releaseYear": 1985
   },
   {
     "maker": "Nintendo",
     "console": "NES",
     "title": "Life Force / Salamander",
     "id": "g0050",
-    "cover": "/covers/g0050.png"
+    "cover": "/covers/g0050.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Super Mario World",
     "id": "g0051",
-    "cover": "/covers/g0051.png"
+    "cover": "/covers/g0051.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "The Legend of Zelda: A Link to the Past",
     "id": "g0052",
-    "cover": "/covers/g0052.png"
+    "cover": "/covers/g0052.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Super Metroid",
     "id": "g0053",
-    "cover": "/covers/g0053.png"
+    "cover": "/covers/g0053.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Chrono Trigger",
     "id": "g0054",
-    "cover": "/covers/g0054.png"
+    "cover": "/covers/g0054.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Super Mario World 2: Yoshi's Island",
     "id": "g0055",
-    "cover": "/covers/g0055.png"
+    "cover": "/covers/g0055.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Donkey Kong Country",
     "id": "g0056",
-    "cover": "/covers/g0056.png"
+    "cover": "/covers/g0056.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Donkey Kong Country 2: Diddy's Kong Quest",
     "id": "g0057",
-    "cover": "/covers/g0057.png"
+    "cover": "/covers/g0057.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Final Fantasy VI",
     "id": "g0058",
-    "cover": "/covers/g0058.png"
+    "cover": "/covers/g0058.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Super Mario RPG: Legend of the Seven Stars",
     "id": "g0059",
-    "cover": "/covers/g0059.png"
+    "cover": "/covers/g0059.png",
+    "releaseYear": 1996
   },
   {
     "maker": "Nintendo",
     "console": "SNES",
     "title": "Street Fighter II Turbo: Hyper Fighting",
     "id": "g0060",
-    "cover": "/covers/g0060.png"
+    "cover": "/covers/g0060.png",
+    "releaseYear": 1992
   },
   {
     "maker": "Nintendo",
@@ -1103,7 +1163,8 @@
     "console": "Nintendo DS",
     "title": "Chrono Trigger",
     "id": "g0158",
-    "cover": "/covers/g0158.png"
+    "cover": "/covers/g0158.png",
+    "releaseYear": 1995
   },
   {
     "maker": "Nintendo",
@@ -1761,7 +1822,8 @@
     "console": "Game Boy",
     "title": "Tetris",
     "id": "g0252",
-    "cover": "/covers/g0252.png"
+    "cover": "/covers/g0252.png",
+    "releaseYear": 1984
   },
   {
     "maker": "Nintendo",
@@ -1810,7 +1872,8 @@
     "console": "Game Boy",
     "title": "Dr. Mario",
     "id": "g0259",
-    "cover": "/covers/g0259.png"
+    "cover": "/covers/g0259.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
@@ -2160,7 +2223,8 @@
     "console": "Game Gear",
     "title": "Ninja Gaiden",
     "id": "g0309",
-    "cover": "/covers/g0309.png"
+    "cover": "/covers/g0309.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Sega",
@@ -2748,7 +2812,8 @@
     "console": "Master System",
     "title": "Bubble Bobble",
     "id": "g0393",
-    "cover": "/covers/g0393.png"
+    "cover": "/covers/g0393.png",
+    "releaseYear": 1986
   },
   {
     "maker": "Sega",
@@ -2909,7 +2974,8 @@
     "console": "Game Gear",
     "title": "Puyo Puyo",
     "id": "g0416",
-    "cover": "/covers/g0416.png"
+    "cover": "/covers/g0416.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
@@ -3427,7 +3493,8 @@
     "console": "Game Boy",
     "title": "Bionic Commando",
     "id": "g0490",
-    "cover": "/covers/g0490.png"
+    "cover": "/covers/g0490.png",
+    "releaseYear": 1988
   },
   {
     "maker": "Nintendo",
@@ -3469,7 +3536,8 @@
     "console": "Game Boy",
     "title": "DuckTales",
     "id": "g0496",
-    "cover": "/covers/g0496.png"
+    "cover": "/covers/g0496.png",
+    "releaseYear": 1989
   },
   {
     "maker": "Nintendo",
@@ -3553,7 +3621,8 @@
     "console": "Game Boy Color",
     "title": "Donkey Kong Country",
     "id": "g0508",
-    "cover": "/covers/g0508.png"
+    "cover": "/covers/g0508.png",
+    "releaseYear": 1994
   },
   {
     "maker": "Nintendo",
@@ -3658,7 +3727,8 @@
     "console": "Game Boy Color",
     "title": "Crystalis",
     "id": "g0523",
-    "cover": "/covers/g0523.png"
+    "cover": "/covers/g0523.png",
+    "releaseYear": 1990
   },
   {
     "maker": "Nintendo",
@@ -4064,7 +4134,8 @@
     "console": "Master System",
     "title": "Micro Machines",
     "id": "g0581",
-    "cover": "/covers/g0581.png"
+    "cover": "/covers/g0581.png",
+    "releaseYear": 1991
   },
   {
     "maker": "Sega",
@@ -5429,7 +5500,8 @@
     "console": "PSP",
     "title": "Final Fantasy",
     "id": "g0776",
-    "cover": "/covers/g0776.png"
+    "cover": "/covers/g0776.png",
+    "releaseYear": 1987
   },
   {
     "maker": "Sony",

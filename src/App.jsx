@@ -59,7 +59,7 @@ function Dashboard() {
 
 export default function App() {
   const path = window.location.pathname;
-  if (path.startsWith("/nostal-pick")) return <><a className="toolbox-back" href="/">← RETOUR AU DASHBOARD</a><Suspense fallback={<div className="loading">OUVERTURE DU COFFRE…</div>}><NostalPick/></Suspense></>;
+  if (path.startsWith("/nostal-pick")) return <Suspense fallback={<div className="loading">OUVERTURE DU COFFRE…</div>}><NostalPick/></Suspense>;
   if (path.startsWith("/pokemon-radar")) return <Suspense fallback={<div className="loading">INITIALISATION DU RADAR…</div>}><PokemonRadar/></Suspense>;
   if (path.startsWith("/chroma-scene")) return <Suspense fallback={<div className="loading">PRÉPARATION DE LA SCÈNE…</div>}><ChromaScene/></Suspense>;
   return <Dashboard/>;
