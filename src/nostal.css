@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 :root{font-family:"Space Grotesk",sans-serif;color:#f8f2ff;background:#080510;font-synthesis:none}
 *{box-sizing:border-box}
-html,body{margin:0;width:100%;min-height:100%;overflow-x:hidden;overflow-y:auto}#root{min-height:100vh}
+html,body{margin:0;width:100%;min-height:100%;height:auto;overflow-x:hidden;overflow-y:auto}#root{min-height:100vh;height:auto;overflow:visible}
 body{min-width:320px;background:#080510}
 button{font:inherit}
 .nostal-scene{position:relative;width:1920px;height:1080px;overflow:hidden;background:#100719;isolation:isolate}
