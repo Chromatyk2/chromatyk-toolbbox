@@ -1,0 +1,1049 @@
+{
+  "games": [
+    {
+      "id": "darts-1798671625253-ubkc38",
+      "date": "2026-12-30T23:00:25.253Z",
+      "mode": "cricket",
+      "doubleOut": false,
+      "players": [
+        "Pierre",
+        "Alan"
+      ],
+      "winner": "Pierre",
+      "scores": [
+        50,
+        171
+      ],
+      "initialScore": null,
+      "throws": [
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket",
+          "visit": 1,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket",
+          "visit": 1,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket",
+          "visit": 1,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "17 triple",
+          "value": 17,
+          "mode": "cricket",
+          "visit": 1,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "16 triple",
+          "value": 16,
+          "mode": "cricket",
+          "visit": 1,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "15 triple",
+          "value": 15,
+          "mode": "cricket",
+          "visit": 1,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket",
+          "visit": 2,
+          "points": 60,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket",
+          "visit": 2,
+          "points": 57,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket",
+          "visit": 2,
+          "points": 54,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket",
+          "visit": 2,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket",
+          "visit": 2,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket",
+          "visit": 2,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "17 triple",
+          "value": 17,
+          "mode": "cricket",
+          "visit": 3,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "16 triple",
+          "value": 16,
+          "mode": "cricket",
+          "visit": 3,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "15 triple",
+          "value": 15,
+          "mode": "cricket",
+          "visit": 3,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "Bull",
+          "value": 25,
+          "mode": "cricket",
+          "visit": 3,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "Double Bull",
+          "value": 25,
+          "mode": "cricket",
+          "visit": 3,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "Double Bull",
+          "value": 25,
+          "mode": "cricket",
+          "visit": 3,
+          "points": 50,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "Bull",
+          "value": 25,
+          "mode": "cricket",
+          "visit": 4,
+          "points": 0,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "Double Bull",
+          "value": 25,
+          "mode": "cricket",
+          "visit": 4,
+          "points": 0,
+          "bust": false
+        }
+      ],
+      "playerStats": [
+        {
+          "name": "Pierre",
+          "visits": 4,
+          "totalPoints": 171,
+          "average": 42.75,
+          "finalScore": 50
+        },
+        {
+          "name": "Alan",
+          "visits": 3,
+          "totalPoints": 50,
+          "average": 16.666666666666668,
+          "finalScore": 171
+        }
+      ],
+      "cricketClosures": [
+        {
+          "name": "Pierre",
+          "marks": {
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "25": 3
+          },
+          "points": 50
+        },
+        {
+          "name": "Alan",
+          "marks": {
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "25": 3
+          },
+          "points": 171
+        }
+      ]
+    },
+    {
+      "id": "darts-1798671578155-ko3pjb",
+      "date": "2026-12-30T22:59:38.155Z",
+      "mode": "501",
+      "doubleOut": false,
+      "players": [
+        "Pierre",
+        "Alan"
+      ],
+      "winner": "Alan",
+      "scores": [
+        235,
+        0
+      ],
+      "initialScore": 501,
+      "throws": [
+        {
+          "player": "Pierre",
+          "label": "S8",
+          "value": 8,
+          "mode": "501",
+          "visit": 1,
+          "points": 8,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "S20",
+          "value": 20,
+          "mode": "501",
+          "visit": 1,
+          "points": 20,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "S16",
+          "value": 16,
+          "mode": "501",
+          "visit": 1,
+          "points": 16,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "501",
+          "visit": 1,
+          "points": 60,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "501",
+          "visit": 1,
+          "points": 60,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "501",
+          "visit": 1,
+          "points": 60,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "T13",
+          "value": 39,
+          "mode": "501",
+          "visit": 2,
+          "points": 39,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "D7",
+          "value": 14,
+          "mode": "501",
+          "visit": 2,
+          "points": 14,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "S16",
+          "value": 16,
+          "mode": "501",
+          "visit": 2,
+          "points": 16,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "501",
+          "visit": 2,
+          "points": 60,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T7",
+          "value": 21,
+          "mode": "501",
+          "visit": 2,
+          "points": 21,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T10",
+          "value": 30,
+          "mode": "501",
+          "visit": 2,
+          "points": 30,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "T1",
+          "value": 3,
+          "mode": "501",
+          "visit": 3,
+          "points": 3,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "T11",
+          "value": 33,
+          "mode": "501",
+          "visit": 3,
+          "points": 33,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "T15",
+          "value": 45,
+          "mode": "501",
+          "visit": 3,
+          "points": 45,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "501",
+          "visit": 3,
+          "points": 60,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T18",
+          "value": 54,
+          "mode": "501",
+          "visit": 3,
+          "points": 54,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T1",
+          "value": 3,
+          "mode": "501",
+          "visit": 3,
+          "points": 3,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "T2",
+          "value": 6,
+          "mode": "501",
+          "visit": 4,
+          "points": 6,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "T17",
+          "value": 51,
+          "mode": "501",
+          "visit": 4,
+          "points": 51,
+          "bust": false
+        },
+        {
+          "player": "Pierre",
+          "label": "T5",
+          "value": 15,
+          "mode": "501",
+          "visit": 4,
+          "points": 15,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "501",
+          "visit": 4,
+          "points": 60,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "S3",
+          "value": 3,
+          "mode": "501",
+          "visit": 4,
+          "points": 3,
+          "bust": false
+        },
+        {
+          "player": "Alan",
+          "label": "D15",
+          "value": 30,
+          "mode": "501",
+          "visit": 4,
+          "points": 30,
+          "bust": false
+        }
+      ],
+      "playerStats": [
+        {
+          "name": "Pierre",
+          "visits": 4,
+          "totalPoints": 266,
+          "average": 66.5,
+          "finalScore": 235
+        },
+        {
+          "name": "Alan",
+          "visits": 4,
+          "totalPoints": 501,
+          "average": 125.25,
+          "finalScore": 0
+        }
+      ],
+      "cricketClosures": null
+    },
+    {
+      "id": "darts-1798671291898-49a912",
+      "date": "2026-12-30T22:54:51.898Z",
+      "mode": "cricket",
+      "doubleOut": false,
+      "players": [
+        "Pierre",
+        "Alan"
+      ],
+      "winner": "Alan",
+      "scores": [
+        148,
+        120
+      ],
+      "initialScore": null,
+      "throws": [
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "17 triple",
+          "value": 17,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "17 triple",
+          "value": 17,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "16 triple",
+          "value": 16,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "15 triple",
+          "value": 15,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "Double Bull",
+          "value": 25,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "15 triple",
+          "value": 15,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "15 triple",
+          "value": 15,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "15 triple",
+          "value": 15,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "16 triple",
+          "value": 16,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "Bull",
+          "value": 25,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "Double Bull",
+          "value": 25,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "Double Bull",
+          "value": 25,
+          "mode": "cricket"
+        }
+      ]
+    },
+    {
+      "id": "darts-1798671070892-jifmca",
+      "date": "2026-12-30T22:51:10.892Z",
+      "mode": "cricket",
+      "doubleOut": false,
+      "players": [
+        "Pierre",
+        "Alan"
+      ],
+      "winner": "Pierre",
+      "scores": [
+        0,
+        0
+      ],
+      "initialScore": null,
+      "throws": [
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "15 triple",
+          "value": 15,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "15 triple",
+          "value": 15,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "20 triple",
+          "value": 20,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "17 triple",
+          "value": 17,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "19 triple",
+          "value": 19,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "18 triple",
+          "value": 18,
+          "mode": "cricket"
+        },
+        {
+          "player": "Alan",
+          "label": "17 triple",
+          "value": 17,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "16 triple",
+          "value": 16,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "Double Bull",
+          "value": 25,
+          "mode": "cricket"
+        },
+        {
+          "player": "Pierre",
+          "label": "Bull",
+          "value": 25,
+          "mode": "cricket"
+        }
+      ]
+    },
+    {
+      "id": "darts-1798670866164-y7ir2h",
+      "date": "2026-12-30T22:47:46.164Z",
+      "mode": "701",
+      "doubleOut": false,
+      "players": [
+        "Pierre",
+        "Alan"
+      ],
+      "winner": "Alan",
+      "scores": [
+        101,
+        0
+      ],
+      "initialScore": 701,
+      "throws": [
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "T20",
+          "value": 60,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "S1",
+          "value": 1,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "S20",
+          "value": 20,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "S20",
+          "value": 20,
+          "mode": "701"
+        },
+        {
+          "player": "Pierre",
+          "label": "S20",
+          "value": 20,
+          "mode": "701"
+        },
+        {
+          "player": "Alan",
+          "label": "D20",
+          "value": 40,
+          "mode": "701"
+        }
+      ]
+    }
+  ]
+}

@@ -71,13 +71,206 @@ function ZoukerieHome() {
     <section className="zouk-activities" id="activites">
       <div className="zouk-heading"><div><span className="zouk-overline">LE PROGRAMME</span><h2>À chacun son <em>petit plaisir</em></h2></div><p>Choisis ton activité,<br/>on s’occupe de l’ambiance.</p></div>
       <div className="zouk-activity-grid">
-        <article className="zouk-activity music-card"><div className="zouk-activity-top"><span>01 — À L’OREILLE</span><span className="zouk-mini-icon">♫</span></div><div className="zouk-illustration music-illustration"><span className="zouk-disc disc-one"></span><span className="zouk-disc disc-two"></span><span className="zouk-mic">🎤</span><i>♪</i><b>♫</b></div><h3>Blindtest</h3><p>Les intros cultes, les refrains qu’on hurle et les réponses données beaucoup trop vite.</p><span className="zouk-coming">On prépare les playlists</span></article>
-        <article className="zouk-activity darts-card"><div className="zouk-activity-top"><span>02 — À LA CIBLE</span><span className="zouk-mini-icon">✳</span></div><div className="zouk-illustration darts-illustration"><div className="zouk-board"><i></i><b>🎯</b></div><span className="zouk-dart dart-a">➤</span><span className="zouk-dart dart-b">➤</span></div><h3>Fléchettes</h3><p>Un peu d’adresse, beaucoup de mauvaise foi et toujours une revanche à prendre.</p><span className="zouk-coming">La cible se prépare</span></article>
+        <a href="/zoukerie/blindtest/" className="zouk-activity music-card"><div className="zouk-activity-top"><span>01 — À L’OREILLE</span><span className="zouk-mini-icon">♫</span></div><div className="zouk-illustration music-illustration"><span className="zouk-disc disc-one"></span><span className="zouk-disc disc-two"></span><span className="zouk-mic">🎤</span><i>♪</i><b>♫</b></div><h3>Blindtest</h3><p>Les intros cultes, les refrains qu’on hurle et les réponses données beaucoup trop vite.</p><span className="zouk-coming">Ouvrir le carnet de scores ↗</span></a>
+        <a href="/zoukerie/flechettes/" className="zouk-activity darts-card"><div className="zouk-activity-top"><span>02 — À LA CIBLE</span><span className="zouk-mini-icon">✳</span></div><div className="zouk-illustration darts-illustration"><div className="zouk-board"><i></i><b>🎯</b></div><span className="zouk-dart dart-a">➤</span><span className="zouk-dart dart-b">➤</span></div><h3>Fléchettes</h3><p>Un peu d’adresse, beaucoup de mauvaise foi et toujours une revanche à prendre.</p><span className="zouk-coming">Préparer une partie ↗</span></a>
         <article className="zouk-activity chill-card"><div className="zouk-activity-top"><span>03 — TRANQUILLOU</span><span className="zouk-mini-icon">☼</span></div><div className="zouk-illustration chill-illustration"><span className="zouk-beer">🍺</span><span className="zouk-stars">✦ ✧ ✦</span><span className="zouk-heart">♥</span></div><h3>Le coin chill</h3><p>Des jeux, des petits défis et de quoi faire durer les soirées entre amis.</p><span className="zouk-coming">Installe-toi, ça arrive</span></article>
       </div>
     </section>
     <section className="zouk-manifesto" id="esprit"><span>🍻</span><div><span className="zouk-overline">LA PHILOSOPHIE MAISON</span><h2>Pas besoin d’occasion.<br/><em>Juste d’être ensemble.</em></h2></div><p>De la bonne humeur, des classiques musicaux et des souvenirs à fabriquer. Bienvenue dans la Zoukerie.</p></section>
     <footer className="zouk-footer"><span>LA ZOUKERIE</span><span>FAIT AVEC ♥ POUR LES COPAINS</span><a href="/">Retour au portail ↑</a></footer>
+  </main>;
+}
+
+
+function BlindtestPage() {
+  const [sessions, setSessions] = useState([]);
+  const [activeId, setActiveId] = useState(null);
+  const [creating, setCreating] = useState(false);
+  const [title, setTitle] = useState("");
+  const [date, setDate] = useState(new Date().toISOString().slice(0,10));
+  const [roundCount, setRoundCount] = useState(2);
+  const [mode, setMode] = useState("friends");
+  const [teamName, setTeamName] = useState("");
+  const [teamMembersText, setTeamMembersText] = useState("");
+  const [teamRoundPoints, setTeamRoundPoints] = useState(["","",""]);
+  const [teamRoundRanks, setTeamRoundRanks] = useState(["","",""]);
+  const [teamCount, setTeamCount] = useState("");
+  const [participantsText, setParticipantsText] = useState("");
+  const [themes, setThemes] = useState(["","",""]);
+  const [draftScores, setDraftScores] = useState({});
+  const [loading, setLoading] = useState(true);
+  const [saving, setSaving] = useState(false);
+  const [error, setError] = useState("");
+  const active = sessions.find(s => s.id === activeId);
+  const draftParticipants = participantsText.split(/[,;\n]/).map(x=>x.trim()).filter(Boolean);
+  const isTeam = active?.mode === "team";
+
+  async function loadSessions() {
+    try {
+      setLoading(true); setError("");
+      const response = await fetch("/api/blindtests");
+      if (!response.ok) throw new Error("Impossible de charger les blindtests.");
+      const data = await response.json();
+      setSessions(Array.isArray(data.blindtests) ? data.blindtests : []);
+    } catch (err) { setError(err.message || "Erreur de connexion au serveur."); }
+    finally { setLoading(false); }
+  }
+  React.useEffect(() => { loadSessions(); }, []);
+
+  async function apiSave(method, url, body) {
+    setSaving(true); setError("");
+    try {
+      const response = await fetch(url,{method,headers:{"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined});
+      const data = await response.json().catch(()=>({}));
+      if (!response.ok) throw new Error(data.error || "La sauvegarde a échoué.");
+      setSessions(Array.isArray(data.blindtests)?data.blindtests:[]);
+      return true;
+    } catch(err) { setError(err.message || "Erreur de sauvegarde."); return false; }
+    finally { setSaving(false); }
+  }
+
+  function startCreation() {
+    setActiveId(null); setCreating(true); setTitle("");
+    setDate(new Date().toISOString().slice(0,10)); setRoundCount(2);
+    setMode("friends"); setTeamName(""); setTeamMembersText(""); setTeamRoundPoints(["","",""]); setTeamRoundRanks(["","",""]); setTeamCount("");
+    setParticipantsText(""); setThemes(["",""]); setDraftScores({}); setError("");
+  }
+
+  function updateDraftScore(roundIndex, personIndex, value) {
+    const score = value === "" ? "" : Math.max(0, Number(value)||0);
+    setDraftScores(previous => ({...previous,[`${roundIndex}-${personIndex}`]:score}));
+  }
+
+  async function createSession(e) {
+    e.preventDefault();
+    if (mode === "friends" && !draftParticipants.length) {
+      setError("Ajoute au moins un joueur avant de terminer le blindtest."); return;
+    }
+    if (mode === "team" && !teamName.trim()) {
+      setError("Indique le nom de ton équipe."); return;
+    }
+    const teamMembers = teamMembersText.split(/[,;\n]/).map(name=>name.trim()).filter(Boolean);
+    if (mode === "team" && !teamMembers.length) {
+      setError("Ajoute au moins un membre dans ton équipe."); return;
+    }
+    if (mode === "team" && Array.from({length:roundCount},(_,i)=>teamRoundRanks[i]).some(rank=>!Number.isInteger(Number(rank)) || Number(rank)<1)) {
+      setError("Indique un classement valide pour chaque manche (1 pour la première place)."); return;
+    }
+    const participants = mode === "friends"
+      ? draftParticipants.map((name,i)=>({id:`p${i}-${crypto.randomUUID()}`,name}))
+      : [];
+    const rounds = Array.from({length:roundCount},(_,roundIndex)=>({
+      theme: themes[roundIndex] || "",
+      scores: mode === "friends"
+        ? Object.fromEntries(participants.map((person,personIndex)=>[person.id,draftScores[`${roundIndex}-${personIndex}`] ?? ""]))
+        : {}
+    }));
+    const item = {
+      id: crypto.randomUUID(),
+      title: title.trim() || "Blindtest",
+      date,
+      mode,
+      team: mode === "team" ? {
+        name: teamName.trim(),
+        members: teamMembers,
+        totalTeams: teamCount === "" ? null : Math.max(1, Number(teamCount))
+      } : null,
+      participants,
+      rounds: mode === "team" ? rounds.map((round,index)=>({...round, teamPoints: teamRoundPoints[index] === "" ? 0 : Math.max(0,Number(teamRoundPoints[index])||0), teamRank: Number(teamRoundRanks[index])})) : rounds,
+      createdAt: Date.now()
+    };
+    if (await apiSave("POST","/api/blindtests",item)) {
+      setActiveId(item.id); setCreating(false);
+      setTitle(""); setParticipantsText(""); setThemes(["","",""]); setDraftScores({});
+    }
+  }
+
+  function total(personId) {
+    return (active?.rounds || []).reduce((sum,r)=>sum+(Number(r.scores?.[personId])||0),0);
+  }
+
+  function roundTotal(round, personId) {
+    return Number(round?.scores?.[personId]) || 0;
+  }
+
+  function addFriendRound() {
+    setRoundCount(count => count + 1);
+    setThemes(previous => [...Array.from({length: count}, (_,i)=>previous[i] ?? ""), ""]);
+  }
+
+  async function deleteSession(id) {
+    if(window.confirm("Supprimer ce blindtest et tous ses résultats ?")) {
+      if(await apiSave("DELETE",`/api/blindtests/${id}`)) setActiveId(null);
+    }
+  }
+
+  function sessionSummary(session) {
+    if (session.mode === "team") {
+      const team = session.team || {};
+      const ranks = (session.rounds || []).map((round,index)=>`M${index+1} : #${round.teamRank || "—"}`).join(" · ");
+      return `${team.name || "Notre équipe"} · ${session.rounds.length} manche${session.rounds.length > 1 ? "s" : ""}`;
+    }
+    const winner = [...(session.participants || [])].sort((a,b)=>(session.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[b.id])||0),0)-(session.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[a.id])||0),0))[0];
+    const winnerScore = winner ? (session.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[winner.id])||0),0) : 0;
+    return `${winner ? `🏆 ${winner.name} · ${winnerScore} pts` : `${session.participants?.length || 0} joueurs`} · ${session.rounds.length} manches`;
+  }
+
+  return <main className="zouk-page bt-page">
+    <nav className="zouk-nav"><a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a><a href="/zoukerie/" className="zouk-back">← Le QG</a></nav>
+    <section className="bt-wrap">
+      <div className="bt-page-heading"><div><span className="zouk-overline">LE CARNET DES SOIRÉES</span><h1>Nos <em>blindtests</em> 🎤</h1><p>Garde une trace des manches, des thèmes et des scores entre copains.</p></div><button className="bt-primary" onClick={startCreation}>＋ Nouveau blindtest</button></div>
+      {error && <div className="bt-error">{error} <button onClick={loadSessions}>Réessayer</button></div>}
+      {saving && <div className="bt-saving">Sauvegarde en cours…</div>}
+      {creating && <form className="bt-create" onSubmit={createSession}>
+        <div className="bt-form-head"><div><span className="zouk-overline">NOUVELLE SOIRÉE</span><h2>On sort le buzzer !</h2></div><button type="button" className="bt-close" onClick={()=>setCreating(false)}>×</button></div>
+        <div className="bt-fields"><label>Nom de la soirée<input value={title} onChange={e=>setTitle(e.target.value)} placeholder="Ex. Blindtest du vendredi"/></label><label>Date<input type="date" value={date} onChange={e=>setDate(e.target.value)}/></label></div>
+
+        <div className="bt-mode-picker">
+          <span className="bt-mode-label">Comment jouez-vous ?</span>
+          <div className="bt-mode-options">
+            <button type="button" className={`bt-mode-option ${mode==="team"?"selected":""}`} onClick={()=>setMode("team")}><span>🍻</span><b>En équipe</b><small>Blindtest en bar : on note notre équipe et son classement à chaque manche.</small></button>
+            <button type="button" className={`bt-mode-option ${mode==="friends"?"selected":""}`} onClick={()=>setMode("friends")}><span>🎤</span><b>Entre potes</b><small>On saisit les points de chaque joueur et on obtient le classement individuel.</small></button>
+          </div>
+        </div>
+
+        {mode === "team" ? <div className="bt-team-fields">
+          <label>Nom de notre équipe<input value={teamName} onChange={e=>setTeamName(e.target.value)} placeholder="Ex. Les Zoukeurs"/></label>
+          <label>Membres de l’équipe <small>(un nom par ligne ou séparé par une virgule)</small><textarea rows="3" value={teamMembersText} onChange={e=>setTeamMembersText(e.target.value)} placeholder={"Chloé\nMax\nAlex"}/></label>
+          <div className="bt-team-rank-fields">
+            <label>Nombre total d’équipes <small>(facultatif, identique à chaque manche)</small><input type="number" min="1" step="1" value={teamCount} onChange={e=>setTeamCount(e.target.value)} placeholder="Ex. 12"/></label>
+          </div>
+          <p className="bt-save-hint">Pas besoin d’enregistrer les scores des autres équipes : seul votre résultat est conservé.</p>
+        </div> : <>
+          <label>Joueurs <small>(un nom par ligne ou séparé par une virgule)</small><textarea rows="3" value={participantsText} onChange={e=>setParticipantsText(e.target.value)} placeholder={"Chloé\nMax\nAlex"} required/></label>
+        </>}
+
+        {mode === "team" ? <div className="bt-round-choice"><span>Nombre de manches</span><div><button type="button" className={roundCount===2?"selected":""} onClick={()=>setRoundCount(2)}>2 manches</button><button type="button" className={roundCount===3?"selected":""} onClick={()=>setRoundCount(3)}>3 manches</button></div></div> : <div className="bt-friend-round-count"><span>{roundCount} manche{roundCount>1?"s":""} prévue{roundCount>1?"s":""}</span><button type="button" onClick={addFriendRound}>＋ Ajouter une manche</button></div>}
+        <div className="bt-theme-fields">{Array.from({length:roundCount},(_,i)=><label key={`theme-${i}`}>Thème de la manche {i+1}<input value={themes[i] ?? ""} onChange={e=>setThemes(previous=>Array.from({length:Math.max(previous.length,i+1)},(_,j)=>j===i?e.target.value:(previous[j]??"")))} placeholder={["Années 2000, dessins animés…","Génériques, rap français…","Manche surprise…"][i]}/></label>)}</div>
+
+        {mode === "team" && <div className="bt-team-points"><h3>Résultat de notre équipe par manche</h3>{Array.from({length:roundCount},(_,i)=><div className="bt-team-round-input" key={`team-points-${i}`}><strong>Manche {i+1} — {themes[i] || "Thème à définir"}</strong><label>Points obtenus<input type="number" min="0" step="1" value={teamRoundPoints[i] ?? ""} onChange={e=>setTeamRoundPoints(previous=>previous.map((v,j)=>j===i?e.target.value:v))} placeholder="Ex. 18"/></label><label>Notre classement<input type="number" min="1" step="1" value={teamRoundRanks[i] ?? ""} onChange={e=>setTeamRoundRanks(previous=>previous.map((v,j)=>j===i?e.target.value:v))} placeholder="Ex. 2"/></label></div>)}</div>}
+
+        {mode === "friends" && draftParticipants.length > 0 && <div className="bt-draft-scores">
+          <h3>Les points par manche</h3>
+          {Array.from({length:roundCount},(_,roundIndex)=><div className="bt-round" key={`score-round-${roundIndex}`}>
+            <div className="bt-round-title"><span>MANCHE {roundIndex+1}</span><strong>{themes[roundIndex] || "Thème à définir"}</strong></div>
+            <div className="bt-score-table"><div className="bt-score-row bt-score-header"><span>Joueur</span><span>Points</span></div>
+              {draftParticipants.map((person,personIndex)=><label className="bt-score-row" key={`${roundIndex}-${personIndex}`}><span>{person}</span><input type="number" min="0" step="1" value={draftScores[`${roundIndex}-${personIndex}`] ?? ""} onChange={e=>updateDraftScore(roundIndex,personIndex,e.target.value)} placeholder="0"/></label>)}
+            </div>
+          </div>)}
+        </div>}
+        <button className="bt-primary" type="submit" disabled={saving}>Finir le Blindtest →</button>
+        <p className="bt-save-hint">La soirée sera enregistrée dans l’historique uniquement lorsque tu appuieras sur « Finir le Blindtest ».</p>
+      </form>}
+
+      {loading ? <div className="bt-empty">Chargement des soirées…</div> : active ? <section className="bt-detail">
+        <div className="bt-detail-head"><div><button className="bt-text-button" onClick={()=>setActiveId(null)}>← Tous les blindtests</button><h2>{active.title}</h2><p>{new Date(active.date+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})} · {active.mode === "team" ? "Format équipe" : `${active.participants?.length || 0} joueurs`} · {active.rounds.length} manches</p></div><button className="bt-delete" onClick={()=>deleteSession(active.id)}>Supprimer</button></div>
+        {active.mode === "team" ? <div className="bt-team-result"><span>🍻 NOTRE ÉQUIPE</span><h3>{active.team?.name || "Notre équipe"}</h3><div className="bt-team-members"><h4>Les membres</h4><div>{(active.team?.members || []).map((member,i)=><span key={`${member}-${i}`}>{member}</span>)}</div></div></div> : <>
+          {active.rounds.map((round,i)=><div className="bt-round" key={i}><div className="bt-round-title"><span>MANCHE {i+1}</span><strong>{round.theme || "Sans thème"}</strong></div><div className="bt-score-table"><div className="bt-score-row bt-score-header"><span>Joueur</span><span>Points</span></div>{active.participants.map(p=><div className="bt-score-row" key={p.id}><span>{p.name}</span><strong>{round.scores?.[p.id] === "" || round.scores?.[p.id] == null ? "—" : round.scores[p.id]}</strong></div>)}</div><div className="bt-ranking bt-round-ranking"><h3>🥇 Classement de la manche {i+1}</h3>{[...active.participants].sort((a,b)=>roundTotal(round,b.id)-roundTotal(round,a.id)).map((p,rankIndex)=><div className="bt-rank-row" key={p.id}><span><b>{rankIndex+1}.</b> {p.name}</span><strong>{roundTotal(round,p.id)} pts</strong></div>)}</div></div>)}
+          <div className="bt-ranking bt-global-ranking"><h3>🏆 Classement général</h3>{[...active.participants].sort((a,b)=>total(b.id)-total(a.id)).map((p,i)=><div className="bt-rank-row" key={p.id}><span><b>{i+1}.</b> {p.name}</span><strong>{total(p.id)} pts</strong></div>)}</div>
+        </>}
+        {active.mode === "team" && <div className="bt-team-rounds">{active.rounds.map((round,i)=><div className="bt-round" key={i}><div className="bt-round-title"><span>MANCHE {i+1}</span><strong>{round.theme || "Sans thème"}</strong></div><div className="bt-team-round-result"><div className="bt-team-round-score">{Number(round.teamPoints)||0} <small>points</small></div><div className="bt-team-rank">{round.teamRank ? `${round.teamRank}${round.teamRank===1?"ère":"ème"} place` : "Classement non renseigné"}</div>{active.team?.totalTeams ? <small>sur {active.team.totalTeams} équipes</small> : null}</div></div>)}</div>}
+      </section> : !creating && <section className="bt-list"><div className="bt-list-heading"><h2>Les soirées enregistrées</h2><span>{sessions.length} blindtest{sessions.length>1?"s":""}</span></div>{sessions.length===0?<div className="bt-empty"><span>🎶</span><h3>Pas encore de blindtest enregistré</h3><p>Crée ta première soirée pour garder les thèmes et les scores sous la main.</p><button className="bt-primary" onClick={startCreation}>Créer mon premier blindtest</button></div>:sessions.map(s=><button className="bt-session" key={s.id} onClick={()=>setActiveId(s.id)}><span className="bt-session-icon">{s.mode==="team"?"🍻":"♫"}</span><span className="bt-session-info"><b>{s.title}</b><small>{new Date(s.date+"T12:00:00").toLocaleDateString("fr-FR")} · {sessionSummary(s)}</small></span>{s.mode === "team" ? <span className="bt-session-team-rankings" aria-label="Classements par manche">{(s.rounds || []).map((r,i)=><span className="bt-session-team-round" key={`${s.id}-round-${i}`}><small>MANCHE {i+1}</small><strong>{r.teamRank ? `${r.teamRank}${r.teamRank===1?"ère":"e"}` : "—"}</strong><em>{Number(r.teamPoints)||0} pts</em></span>)}</span> : <span className="bt-session-ranking friends">🏆 {(s.participants||[]).slice().sort((a,b)=>(s.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[b.id])||0),0)-(s.rounds||[]).reduce((n,r)=>n+(Number(r.scores?.[a.id])||0),0))[0]?.name || "—"}</span>}<span className="bt-session-arrow">↗</span></button>)}</section>}
+    </section>
   </main>;
 }
 
@@ -94,6 +287,196 @@ function Dashboard() {
   </main>;
 }
 
+
+function DartsPage() {
+  const [mode, setMode] = useState("501");
+  const [doubleOut, setDoubleOut] = useState(false);
+  const [playerName, setPlayerName] = useState("");
+  const [players, setPlayers] = useState([]);
+  const [started, setStarted] = useState(false);
+  const [scores, setScores] = useState([]);
+  const [active, setActive] = useState(0);
+  const [dartCount, setDartCount] = useState(0);
+  const [selectedMultiplier, setSelectedMultiplier] = useState(1);
+  const [turnStart, setTurnStart] = useState(501);
+  const [turnThrows, setTurnThrows] = useState([]);
+  const [history, setHistory] = useState([]);
+  const [winner, setWinner] = useState(null);
+  const [message, setMessage] = useState("");
+  const [dartFx, setDartFx] = useState(null);
+  const [cricketMarks, setCricketMarks] = useState([]);
+  const [throwLog, setThrowLog] = useState([]);
+  const [savedGames, setSavedGames] = useState([]);
+  const [selectedSavedGame, setSelectedSavedGame] = useState(null);
+  const [saveError, setSaveError] = useState("");
+  const modes = [
+    { value: "301", label: "301", detail: "Partie rapide", icon: "⚡" },
+    { value: "501", label: "501", detail: "Le grand classique", icon: "🎯" },
+    { value: "701", label: "701", detail: "Pour prolonger", icon: "🏆" },
+    { value: "cricket", label: "Cricket", detail: "Cut Throat", icon: "🦗" },
+  ];
+  function addPlayer(event) {
+    event?.preventDefault();
+    const name = playerName.trim();
+    if (!name || players.some(player => player.toLowerCase() === name.toLowerCase())) return;
+    setPlayers(current => [...current, name]); setPlayerName("");
+  }
+  function removePlayer(index) { setPlayers(current => current.filter((_, i) => i !== index)); }
+  function beginGame() {
+    const start = Number(mode) || 0;
+    setScores(players.map(() => start)); setActive(0); setDartCount(0); setTurnStart(start); setSelectedMultiplier(1);
+    setTurnThrows([]); setHistory([]); setThrowLog([]); setWinner(null); setMessage("");
+    setCricketMarks(players.map(() => Object.fromEntries([15,16,17,18,19,20,25].map(n => [n,0]))));
+    setStarted(true);
+  }
+  function recordThrow(value, label, multiplier=1) {
+    if (winner !== null) return;
+    const snapshot = { scores:[...scores], active, dartCount, turnStart, turnThrows:[...turnThrows], cricketMarks:cricketMarks.map(x=>({...x})), winner, message, throwLog:[...throwLog] };
+    const playerVisit = dartCount === 0
+      ? 1 + throwLog.filter(t => t.player === players[active]).reduce((max,t) => Math.max(max, t.visit || 0), 0)
+      : Math.max(1, ...throwLog.filter(t => t.player === players[active]).map(t => t.visit || 1));
+    setHistory(h => [...h, snapshot]);
+    const fx = label === "Double Bull" ? { kind:"double-bull", title:"DOUBLE BULL !", subtitle:"50 points" }
+      : label === "Bull" ? { kind:"bull", title:"BULLSEYE !", subtitle:"25 points" }
+      : label === "Miss" ? { kind:"miss", title:"RATÉ !", subtitle:"0 point" }
+      : multiplier === 3 ? { kind:"triple", title:"TRIPLE !", subtitle:`${value} points` }
+      : multiplier === 2 ? { kind:"double", title:"DOUBLE !", subtitle:`${value} points` } : null;
+    if (fx) { setDartFx(fx); setTimeout(() => setDartFx(current => current === fx ? null : current), 1900); }
+    let logPoints = mode === "cricket" ? 0 : value;
+    let wasBust = false;
+    if (mode === "cricket") {
+      const target = value;
+      const nextMarks = cricketMarks.map(x=>({...x}));
+      const before = nextMarks[active][target] || 0;
+      const after = Math.min(3, before + multiplier);
+      const extra = Math.max(0, before + multiplier - 3) * target;
+      nextMarks[active][target] = after;
+      // Cut Throat: chaque marque au-delà de la 3e rapporte la valeur
+      // de la cible à CHAQUE adversaire qui ne l'a pas encore fermée.
+      const nextScores = scores.map((score,i) => {
+        if (i === active || (cricketMarks[i][target] || 0) >= 3) return score;
+        return score + extra;
+      });
+      setCricketMarks(nextMarks);
+      setScores(nextScores);
+      const openCount = players.filter((_,i) => i !== active && (cricketMarks[i][target] || 0) < 3).length;
+      logPoints = extra * openCount;
+      if (extra > 0) {
+        const openNames = players.filter((_,i) => i !== active && (cricketMarks[i][target] || 0) < 3);
+        setMessage(openNames.length ? `+${extra} points pour chaque adversaire encore ouvert sur ${target === 25 ? "Bull" : target}.` : `Aucun point : tous les adversaires ont fermé ${target === 25 ? "Bull" : target}.`);
+      } else {
+        setMessage(after === 3 && before < 3 ? `${target === 25 ? "Bull" : target} fermé !` : `${target === 25 ? "Bull" : target} marqué.`);
+      }
+      const allClosed = [15,16,17,18,19,20,25].every(n=>nextMarks[active][n]>=3);
+      const others = nextScores.filter((_,i)=>i!==active);
+      if (allClosed && others.every(score=>nextScores[active] <= score)) {
+        setWinner(players[active]);
+        const winFx = { kind:"win", title:"VICTOIRE !", subtitle:`${players[active]} ferme toutes les cibles avec le moins de points` };
+        setDartFx(winFx);
+        setTimeout(() => setDartFx(current => current === winFx ? null : current), 5200);
+      }
+    } else {
+      const remaining = scores[active] - value;
+      const validFinish = remaining === 0 && (!doubleOut || multiplier === 2);
+      const bust = remaining < 0 || (remaining === 0 && !validFinish);
+      wasBust = bust;
+      if (bust) { const next = [...scores]; next[active] = turnStart; setScores(next); setMessage("BUST ! Le score de la volée est restauré."); const bustFx = { kind:"bust", title:"BUST !", subtitle:"Volée annulée · score restauré" }; setDartFx(bustFx); setTimeout(() => setDartFx(current => current === bustFx ? null : current), 2400); }
+      else { const next = [...scores]; next[active] = remaining; setScores(next); if (validFinish) { setWinner(players[active]); const winFx = { kind:"win", title:"VICTOIRE !", subtitle:`${players[active]} remporte la partie` }; setDartFx(winFx); setTimeout(() => setDartFx(current => current === winFx ? null : current), 3800); } }
+    }
+    setThrowLog(log => [...log, { player: players[active], label, value, mode, visit: playerVisit, points: logPoints, bust: wasBust }]);
+    const nextCount = dartCount + 1;
+    const nextThrows = [...turnThrows, label];
+    if (mode !== "cricket" && (scores[active]-value < 0 || (scores[active]-value===0 && doubleOut && multiplier!==2))) {
+      setTurnThrows([...turnThrows, "BUST"]); setDartCount(3);
+    } else { setTurnThrows(nextThrows); setDartCount(nextCount); }
+    if (nextCount >= 3 || (mode !== "cricket" && (scores[active]-value < 0 || (scores[active]-value===0 && doubleOut && multiplier!==2)))) {
+      const nextPlayer=(active+1)%players.length; setActive(nextPlayer); setDartCount(0); setTurnThrows([]); setTurnStart(nextPlayer===active ? (mode === "cricket" ? 0 : (scores[active] - (scores[active]-value < 0 || (scores[active]-value===0 && doubleOut && multiplier!==2) ? 0 : value))) : scores[nextPlayer]);
+      if (!winner) setMessage(message || "Volée terminée.");
+    }
+  }
+  function undo() {
+    if (!history.length) return;
+    const h=[...history]; const prev=h.pop(); setHistory(h); setScores(prev.scores); setActive(prev.active); setDartCount(prev.dartCount); setTurnStart(prev.turnStart); setTurnThrows(prev.turnThrows); setCricketMarks(prev.cricketMarks); setWinner(prev.winner); setMessage(prev.message); setThrowLog(prev.throwLog || []);
+  }
+  React.useEffect(() => {
+    fetch("/api/dartgames").then(r => { if (!r.ok) throw new Error("Chargement impossible"); return r.json(); })
+      .then(data => setSavedGames(Array.isArray(data.games) ? data.games : []))
+      .catch(() => setSaveError("Historique indisponible : vérifiez le serveur."));
+  }, []);
+  React.useEffect(() => {
+    if (winner === null || !started) return;
+    const match = {
+      id: `darts-${Date.now()}-${Math.random().toString(36).slice(2,8)}`,
+      date: new Date().toISOString(), mode, doubleOut: mode === "cricket" ? false : doubleOut,
+      players: [...players], winner, scores: [...scores], initialScore: Number(mode) || null,
+      throws: [...throwLog],
+      playerStats: players.map((name,index) => {
+        const visits = [...new Set(throwLog.filter(t=>t.player===name).map(t=>t.visit || 1))].map(visit => {
+          const darts = throwLog.filter(t=>t.player===name && (t.visit || 1)===visit);
+          return { visit, points: darts.some(t=>t.bust) ? 0 : darts.reduce((sum,t)=>sum+(t.points || 0),0), bust: darts.some(t=>t.bust) };
+        });
+        const total = visits.reduce((sum,v)=>sum+v.points,0);
+        return { name, visits:visits.length, totalPoints:total, average:visits.length ? total/visits.length : 0, finalScore:scores[index] };
+      }),
+      cricketClosures: mode==="cricket" ? players.map((name,index)=>({ name, marks:{...cricketMarks[index]}, points:scores[index] })) : null
+    };
+    fetch("/api/dartgames", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(match) })
+      .then(r => { if (!r.ok) throw new Error("Sauvegarde impossible"); return r.json(); })
+      .then(data => setSavedGames(Array.isArray(data.games) ? data.games : []))
+      .catch(() => setSaveError("La partie est terminée, mais sa sauvegarde a échoué."));
+  }, [winner]);
+  const cricketTargets=[20,19,18,17,16,15,25];
+  return <main className="zouk-page darts-page">
+    <nav className="zouk-nav"><a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a><a href="/zoukerie/" className="zouk-back">← Le QG</a></nav>
+    <div className="darts-wrap">
+      <header className="darts-heading"><span className="zouk-overline">À VOUS DE VISER JUSTE</span><h1>Soirée <em>fléchettes</em> 🎯</h1><p>Choisissez votre jeu, réunissez les joueurs et que la meilleure précision gagne !</p></header>
+      {!started ? <>
+        <section className="darts-section"><div className="darts-section-title"><span>01</span><div><h2>Choisissez le mode</h2><p>Quel jeu on lance ce soir ?</p></div></div><div className="darts-mode-grid">{modes.map(item=><button type="button" key={item.value} className={`darts-mode-card ${mode===item.value?"selected":""}`} onClick={()=>setMode(item.value)} aria-pressed={mode===item.value}><span className="darts-mode-icon">{item.icon}</span><strong>{item.label}</strong><small>{item.detail}</small>{mode===item.value&&<span className="darts-selected-mark">✓</span>}</button>)}</div></section>
+        {mode !== "cricket" && <section className="darts-section darts-double-section"><div className="darts-section-title"><span>02</span><div><h2>Règle du Double Out</h2><p>Faut-il terminer la partie sur un double ?</p></div></div><div className="darts-toggle-row"><div><strong>{doubleOut ? "Double Out activé" : "Double Out désactivé"}</strong><small>{doubleOut ? "Il faudra toucher un double pour atteindre exactement zéro." : "Vous pouvez terminer avec n’importe quelle zone."}</small></div><button type="button" className={`darts-switch ${doubleOut?"on":""}`} role="switch" aria-checked={doubleOut} onClick={()=>setDoubleOut(value=>!value)}><span/></button></div></section>}
+        <section className="darts-section"><div className="darts-section-title"><span>{mode === "cricket" ? "02" : "03"}</span><div><h2>Ajoutez les joueurs</h2><p>{players.length===0?"Qui participe à la partie ?":`${players.length} joueur${players.length>1?"s":""} inscrit${players.length>1?"s":""}`}</p></div></div><form className="darts-add-player" onSubmit={addPlayer}><input value={playerName} onChange={event=>setPlayerName(event.target.value)} placeholder="Prénom ou pseudo…" aria-label="Nom du joueur" maxLength={24}/><button type="submit" disabled={!playerName.trim()}>＋ Ajouter</button></form>{players.length>0?<div className="darts-player-list">{players.map((player,index)=><div className="darts-player" key={`${player}-${index}`}><span className="darts-player-number">{index+1}</span><strong>{player}</strong><button type="button" aria-label={`Retirer ${player}`} onClick={()=>removePlayer(index)}>×</button></div>)}</div>:<div className="darts-no-players">👋 Les joueurs ajoutés apparaîtront ici.</div>}</section>
+        <button type="button" className="darts-primary" disabled={players.length<1} onClick={beginGame}>Lancer la partie <span>→</span></button>
+        <section className="darts-saved-section">
+          <div className="darts-section-title"><span>★</span><div><h2>Parties précédentes</h2><p>{savedGames.length} partie{savedGames.length>1?"s":""} sauvegardée{savedGames.length>1?"s":""}</p></div></div>
+          {saveError && <p className="darts-save-error">{saveError}</p>}
+          {savedGames.length ? <div className="darts-saved-list">{savedGames.map(game=><button type="button" className="darts-saved-item" key={game.id} onClick={()=>setSelectedSavedGame(selectedSavedGame?.id===game.id?null:game)}>
+            <span><strong>{game.winner}</strong><small>{game.mode==="cricket"?"Cricket Cut Throat":`${game.mode} · ${game.doubleOut?"Double Out":"Sans Double Out"}`}</small></span>
+            <time>{new Date(game.date).toLocaleDateString("fr-FR")}</time><b>Voir le détail</b>
+          </button>)}</div> : <p className="darts-no-players">Aucune partie terminée pour le moment.</p>}
+          {selectedSavedGame && <div className="darts-saved-detail">
+            <h3>🏆 {selectedSavedGame.winner} — vainqueur</h3>
+            <p>{selectedSavedGame.players.join(" · ")}</p>
+            {selectedSavedGame.mode !== "cricket" ? <>
+              <h4>Scores finaux</h4>
+              <div className="darts-saved-scores">{selectedSavedGame.players.map((name,i)=><span key={name}><b>{name}</b>{selectedSavedGame.scores[i]} pts restants</span>)}</div>
+              <h4>Moyenne par tour</h4>
+              <div className="darts-history-stats">{(selectedSavedGame.playerStats || []).map(stat=><div className="darts-history-stat" key={stat.name}><strong>{stat.name}</strong><b>{Number(stat.average||0).toFixed(1)} pts / tour</b><small>{stat.visits||0} tours · {stat.totalPoints||0} points marqués</small></div>)}</div>
+            </> : <>
+              <h4>Moyenne par tour — Cricket</h4>
+              <div className="darts-history-stats">{(selectedSavedGame.playerStats || []).map(stat=><div className="darts-history-stat" key={stat.name}><strong>{stat.name}</strong><b>{Number(stat.average||0).toFixed(1)} pts / tour</b><small>{stat.visits||0} tours · {stat.totalPoints||0} points distribués aux adversaires</small></div>)}</div>
+              <h4>Tableau récapitulatif des fermetures</h4>
+              <div className="darts-history-cricket-wrap"><table className="darts-history-cricket"><thead><tr><th>Joueur</th>{[20,19,18,17,16,15,"Bull"].map(n=><th key={n}>{n}</th>)}<th>Points</th></tr></thead><tbody>{(selectedSavedGame.cricketClosures || []).map((row,i)=><tr key={row.name}><th>{i+1}. {row.name}</th>{[20,19,18,17,16,15,25].map(n=><td key={n}>{row.marks?.[n]>=3?"✓":`${row.marks?.[n]||0}/3`}</td>)}<td>{row.points}</td></tr>)}</tbody></table></div>
+              <h4>Classement final</h4>
+              <ol className="darts-history-ranking">{(selectedSavedGame.cricketClosures || []).slice().sort((a,b)=>a.points-b.points).map((row,i)=><li key={row.name}><strong>{i+1}. {row.name}</strong><span>{row.points} points</span></li>)}</ol>
+            </>}
+          </div>}
+        </section>
+        {players.length<1&&<p className="darts-hint">Ajoutez au moins un joueur pour continuer.</p>}
+      </> : <section className="darts-game">
+        <div className="darts-game-top"><div><span className="zouk-overline">PARTIE EN COURS</span><h2>{mode === "cricket" ? "Cricket Cut Throat" : `${mode} points`}</h2><p>{mode !== "cricket" && (doubleOut ? "Double Out activé" : "Sans Double Out")}</p></div><button className="darts-exit" onClick={()=>setStarted(false)}>Configuration</button></div>
+        {dartFx && <div key={`${dartFx.kind}-${dartCount}-${active}`} className={`darts-fx darts-fx-${dartFx.kind}`} aria-live="assertive"><span className="darts-fx-symbol">{dartFx.kind === "win" ? "🏆" : dartFx.kind === "bust" ? "💥" : dartFx.kind === "miss" ? "〰" : dartFx.kind.includes("bull") ? "🎯" : "✦"}</span><strong>{dartFx.title}</strong><small>{dartFx.subtitle}</small></div>}
+        <div className="darts-scoreboard">{players.map((player,i)=><div className={`darts-score-card ${active===i?"active":""}`} key={player}><span>{player}{active===i?" · À VOUS":""}</span><strong>{mode === "cricket" ? scores[i] : scores[i]}</strong><small>{mode === "cricket" ? "points reçus" : "points restants"}</small></div>)}</div>
+        {winner !== null ? <div className="darts-winner">🏆 {winner} remporte la partie !</div> : <>
+          <div className="darts-current-score"><small>AU TOUR DE</small><strong>{players[active]}</strong><span>{mode === "cricket" ? "Fermez les cibles 15 à 20 et Bull" : `Fléchette ${dartCount+1} / 3 · Départ de volée : ${turnStart}`}</span></div>
+          {mode === "cricket" ? <><h3 className="darts-throw-title">Zones fermées</h3><div className="cricket-compact-board">{players.map((p,i)=><div className={`cricket-player-line ${i===active?"active":""}`} key={p}><div className="cricket-player-identity"><strong className="cricket-player-name">{p}</strong><b className="cricket-player-points">{scores[i]} pts</b></div><div className="cricket-player-marks">{cricketTargets.map(n=>{const marks=cricketMarks[i]?.[n]||0;return <span className={`cricket-mark ${marks>=3?"closed":""}`} key={n}><small>{n===25?"BULL":n}</small><b>{"●".repeat(marks)}{"○".repeat(3-marks)}</b></span>})}</div></div>)}</div><h3 className="darts-throw-title">Saisir une fléchette</h3><p className="darts-multiplier-note">Choisissez le multiplicateur puis la cible.</p><div className="darts-multiplier-picker" aria-label="Multiplicateur"><button type="button" className={selectedMultiplier===1?"selected":""} aria-pressed={selectedMultiplier===1} onClick={()=>setSelectedMultiplier(1)}>Simple</button><button type="button" className={selectedMultiplier===2?"selected":""} aria-pressed={selectedMultiplier===2} onClick={()=>setSelectedMultiplier(2)}>Double</button><button type="button" className={selectedMultiplier===3?"selected":""} aria-pressed={selectedMultiplier===3} onClick={()=>setSelectedMultiplier(3)}>Triple</button></div><div className="darts-number-pad">{[20,19,18,17,16,15].map(n=><button type="button" key={n} onClick={()=>recordThrow(n,`${n} ${selectedMultiplier===1?"simple":selectedMultiplier===2?"double":"triple"}`,selectedMultiplier)}>{n}</button>)}</div><div className="darts-special-pad"><button type="button" className="darts-bull" onClick={()=>recordThrow(25,"Bull",1)}>Bull</button><button type="button" className="darts-bull inner" onClick={()=>recordThrow(25,"Double Bull",2)}>Double Bull</button><button type="button" className="darts-miss" onClick={()=>recordThrow(0,"Miss",1)}>Miss</button></div></> : <><h3 className="darts-throw-title">Saisir une fléchette</h3><p className="darts-multiplier-note">Choisissez la zone touchée. Le score se calcule automatiquement.</p><div className="darts-multiplier-picker" aria-label="Multiplicateur"><button type="button" className={selectedMultiplier===1?"selected":""} aria-pressed={selectedMultiplier===1} onClick={()=>setSelectedMultiplier(1)}>Simple</button><button type="button" className={selectedMultiplier===2?"selected":""} aria-pressed={selectedMultiplier===2} onClick={()=>setSelectedMultiplier(2)}>Double</button><button type="button" className={selectedMultiplier===3?"selected":""} aria-pressed={selectedMultiplier===3} onClick={()=>setSelectedMultiplier(3)}>Triple</button></div><div className="darts-number-pad">{Array.from({length:20},(_,i)=>i+1).map(n=><button type="button" key={n} onClick={()=>recordThrow(n*selectedMultiplier,`${selectedMultiplier===1?"S":selectedMultiplier===2?"D":"T"}${n}`,selectedMultiplier)}>{n}</button>)}</div><div className="darts-special-pad"><button type="button" className="darts-bull" onClick={()=>recordThrow(25,"Bull",1)}>Bull</button><button type="button" className="darts-bull inner" onClick={()=>recordThrow(50,"Double Bull",2)}>Double Bull</button><button type="button" className="darts-miss" onClick={()=>recordThrow(0,"Miss",1)}>Miss</button></div></>}
+          <div className="darts-turn-darts"><strong>Volée en cours</strong>{[0,1,2].map(i=><span className={turnThrows[i]?"done":""} key={i}>{turnThrows[i]||`Fléchette ${i+1}`}</span>)}</div>
+          {message&&<p className={message.includes("BUST")?"darts-bust":"darts-message"}>{message}</p>}
+        </>}
+        <div className="darts-controls"><button onClick={undo} disabled={!history.length}>↶ Annuler le dernier lancer</button><button className="darts-new-game" onClick={beginGame}>↻ Recommencer</button></div>
+      </section>}
+    </div>
+  </main>;
+}
+
 export default function App() {
   const path = window.location.pathname;
   const unlocked = sessionStorage.getItem("chroma-toolbox-unlocked") === "1";
@@ -104,6 +487,8 @@ export default function App() {
     if (path.startsWith("/chroma-scene")) return <Suspense fallback={<div className="loading">PRÉPARATION DE LA SCÈNE…</div>}><ChromaScene/></Suspense>;
     return <Dashboard/>;
   }
+  if (path.startsWith("/zoukerie/blindtest")) return <BlindtestPage/>;
+  if (path.startsWith("/zoukerie/flechettes")) return <DartsPage/>;
   if (path.startsWith("/zoukerie")) return <ZoukerieHome/>;
   if (path === "/") return <Portal/>;
   return <Portal/>;
