@@ -83,3 +83,15 @@ button{font:inherit}
 .open-chroma-scene:hover:not(:disabled){transform:translateY(-2px);border-color:#67ffe2;box-shadow:0 0 28px #00f5d044}
 .open-chroma-scene:disabled{opacity:.35;cursor:not-allowed;filter:saturate(.5)}
 
+
+/* Historique escamotable : libère la zone droite par défaut, sans supprimer les données. */
+.history-toggle{position:absolute;z-index:30;right:28px;top:455px;display:flex;align-items:center;gap:10px;padding:13px 15px;border:1px solid #a72acb;background:linear-gradient(110deg,#160d25f2,#090711f2);color:#eafdf9;font:10px "DM Mono";letter-spacing:.12em;cursor:pointer;box-shadow:0 0 22px #c000ff33;backdrop-filter:blur(12px);transition:transform .18s,border-color .18s,box-shadow .18s}
+.history-toggle:hover{transform:translateX(-4px);border-color:#67ffe2;box-shadow:0 0 26px #00f5d044}
+.history-toggle-icon{font-size:19px;color:#67ffe2;line-height:1}
+.history-toggle b{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 5px;border-radius:20px;background:#5b1c70;color:#fff;font-size:10px}
+.history-panel{z-index:25;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .22s ease;will-change:transform}
+.history-panel-closed{transform:translateX(calc(100% + 90px));opacity:0;pointer-events:none}
+.history-panel-open{transform:translateX(0);opacity:1;pointer-events:auto}
+.history-head-actions{display:flex;align-items:flex-start;gap:10px}
+.history-close{width:32px;height:32px;flex:0 0 32px;border:1px solid #9c3cba;background:#21102d;color:#e5b3ff;font-size:16px;cursor:pointer}
+.history-close:hover{border-color:#67ffe2;color:#67ffe2}

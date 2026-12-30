@@ -37,6 +37,7 @@ export default function App() {
       : []
   );
   const [historyConsole, setHistoryConsole] = useState("Toutes");
+  const [historyOpen, setHistoryOpen] = useState(false);
   const [drawnIds, setDrawnIds] = useState(() => {
     const savedIds = Array.isArray(saved.drawnIds) ? saved.drawnIds : [];
     const legacyIds = [
@@ -218,16 +219,25 @@ export default function App() {
 
       <div className="camera-space" aria-hidden="true" />
 
-      <aside className="history-panel">
+      {!historyOpen && (
+        <button className="history-toggle" type="button" onClick={() => setHistoryOpen(true)} aria-label="Afficher l’historique">
+          <span className="history-toggle-icon">◷</span> HISTORIQUE <b>{history.length}</b>
+        </button>
+      )}
+
+      <aside className={`history-panel ${historyOpen ? "history-panel-open" : "history-panel-closed"}`} aria-hidden={!historyOpen} inert={!historyOpen}>
         <div className="history-panel-head">
           <div>
             <div className="panel-kicker">JOURNAL DE BORD</div>
             <h3>Les derniers picks</h3>
             <p>{history.length} jeu{history.length > 1 ? "x" : ""} tiré{history.length > 1 ? "s" : ""} au total</p>
           </div>
+          <div className="history-head-actions">
           <div className="history-filter">
             <label htmlFor="history-console">CONSOLE</label>
             <Dropdown value={historyConsole} options={historyConsoles.map(item => ({ value: item, label: item }))} onChange={setHistoryConsole} className="custom-dropdown--compact" ariaLabel="Filtrer par console" />
+          </div>
+          <button className="history-close" type="button" onClick={() => setHistoryOpen(false)} aria-label="Masquer l’historique">✕</button>
           </div>
         </div>
         {visibleHistory.length ? (
