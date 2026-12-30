@@ -219,11 +219,16 @@ export default function App() {
 
       <div className="camera-space" aria-hidden="true" />
 
-      {!historyOpen && (
-        <button className="history-toggle" type="button" onClick={() => setHistoryOpen(true)} aria-label="Afficher l’historique">
-          <span className="history-toggle-icon">◷</span> HISTORIQUE <b>{history.length}</b>
-        </button>
-      )}
+      <div className="nostal-utility-actions">
+        {!historyOpen && (
+          <button className="history-toggle" type="button" onClick={() => setHistoryOpen(true)} aria-label="Afficher l’historique">
+            <span className="history-toggle-icon">◷</span> HISTORIQUE <b>{history.length}</b>
+          </button>
+        )}
+        <a className="dashboard-toggle" href="/" aria-label="Retour au dashboard">
+          <span aria-hidden="true">⌂</span> RETOUR DASHBOARD
+        </a>
+      </div>
 
       <aside className={`history-panel ${historyOpen ? "history-panel-open" : "history-panel-closed"}`} aria-hidden={!historyOpen} inert={!historyOpen}>
         <div className="history-panel-head">
