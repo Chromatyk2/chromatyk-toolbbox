@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import games from "./games.json";
 import "./scene.css";
 import Dropdown from "./Dropdown.jsx";
@@ -24,6 +24,48 @@ function parseNotePayload(event) {
   const note = Number(payload.note);
   if (!pseudo || !Number.isFinite(note) || note < 0 || note > 20) return null;
   return { pseudo, note };
+}
+
+
+function AnimatedRating({ value }) {
+  const [displayValue, setDisplayValue] = useState(value);
+  const frameRef = useRef(null);
+
+  useEffect(() => {
+    if (frameRef.current) cancelAnimationFrame(frameRef.current);
+    if (value === null) {
+      setDisplayValue(null);
+      return;
+    }
+
+    const startValue = displayValue === null ? 0 : displayValue;
+    const endValue = value;
+    const duration = 700;
+    const startedAt = performance.now();
+
+    const animate = now => {
+      const progress = Math.min(1, (now - startedAt) / duration);
+      // Ease-out cubic : départ rapide, arrivée douce sur la nouvelle moyenne.
+      const eased = 1 - Math.pow(1 - progress, 3);
+      setDisplayValue(startValue + (endValue - startValue) * eased);
+      if (progress < 1) {
+        frameRef.current = requestAnimationFrame(animate);
+      } else {
+        frameRef.current = null;
+      }
+    };
+
+    frameRef.current = requestAnimationFrame(animate);
+    return () => {
+      if (frameRef.current) cancelAnimationFrame(frameRef.current);
+    };
+  }, [value]);
+
+  return (
+    <span className="rating-number" aria-live="polite">
+      {displayValue === null ? "—" : displayValue.toFixed(1).replace(".", ",")}
+    </span>
+  );
 }
 
 function getGameRatings(ratings, gameId) {
@@ -163,7 +205,7 @@ export default function ChromaScene() {
       </div>
       <div className="rating-block">
         <div className="info-kicker">NOTE DU CHAT</div>
-        <div className="rating-value">{averageRating === null ? "—" : averageRating.toFixed(1).replace(".", ",")} <small>/ 20</small></div>
+        <div className="rating-value"><AnimatedRating value={averageRating} /> <small>/ 20</small></div>
         <div className="rating-caption">
           {gameRatings.length
             ? `${gameRatings.length} VOTANT${gameRatings.length > 1 ? "S" : ""} · DERNIÈRE NOTE PAR VIEWER`
