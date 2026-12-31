@@ -410,3 +410,53 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .zoukerie-install-close { position:absolute; top:10px; right:14px; border:0; background:transparent; color:inherit; font-size:28px; cursor:pointer; }
 .zoukerie-install-dismiss { margin-top:10px; padding:11px 22px; border:0; border-radius:999px; background:#264d49; color:white; font:inherit; cursor:pointer; }
 @media (max-width:760px) { .zouk-nav { flex-wrap:wrap; gap:12px; } .zouk-nav-links { width:100%; justify-content:space-between; flex-wrap:wrap; gap:10px; } .zoukerie-install-button { padding:9px 13px; } .zoukerie-install-button small { display:none; } }
+
+
+/* Correctif mobile : le bouton d'installation reste dans le flux du header */
+@media (max-width: 800px) {
+  .zouk-nav {
+    height: auto !important;
+    min-height: 72px;
+    padding: 12px 6% 14px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+  }
+  .zouk-nav-logo { min-height: 42px; flex: 0 0 auto; }
+  .zouk-nav-links {
+    display: flex !important;
+    width: 100%;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+  }
+  .zouk-nav-links > a { flex: 0 0 auto; white-space: nowrap; }
+  .zouk-nav-links .zoukerie-install-button {
+    flex: 0 0 auto;
+    margin: 2px 0 0;
+    max-width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .zouk-nav { padding-left: 5% !important; padding-right: 5% !important; }
+  .zouk-nav-links { justify-content: flex-start; column-gap: 16px; }
+  .zouk-nav-links > a { font-size: 11px; }
+  .zouk-nav-links .zoukerie-install-button { margin-left: 0; }
+}
+
+
+/* Placement définitif du bouton d'installation : dans le contenu du hero,
+   jamais dans la navigation mobile ni au-dessus de celle-ci. */
+.zoukerie-install-placement { display:flex; justify-content:flex-start; margin:0 0 22px; position:relative; z-index:5; }
+.zoukerie-install-placement .zoukerie-install-button { position:relative; margin:0; }
+@media (max-width:800px) {
+  .zouk-nav { height:72px !important; min-height:72px; padding:0 5% !important; flex-direction:row; align-items:center; justify-content:flex-start; }
+  .zouk-nav-links { display:none !important; }
+  .zouk-welcome { padding-top:30px !important; }
+  .zoukerie-install-placement { margin:0 0 20px; }
+  .zoukerie-install-placement .zoukerie-install-button { max-width:100%; }
+}

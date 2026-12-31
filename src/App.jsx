@@ -89,10 +89,11 @@ function ZoukerieHome() {
   return <main className="zouk-page">
     <nav className="zouk-nav">
       <a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a>
-      <div className="zouk-nav-links"><a href="#activites">Nos activités</a><a href="#esprit">L’esprit Zoukerie</a><InstallZoukerieButton/></div>
+      <div className="zouk-nav-links"><a href="#activites">Nos activités</a><a href="#esprit">L’esprit Zoukerie</a></div>
     </nav>
     <section className="zouk-welcome">
       <div className="zouk-welcome-copy">
+        <div className="zoukerie-install-placement"><InstallZoukerieButton/></div>
         <span className="zouk-pill">✦ BIENVENUE À LA MAISON ✦</span>
         <h1>Les soirées<br/>qui font du <em>bien.</em></h1>
         <p>Un peu de musique, quelques fléchettes, une bonne bière… et surtout les copains. Installe-toi, t’es chez toi.</p>
