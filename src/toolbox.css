@@ -203,7 +203,7 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .bt-session-team-round small{grid-column:1/-1;font:800 8px "DM Sans",sans-serif;letter-spacing:.8px;color:#a78a6d}
 .bt-session-team-round strong{font:700 19px "Fredoka",sans-serif;color:#a96d38;line-height:1.1}
 .bt-session-team-round em{font:700 10px "DM Sans",sans-serif;color:#8b9b8d;font-style:normal;text-align:right}
-@media(max-width:650px){.bt-session{align-items:flex-start;flex-wrap:wrap}.bt-session-info{min-width:calc(100% - 60px);flex:1}.bt-session-team-rankings{order:3;width:100%;margin-left:55px;justify-content:flex-start}.bt-session-team-round{min-width:76px;padding:7px 9px}.bt-session-arrow{margin-left:auto}}
+@media(max-width:650px){.bt-session{align-items:center;flex-wrap:wrap;gap:9px;padding:11px 12px}.bt-session-info{min-width:0;flex:1}.bt-session-team-rankings{order:3;flex:0 0 100%;width:100%;margin-left:0;justify-content:stretch;flex-wrap:nowrap;gap:6px}.bt-session-team-round{flex:1 1 0;min-width:0;padding:6px 5px;gap:2px 3px}.bt-session-team-round small{font-size:7px;letter-spacing:.35px}.bt-session-team-round strong{font-size:17px}.bt-session-team-round em{font-size:9px}.bt-session-arrow{margin-left:auto}}
 
 /* La Zoukerie — configuration fléchettes, conçue mobile-first */
 .darts-page{min-height:100vh;background:#f8f3e9}
