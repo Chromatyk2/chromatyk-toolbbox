@@ -560,3 +560,73 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .darts-tournament-live>div small{font-size:10px;color:#91a092}
 .darts-tournament-live ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px;list-style:none;padding:0;margin:12px 0 0}
 .darts-tournament-live li{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:9px;background:white;color:#526e5d;font-size:12px}
+
+/* Fléchettes — écran de jeu compact, informations essentielles visibles */
+.darts-wrap:has(.darts-game){width:min(1180px,96%);padding:10px 0 14px}
+.darts-wrap:has(.darts-game)>.darts-heading{display:none}
+.darts-game{padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-height:0}
+.darts-game-top{flex:0 0 auto;min-height:42px}
+.darts-game-top h2{font-size:21px;margin:2px 0}
+.darts-game-top p{font-size:10px}
+.darts-exit{padding:7px 10px;font-size:11px}
+.darts-scoreboard{display:flex;flex-wrap:nowrap;gap:6px;margin:0;overflow-x:auto;padding:1px 1px 3px}
+.darts-score-card{flex:1 1 0;min-width:0;padding:6px 5px;gap:1px;border-radius:10px}
+.darts-score-card span{font-size:10px}
+.darts-score-card strong{font-size:21px;line-height:1.05}
+.darts-score-card small{font-size:8px}
+.darts-tournament-live{margin:0;padding:7px 10px;border-radius:10px}
+.darts-tournament-live>div strong{font-size:12px}
+.darts-tournament-live>div small{font-size:9px}
+.darts-tournament-live ol{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 0}
+.darts-tournament-live li{flex:1 1 105px;padding:5px 7px;font-size:10px}
+.darts-current-score{margin:0;padding:8px 12px;border-radius:12px;gap:1px}
+.darts-current-score small{font-size:8px;letter-spacing:.8px}
+.darts-current-score strong{font-size:clamp(25px,4vw,36px);line-height:1.05}
+.darts-current-score span{font-size:9px}
+.darts-throw-title{margin:3px 0 0;font-size:15px}
+.darts-multiplier-note{margin:0;font-size:9px}
+.darts-multiplier-picker{gap:5px;margin:3px 0 0}
+.darts-multiplier-picker button{min-height:31px;font-size:11px}
+.darts-number-pad{grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;padding:5px;border-radius:10px}
+.darts-number-pad button{min-height:34px;font-size:13px;border-radius:7px}
+.darts-special-pad{gap:5px;margin-top:0}
+.darts-bull,.darts-miss{min-height:32px;font-size:10px}
+.darts-turn-darts{gap:5px;margin:2px 0 0}
+.darts-turn-darts strong{width:auto;margin-right:4px;font-size:11px}
+.darts-turn-darts span{padding:5px 7px;font-size:9px}
+.darts-message,.darts-bust{margin:0;padding:6px 9px;font-size:10px}
+.darts-controls{grid-template-columns:1fr 1fr;gap:6px;margin-top:2px}
+.darts-controls button{min-height:34px;padding:5px;font-size:10px}
+.cricket-compact-board{display:grid;gap:4px;margin:0}
+.cricket-player-line{padding:5px 7px;border-radius:8px}
+.cricket-player-identity{gap:8px}
+.cricket-player-name,.cricket-player-points{font-size:10px}
+.cricket-player-marks{gap:3px}
+.cricket-mark{padding:2px 4px;min-width:0}
+.cricket-mark small{font-size:7px}
+.cricket-mark b{font-size:8px}
+@media(max-width:650px){
+ .darts-wrap:has(.darts-game){width:96%;padding:5px 0 8px}
+ .darts-game{padding:9px;gap:6px;border-radius:14px}
+ .darts-game-top h2{font-size:18px}
+ .darts-scoreboard{gap:4px}
+ .darts-score-card{padding:5px 3px}
+ .darts-score-card span{font-size:9px}
+ .darts-score-card strong{font-size:18px}
+ .darts-score-card small{font-size:7px}
+ .darts-current-score{padding:6px 8px}
+ .darts-current-score strong{font-size:27px}
+ .darts-number-pad{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:5px}
+ .darts-number-pad button{min-height:34px;font-size:14px}
+ .darts-controls{grid-template-columns:1fr 1fr}
+ .darts-controls button{min-height:34px;font-size:9px}
+ .darts-tournament-live ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-height:760px){
+ .darts-wrap:has(.darts-game){padding-top:3px;padding-bottom:4px}
+ .darts-game{gap:4px;padding:7px 9px}
+ .darts-score-card{padding:3px}
+ .darts-current-score{padding:4px 8px}
+ .darts-multiplier-picker button,.darts-number-pad button,.darts-bull,.darts-miss{min-height:29px}
+ .darts-turn-darts{margin:0}
+}
