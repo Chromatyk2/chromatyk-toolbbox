@@ -478,6 +478,8 @@ function DartsPage() {
   const [selectedSavedGame, setSelectedSavedGame] = useState(null);
   const [historyMode, setHistoryMode] = useState("301");
   const [saveError, setSaveError] = useState("");
+  const [tournamentMode, setTournamentMode] = useState(false);
+  const [dartTournament, setDartTournament] = useState(null);
   const modes = [
     { value: "301", label: "301", detail: "Partie rapide", icon: "⚡" },
     { value: "501", label: "501", detail: "Le grand classique", icon: "🎯" },
@@ -491,12 +493,30 @@ function DartsPage() {
     setPlayers(current => [...current, name]); setPlayerName("");
   }
   function removePlayer(index) { setPlayers(current => current.filter((_, i) => i !== index)); }
-  function beginGame() {
+  function beginGame(roster = players) {
     const start = Number(mode) || 0;
-    setScores(players.map(() => start)); setActive(0); setDartCount(0); setTurnStart(start); setSelectedMultiplier(1);
+    setPlayers(roster);
+    setScores(roster.map(() => start)); setActive(0); setDartCount(0); setTurnStart(start); setSelectedMultiplier(1);
     setTurnThrows([]); setHistory([]); setThrowLog([]); setWinner(null); setMessage("");
-    setCricketMarks(players.map(() => Object.fromEntries([15,16,17,18,19,20,25].map(n => [n,0]))));
+    setCricketMarks(roster.map(() => Object.fromEntries([15,16,17,18,19,20,25].map(n => [n,0]))));
     setStarted(true);
+  }
+  function startDartsTournament() {
+    if (players.length < 2) return;
+    const matches = [];
+    for (let i = 0; i < players.length; i++) {
+      for (let j = i + 1; j < players.length; j++) matches.push({ a: players[i], b: players[j], winner: null });
+    }
+    setDartTournament({ roster: [...players], matches, current: 0, points: Object.fromEntries(players.map(name => [name, 0])) });
+    beginGame([players[0], players[1]]);
+  }
+  function startNextTournamentMatch() {
+    if (!dartTournament) return;
+    const nextIndex = dartTournament.current + 1;
+    if (nextIndex >= dartTournament.matches.length) return;
+    const next = dartTournament.matches[nextIndex];
+    setDartTournament(previous => ({ ...previous, current: nextIndex }));
+    beginGame([next.a, next.b]);
   }
   function recordThrow(value, label, multiplier=1) {
     if (winner !== null) return;
@@ -589,6 +609,14 @@ function DartsPage() {
       }),
       cricketClosures: mode==="cricket" ? players.map((name,index)=>({ name, marks:{...cricketMarks[index]}, points:scores[index] })) : null
     };
+    if (dartTournament) {
+      setDartTournament(previous => {
+        if (!previous) return previous;
+        const matches = previous.matches.map((item, index) => index === previous.current ? { ...item, winner } : item);
+        const points = { ...previous.points, [winner]: (previous.points[winner] || 0) + 3 };
+        return { ...previous, matches, points };
+      });
+    }
     fetch("/api/dartgames", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(match) })
       .then(r => { if (!r.ok) throw new Error("Sauvegarde impossible"); return r.json(); })
       .then(data => setSavedGames(Array.isArray(data.games) ? data.games : []))
@@ -619,8 +647,9 @@ function DartsPage() {
       {!started ? <>
         <section className="darts-section"><div className="darts-section-title"><span>01</span><div><h2>Choisissez le mode</h2><p>Quel jeu on lance ce soir ?</p></div></div><div className="darts-mode-grid">{modes.map(item=><button type="button" key={item.value} className={`darts-mode-card ${mode===item.value?"selected":""}`} onClick={()=>setMode(item.value)} aria-pressed={mode===item.value}><span className="darts-mode-icon">{item.icon}</span><strong>{item.label}</strong><small>{item.detail}</small>{mode===item.value&&<span className="darts-selected-mark">✓</span>}</button>)}</div></section>
         {mode !== "cricket" && <section className="darts-section darts-double-section"><div className="darts-section-title"><span>02</span><div><h2>Règle du Double Out</h2><p>Faut-il terminer la partie sur un double ?</p></div></div><div className="darts-toggle-row"><div><strong>{doubleOut ? "Double Out activé" : "Double Out désactivé"}</strong><small>{doubleOut ? "Il faudra toucher un double pour atteindre exactement zéro." : "Vous pouvez terminer avec n’importe quelle zone."}</small></div><button type="button" className={`darts-switch ${doubleOut?"on":""}`} role="switch" aria-checked={doubleOut} onClick={()=>setDoubleOut(value=>!value)}><span/></button></div></section>}
+        <section className="darts-section darts-tournament-choice"><div className="darts-section-title"><span>🏆</span><div><h2>Format de la soirée</h2><p>Une partie classique ou un tournoi Round Robin ?</p></div></div><div className="darts-toggle-row"><div><strong>{tournamentMode ? "Tournoi Round Robin activé" : "Partie classique"}</strong><small>{tournamentMode ? "Chaque joueur affrontera chaque autre joueur. 3 points par victoire." : "Le fonctionnement habituel des fléchettes ne change pas."}</small></div><button type="button" className={`darts-switch ${tournamentMode?"on":""}`} role="switch" aria-checked={tournamentMode} onClick={()=>setTournamentMode(value=>!value)}><span/></button></div></section>
         <section className="darts-section"><div className="darts-section-title"><span>{mode === "cricket" ? "02" : "03"}</span><div><h2>Ajoutez les joueurs</h2><p>{players.length===0?"Qui participe à la partie ?":`${players.length} joueur${players.length>1?"s":""} inscrit${players.length>1?"s":""}`}</p></div></div><form className="darts-add-player" onSubmit={addPlayer}><input value={playerName} onChange={event=>setPlayerName(event.target.value)} placeholder="Prénom ou pseudo…" aria-label="Nom du joueur" maxLength={24}/><button type="submit" disabled={!playerName.trim()}>＋ Ajouter</button></form>{players.length>0?<div className="darts-player-list">{players.map((player,index)=><div className="darts-player" key={`${player}-${index}`}><span className="darts-player-number">{index+1}</span><strong>{player}</strong><button type="button" aria-label={`Retirer ${player}`} onClick={()=>removePlayer(index)}>×</button></div>)}</div>:<div className="darts-no-players">👋 Les joueurs ajoutés apparaîtront ici.</div>}</section>
-        <button type="button" className="darts-primary" disabled={players.length<1} onClick={beginGame}>Lancer la partie <span>→</span></button>
+        <button type="button" className="darts-primary" disabled={players.length<(tournamentMode?2:1)} onClick={tournamentMode ? startDartsTournament : beginGame}>{tournamentMode ? "Lancer le tournoi" : "Lancer la partie"} <span>→</span></button>
         <section className="darts-saved-section">
           <div className="darts-section-title"><span>★</span><div><h2>Classements & historiques</h2><p>Un onglet indépendant pour chaque mode de jeu.</p></div></div>
           <div className="darts-history-tabs" role="tablist" aria-label="Mode de fléchettes">
@@ -657,10 +686,11 @@ function DartsPage() {
         </section>
         {players.length<1&&<p className="darts-hint">Ajoutez au moins un joueur pour continuer.</p>}
       </> : <section className="darts-game">
-        <div className="darts-game-top"><div><span className="zouk-overline">PARTIE EN COURS</span><h2>{mode === "cricket" ? "Cricket Cut Throat" : `${mode} points`}</h2><p>{mode !== "cricket" && (doubleOut ? "Double Out activé" : "Sans Double Out")}</p></div><button className="darts-exit" onClick={()=>setStarted(false)}>Configuration</button></div>
+        <div className="darts-game-top"><div><span className="zouk-overline">{dartTournament ? `TOURNOI · MATCH ${dartTournament.current + 1}/${dartTournament.matches.length}` : "PARTIE EN COURS"}</span><h2>{mode === "cricket" ? "Cricket Cut Throat" : `${mode} points`}</h2><p>{mode !== "cricket" && (doubleOut ? "Double Out activé" : "Sans Double Out")}</p></div><button className="darts-exit" onClick={()=>setStarted(false)}>Configuration</button></div>
         {dartFx && <div key={`${dartFx.kind}-${dartCount}-${active}`} className={`darts-fx darts-fx-${dartFx.kind}`} aria-live="assertive"><span className="darts-fx-symbol">{dartFx.kind === "win" ? "🏆" : dartFx.kind === "bust" ? "💥" : dartFx.kind === "miss" ? "〰" : dartFx.kind.includes("bull") ? "🎯" : "✦"}</span><strong>{dartFx.title}</strong><small>{dartFx.subtitle}</small></div>}
         <div className="darts-scoreboard">{players.map((player,i)=><div className={`darts-score-card ${active===i?"active":""}`} key={player}><span>{player}{active===i?" · À VOUS":""}</span><strong>{mode === "cricket" ? scores[i] : scores[i]}</strong><small>{mode === "cricket" ? "points reçus" : "points restants"}</small></div>)}</div>
-        {winner !== null ? <div className="darts-winner">🏆 {winner} remporte la partie !</div> : <>
+        {dartTournament && <section className="darts-tournament-live"><div><strong>🏆 Classement du tournoi</strong><small>3 points par victoire · {dartTournament.current + 1}/{dartTournament.matches.length} matchs</small></div><ol>{dartTournament.roster.slice().sort((a,b)=>(dartTournament.points[b]||0)-(dartTournament.points[a]||0)||a.localeCompare(b,"fr")).map((name,index)=><li key={name}><span>{index+1}. {name}</span><b>{dartTournament.points[name]||0} pts</b></li>)}</ol></section>}
+        {winner !== null ? <><div className="darts-winner">🏆 {winner} remporte la partie !{dartTournament && <small> +3 points au classement du tournoi</small>}</div>{dartTournament && <div className="darts-tournament-next"><p>Match {dartTournament.current + 1} terminé sur {dartTournament.matches.length}.</p>{dartTournament.current + 1 < dartTournament.matches.length ? <button type="button" className="darts-primary" onClick={startNextTournamentMatch}>Match suivant : {dartTournament.matches[dartTournament.current + 1].a} vs {dartTournament.matches[dartTournament.current + 1].b} →</button> : <><h3>🏆 Classement final du tournoi</h3><ol>{dartTournament.roster.slice().sort((a,b)=>(dartTournament.points[b]||0)-(dartTournament.points[a]||0)||a.localeCompare(b,"fr")).map((name,index)=><li key={name}><strong>{index+1}. {name}</strong><b>{dartTournament.points[name]||0} pts</b></li>)}</ol><button type="button" className="darts-primary" onClick={()=>{setStarted(false);setDartTournament(null);setTournamentMode(false);}}>Terminer le tournoi</button></>}</div>}</> : <>
           <div className="darts-current-score"><small>AU TOUR DE</small><strong>{players[active]}</strong><span>{mode === "cricket" ? "Fermez les cibles 15 à 20 et Bull" : `Fléchette ${dartCount+1} / 3 · Départ de volée : ${turnStart}`}</span></div>
           {mode === "cricket" ? <><h3 className="darts-throw-title">Zones fermées</h3><div className="cricket-compact-board">{players.map((p,i)=><div className={`cricket-player-line ${i===active?"active":""}`} key={p}><div className="cricket-player-identity"><strong className="cricket-player-name">{p}</strong><b className="cricket-player-points">{scores[i]} pts</b></div><div className="cricket-player-marks">{cricketTargets.map(n=>{const marks=cricketMarks[i]?.[n]||0;return <span className={`cricket-mark ${marks>=3?"closed":""}`} key={n}><small>{n===25?"BULL":n}</small><b>{"●".repeat(marks)}{"○".repeat(3-marks)}</b></span>})}</div></div>)}</div><h3 className="darts-throw-title">Saisir une fléchette</h3><p className="darts-multiplier-note">Choisissez le multiplicateur puis la cible.</p><div className="darts-multiplier-picker" aria-label="Multiplicateur"><button type="button" className={selectedMultiplier===1?"selected":""} aria-pressed={selectedMultiplier===1} onClick={()=>setSelectedMultiplier(1)}>Simple</button><button type="button" className={selectedMultiplier===2?"selected":""} aria-pressed={selectedMultiplier===2} onClick={()=>setSelectedMultiplier(2)}>Double</button><button type="button" className={selectedMultiplier===3?"selected":""} aria-pressed={selectedMultiplier===3} onClick={()=>setSelectedMultiplier(3)}>Triple</button></div><div className="darts-number-pad">{[20,19,18,17,16,15].map(n=><button type="button" key={n} onClick={()=>recordThrow(n,`${n} ${selectedMultiplier===1?"simple":selectedMultiplier===2?"double":"triple"}`,selectedMultiplier)}>{n}</button>)}</div><div className="darts-special-pad"><button type="button" className="darts-bull" onClick={()=>recordThrow(25,"Bull",1)}>Bull</button><button type="button" className="darts-bull inner" onClick={()=>recordThrow(25,"Double Bull",2)}>Double Bull</button><button type="button" className="darts-miss" onClick={()=>recordThrow(0,"Miss",1)}>Miss</button></div></> : <><h3 className="darts-throw-title">Saisir une fléchette</h3><p className="darts-multiplier-note">Choisissez la zone touchée. Le score se calcule automatiquement.</p><div className="darts-multiplier-picker" aria-label="Multiplicateur"><button type="button" className={selectedMultiplier===1?"selected":""} aria-pressed={selectedMultiplier===1} onClick={()=>setSelectedMultiplier(1)}>Simple</button><button type="button" className={selectedMultiplier===2?"selected":""} aria-pressed={selectedMultiplier===2} onClick={()=>setSelectedMultiplier(2)}>Double</button><button type="button" className={selectedMultiplier===3?"selected":""} aria-pressed={selectedMultiplier===3} onClick={()=>setSelectedMultiplier(3)}>Triple</button></div><div className="darts-number-pad">{Array.from({length:20},(_,i)=>i+1).map(n=><button type="button" key={n} onClick={()=>recordThrow(n*selectedMultiplier,`${selectedMultiplier===1?"S":selectedMultiplier===2?"D":"T"}${n}`,selectedMultiplier)}>{n}</button>)}</div><div className="darts-special-pad"><button type="button" className="darts-bull" onClick={()=>recordThrow(25,"Bull",1)}>Bull</button><button type="button" className="darts-bull inner" onClick={()=>recordThrow(50,"Double Bull",2)}>Double Bull</button><button type="button" className="darts-miss" onClick={()=>recordThrow(0,"Miss",1)}>Miss</button></div></>}
           <div className="darts-turn-darts"><strong>Volée en cours</strong>{[0,1,2].map(i=><span className={turnThrows[i]?"done":""} key={i}>{turnThrows[i]||`Fléchette ${i+1}`}</span>)}</div>

@@ -545,3 +545,18 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .tournament-bracket-match>div.winner{background:#e2eee2;color:#426b4c;font-weight:700;border-left:3px solid #64836b}
 .tournament-bracket-match>div.bye{color:#839186;font-style:italic}
 .tournament-bracket-match>small{margin:7px 2px 0;color:#839186;font-size:9px}
+
+/* Tournoi Round Robin des fléchettes — ajout indépendant du mode classique */
+.darts-tournament-choice{border-color:#dce8dc;background:linear-gradient(135deg,#fffdf8,#f2f7ef)}
+.darts-tournament-next{margin:18px 0;padding:18px;border:1px solid #dce8dc;border-radius:16px;background:#fffdf8}
+.darts-tournament-next>p{margin:0 0 12px;color:#718477;text-align:center;font-size:12px}
+.darts-tournament-next h3{margin:8px 0 12px;color:#567761;font:600 19px "Fredoka",sans-serif}
+.darts-tournament-next ol{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:7px}
+.darts-tournament-next li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:10px;background:#edf4e9;color:#526e5d;font-size:13px}
+.darts-winner small{display:block;margin-top:8px;font:600 12px "Fredoka",sans-serif}
+.darts-tournament-live{margin:14px 0;padding:14px 16px;border:1px solid #dce8dc;border-radius:14px;background:#f7faf4}
+.darts-tournament-live>div{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:#567761}
+.darts-tournament-live>div strong{font:600 15px "Fredoka",sans-serif}
+.darts-tournament-live>div small{font-size:10px;color:#91a092}
+.darts-tournament-live ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px;list-style:none;padding:0;margin:12px 0 0}
+.darts-tournament-live li{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:9px;background:white;color:#526e5d;font-size:12px}
