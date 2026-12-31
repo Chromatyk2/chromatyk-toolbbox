@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chroma-pictionary",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-30",
+  "durable_objects": {
+    "bindings": [
+      { "name": "PICTIONARY_ROOMS", "class_name": "PictionaryRoom" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["PictionaryRoom"] }
+  ]
+}
