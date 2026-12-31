@@ -1,19 +1,19 @@
-# HTML entry point: always revalidate so mobile browsers receive the latest build.
-/index.html
+# Toutes les routes de l'application (y compris /chroma et les routes SPA)
+# doivent revalider le HTML et les reponses non versionnees.
+/*
   Cache-Control: no-cache, no-store, must-revalidate
   CDN-Cache-Control: no-store
   Cloudflare-CDN-Cache-Control: no-store
 
-/
-  Cache-Control: no-cache, no-store, must-revalidate
-  CDN-Cache-Control: no-store
-  Cloudflare-CDN-Cache-Control: no-store
+# Les bundles Vite ont des noms hashes : ils peuvent rester en cache longtemps.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
 
-# PWA metadata should be refreshed when the app is redeployed.
+# Le manifeste et les icones peuvent etre revalides a chaque visite.
 /manifest.webmanifest
   Cache-Control: no-cache, must-revalidate
   CDN-Cache-Control: no-cache
-
-# Vite generates content-hashed filenames for bundled assets; these are safe to cache long-term.
-/assets/*
-  Cache-Control: public, max-age=31536000, immutable
+/favicon-*.png
+  Cache-Control: public, max-age=86400, must-revalidate
+/apple-touch-icon.png
+  Cache-Control: public, max-age=86400, must-revalidate
