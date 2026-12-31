@@ -80,15 +80,21 @@ export default function Undercover({ onClose }) {
       <p className="undercover-intro">Tout le monde reçoit un mot… sauf un joueur ! Trouvez l’intrus à l’oral.</p>
 
       {mode === 'choose' && <>
+        <h3>On joue comment ?</h3>
+        <p className="undercover-intro">Crée ton salon ou rejoins tes amis avec leur code.</p>
+        <div className="pictionary-choice-grid">
+          <button type="button" onClick={() => { setMode('host'); setError(''); }}><strong>👑 Créer une partie</strong><small>Tu invites les autres joueurs avec un code.</small></button>
+          <button type="button" onClick={() => { setMode('guest'); setError(''); }}><strong>🎮 Rejoindre une partie</strong><small>Entre le code communiqué par l’hôte.</small></button>
+        </div>
+      </>}
+
+      {(mode === 'host' || mode === 'guest') && <>
+        <button type="button" className="undercover-back" onClick={() => { setMode('choose'); setError(''); }}>← Retour</button>
+        <h3>{mode === 'host' ? 'Créer un salon' : 'Rejoindre un salon'}</h3>
         <label className="undercover-label">Ton pseudo</label>
         <input className="undercover-input" value={name} onChange={e => setName(e.target.value)} maxLength={18} placeholder="Ton pseudo" />
-        <div className="undercover-actions">
-          <button className="undercover-primary" disabled={busy} onClick={createRoom}>{busy ? 'Création…' : 'Créer une room'}</button>
-          <div className="undercover-join">
-            <input className="undercover-input" value={code} onChange={e => setCode(e.target.value.toUpperCase().slice(0,6))} placeholder="CODE" maxLength={6}/>
-            <button className="undercover-secondary" onClick={joinRoom}>Rejoindre</button>
-          </div>
-        </div>
+        {mode === 'guest' && <><label className="undercover-label">Code du salon</label><input className="undercover-input" value={code} onChange={e => setCode(e.target.value.toUpperCase().slice(0,6))} placeholder="CODE" maxLength={6}/></>}
+        <button type="button" className="undercover-primary" disabled={busy} onClick={mode === 'host' ? createRoom : joinRoom}>{mode === 'host' ? (busy ? 'Création…' : 'Créer le salon') : 'Rejoindre la partie'}</button>
       </>}
 
       {mode === 'room' && <>
