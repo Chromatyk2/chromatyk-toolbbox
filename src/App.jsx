@@ -52,7 +52,6 @@ function ZoukerieHome() {
     <nav className="zouk-nav">
       <a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a>
       <div className="zouk-nav-links"><a href="#activites">Nos activités</a><a href="#esprit">L’esprit Zoukerie</a></div>
-      <a href="/" className="zouk-back">Changer d’univers <span>↗</span></a>
     </nav>
     <section className="zouk-welcome">
       <div className="zouk-welcome-copy">
@@ -77,7 +76,7 @@ function ZoukerieHome() {
       </div>
     </section>
     <section className="zouk-manifesto" id="esprit"><span>🍻</span><div><span className="zouk-overline">LA PHILOSOPHIE MAISON</span><h2>Pas besoin d’occasion.<br/><em>Juste d’être ensemble.</em></h2></div><p>De la bonne humeur, des classiques musicaux et des souvenirs à fabriquer. Bienvenue dans la Zoukerie.</p></section>
-    <footer className="zouk-footer"><span>LA ZOUKERIE</span><span>FAIT AVEC ♥ POUR LES COPAINS</span><a href="/">Retour au portail ↑</a></footer>
+    <footer className="zouk-footer"><span>LA ZOUKERIE</span><span>FAIT AVEC ♥ POUR LES COPAINS</span></footer>
   </main>;
 }
 
@@ -544,7 +543,7 @@ export default function App() {
   const path = window.location.pathname;
   const unlocked = sessionStorage.getItem("chroma-toolbox-unlocked") === "1";
   if (path.startsWith("/nostal-pick") || path.startsWith("/pokemon-radar") || path.startsWith("/chroma-scene") || path.startsWith("/chroma")) {
-    if (!unlocked) return <Portal/>;
+    if (!unlocked) return <ZoukerieHome/>;
     if (path.startsWith("/nostal-pick")) return <Suspense fallback={<div className="loading">OUVERTURE DU COFFRE…</div>}><NostalPick/></Suspense>;
     if (path.startsWith("/pokemon-radar")) return <Suspense fallback={<div className="loading">INITIALISATION DU RADAR…</div>}><PokemonRadar/></Suspense>;
     if (path.startsWith("/chroma-scene")) return <Suspense fallback={<div className="loading">PRÉPARATION DE LA SCÈNE…</div>}><ChromaScene/></Suspense>;
@@ -553,6 +552,6 @@ export default function App() {
   if (path.startsWith("/zoukerie/blindtest")) return <BlindtestPage/>;
   if (path.startsWith("/zoukerie/flechettes")) return <DartsPage/>;
   if (path.startsWith("/zoukerie")) return <ZoukerieHome/>;
-  if (path === "/") return <Portal/>;
-  return <Portal/>;
+  if (path === "/") return <ZoukerieHome/>;
+  return <ZoukerieHome/>;
 }
