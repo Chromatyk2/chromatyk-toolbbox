@@ -48,6 +48,31 @@ function Portal() {
 }
 
 
+function ChromaAccess() {
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState(false);
+  function unlock(event) {
+    event.preventDefault();
+    if (password === CHROMA_PASSWORD) {
+      sessionStorage.setItem("chroma-toolbox-unlocked", "1");
+      window.location.href = "/chroma/";
+    } else setError(true);
+  }
+  return <main className="portal">
+    <div className="portal-kicker">ESPACE PRIVÉ</div>
+    <h1>Chroma <span>Toolbox</span></h1>
+    <p className="portal-subtitle">Entre ton mot de passe pour accéder à ton univers.</p>
+    <form className="portal-modal" onSubmit={unlock}>
+      <span className="portal-modal-icon">🔒</span><h2>Accès Chroma</h2>
+      <input autoFocus type="password" value={password} onChange={e => {setPassword(e.target.value);setError(false);}} placeholder="Mot de passe" />
+      {error && <span className="portal-error">Mot de passe incorrect.</span>}
+      <button className="portal-submit" type="submit">DÉVERROUILLER</button>
+      <a className="portal-enter" href="/zoukerie/">← Retour à La Zoukerie</a>
+    </form>
+    <footer className="portal-footer">FAIT AVEC ♥ PAR CHROMATYK</footer>
+  </main>;
+}
+
 function InstallZoukerieButton() {
   const [installPrompt, setInstallPrompt] = React.useState(null);
   const [showHelp, setShowHelp] = React.useState(false);
@@ -92,8 +117,8 @@ function ZoukerieHome() {
       <div className="zouk-nav-links"><a href="#activites">Nos activités</a><a href="#esprit">L’esprit Zoukerie</a></div>
     </nav>
     <section className="zouk-welcome">
+      <div className="zoukerie-install-placement"><InstallZoukerieButton/></div>
       <div className="zouk-welcome-copy">
-        <div className="zoukerie-install-placement"><InstallZoukerieButton/></div>
         <span className="zouk-pill">✦ BIENVENUE À LA MAISON ✦</span>
         <h1>Les soirées<br/>qui font du <em>bien.</em></h1>
         <p>Un peu de musique, quelques fléchettes, une bonne bière… et surtout les copains. Installe-toi, t’es chez toi.</p>
@@ -582,7 +607,7 @@ export default function App() {
   const path = window.location.pathname;
   const unlocked = sessionStorage.getItem("chroma-toolbox-unlocked") === "1";
   if (path.startsWith("/nostal-pick") || path.startsWith("/pokemon-radar") || path.startsWith("/chroma-scene") || path.startsWith("/chroma")) {
-    if (!unlocked) return <ZoukerieHome/>;
+    if (!unlocked) return <ChromaAccess/>;
     if (path.startsWith("/nostal-pick")) return <Suspense fallback={<div className="loading">OUVERTURE DU COFFRE…</div>}><NostalPick/></Suspense>;
     if (path.startsWith("/pokemon-radar")) return <Suspense fallback={<div className="loading">INITIALISATION DU RADAR…</div>}><PokemonRadar/></Suspense>;
     if (path.startsWith("/chroma-scene")) return <Suspense fallback={<div className="loading">PRÉPARATION DE LA SCÈNE…</div>}><ChromaScene/></Suspense>;

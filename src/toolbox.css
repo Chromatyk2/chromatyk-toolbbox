@@ -460,3 +460,10 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
   .zoukerie-install-placement { margin:0 0 20px; }
   .zoukerie-install-placement .zoukerie-install-button { max-width:100%; }
 }
+
+
+/* Bouton d'installation placé au-dessus du bloc "Bienvenue à la maison" */
+.zouk-welcome { display:flex; flex-direction:column; align-items:flex-start; }
+.zouk-welcome > .zoukerie-install-placement { order:0; width:100%; margin:0 0 18px; }
+.zouk-welcome > .zouk-welcome-copy { order:1; }
+.zouk-welcome > .zouk-welcome-art { order:2; }
