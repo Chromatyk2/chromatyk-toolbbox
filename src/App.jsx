@@ -6,6 +6,26 @@ const PokemonRadar = lazy(() => import("./PokemonRadar.jsx"));
 const ChromaScene = lazy(() => import("./ChromaScene.jsx"));
 const CHROMA_PASSWORD = "chromatyk2295";
 
+// Le stockage peut être indisponible dans certains contextes de navigation mobile.
+function isChromaUnlocked() {
+  try {
+    return window.sessionStorage.getItem("chroma-toolbox-unlocked") === "1";
+  } catch (error) {
+    console.warn("Session storage indisponible : accès Chroma verrouillé par défaut.", error);
+    return false;
+  }
+}
+
+function saveChromaUnlock() {
+  try {
+    window.sessionStorage.setItem("chroma-toolbox-unlocked", "1");
+    return true;
+  } catch (error) {
+    console.warn("Impossible d'enregistrer l'accès Chroma.", error);
+    return false;
+  }
+}
+
 function Portal() {
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -13,7 +33,7 @@ function Portal() {
   function unlock(event) {
     event.preventDefault();
     if (password === CHROMA_PASSWORD) {
-      sessionStorage.setItem("chroma-toolbox-unlocked", "1");
+      saveChromaUnlock();
       window.location.href = "/chroma/";
     } else setError(true);
   }
@@ -54,7 +74,7 @@ function ChromaAccess() {
   function unlock(event) {
     event.preventDefault();
     if (password === CHROMA_PASSWORD) {
-      sessionStorage.setItem("chroma-toolbox-unlocked", "1");
+      saveChromaUnlock();
       window.location.href = "/chroma/";
     } else setError(true);
   }
@@ -645,7 +665,7 @@ function DartsPage() {
 
 export default function App() {
   const path = window.location.pathname;
-  const unlocked = sessionStorage.getItem("chroma-toolbox-unlocked") === "1";
+  const unlocked = isChromaUnlocked();
   if (path.startsWith("/nostal-pick") || path.startsWith("/pokemon-radar") || path.startsWith("/chroma-scene") || path.startsWith("/chroma")) {
     if (!unlocked) return <ChromaAccess/>;
     if (path.startsWith("/nostal-pick")) return <Suspense fallback={<div className="loading">OUVERTURE DU COFFRE…</div>}><NostalPick/></Suspense>;
