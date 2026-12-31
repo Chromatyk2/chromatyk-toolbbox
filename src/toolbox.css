@@ -532,3 +532,16 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .tournament-champion>strong{font:700 28px Fredoka,sans-serif;color:#587b62}
 .tournament-reset{display:block;margin:16px auto 0;border:0;background:transparent;color:#9b8174;text-decoration:underline;font-size:11px;cursor:pointer}
 @media(max-width:520px){.tournament-format-grid{grid-template-columns:1fr}.tournament-modal{padding:25px 17px}.tournament-versus{gap:5px}.tournament-versus button{min-height:86px;padding:10px 5px}.tournament-standing{grid-template-columns:22px minmax(0,1fr) auto}.tournament-standing>small{grid-column:2/-1;padding-left:2px}}
+
+
+/* Arbre visuel des tournois à élimination directe */
+.tournament-bracket-scroll{overflow-x:auto;margin-top:12px;padding:4px 2px 12px;overscroll-behavior-x:contain}
+.tournament-bracket{display:flex;align-items:stretch;gap:14px;min-width:max-content}
+.tournament-bracket-round{width:190px;display:flex;flex-direction:column;gap:12px}
+.tournament-bracket-round h3{margin:0 0 2px;text-align:center;color:#839186;font:600 13px Fredoka,sans-serif}
+.tournament-bracket-match{display:grid;gap:0;padding:9px;border:1px solid #e9e2d6;border-radius:12px;background:#fffdf9;box-shadow:0 3px 12px #17251d08}
+.tournament-bracket-match>div{padding:8px 9px;border-radius:7px;background:#f7eee5;color:#526e5d;font-size:12px;overflow-wrap:anywhere}
+.tournament-bracket-match>div+div{margin-top:4px}
+.tournament-bracket-match>div.winner{background:#e2eee2;color:#426b4c;font-weight:700;border-left:3px solid #64836b}
+.tournament-bracket-match>div.bye{color:#839186;font-style:italic}
+.tournament-bracket-match>small{margin:7px 2px 0;color:#839186;font-size:9px}

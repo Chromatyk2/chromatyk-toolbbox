@@ -34,6 +34,7 @@ export default function Tournament({ onClose }) {
   const [playersText, setPlayersText] = useState("");
   const [error, setError] = useState("");
   const [tournamentView, setTournamentView] = useState(false);
+  const [bracketView, setBracketView] = useState(false);
 
   useEffect(() => {
     try {
@@ -175,11 +176,32 @@ export default function Tournament({ onClose }) {
           <p>Appuie sur le joueur qui remporte ce match.</p>
         </div> : <div className="tournament-all-done"><strong>Tous les matchs de ce tour sont terminés !</strong><p>Le classement est à jour.</p></div>}
       </>}
-      <button type="button" className="tournament-secondary" onClick={() => setTournamentView(view => !view)}>Afficher le classement</button>
-      {tournamentView && <div className="tournament-standings">
-        <div className="tournament-standings-head"><strong>Classement actuel</strong><small>3 points par victoire</small></div>
-        {standings.map((player, index) => <div className="tournament-standing" key={player.id}><b>{index + 1}</b><span>{player.name}</span><strong>{player.points} pts</strong><small>{player.wins} V · {player.losses} D</small></div>)}
-      </div>}
+      {tournament.format === "bracket" ? <>
+        <button type="button" className="tournament-secondary" onClick={() => setBracketView(view => !view)}>{bracketView ? "Masquer l’arbre" : "🌳 Afficher l’arbre du tournoi"}</button>
+        {bracketView && <div className="tournament-bracket-scroll">
+          <div className="tournament-bracket">
+            {tournament.rounds.map((round, roundIndex) => <section className="tournament-bracket-round" key={`${round.name}-${roundIndex}`}>
+              <h3>{round.name}</h3>
+              {round.matches.map((match, matchIndex) => {
+                const winner = tournament.players.find(player => player.id === match.winner);
+                const loser = match.winner ? (match.winner === match.a.id ? match.b : match.a) : null;
+                return <div className="tournament-bracket-match" key={match.id}>
+                  <div className={match.winner === match.a.id ? "winner" : ""}>{match.a.name}</div>
+                  {match.b ? <div className={match.winner === match.b.id ? "winner" : ""}>{match.b.name}</div> : <div className="bye">Exempté</div>}
+                  {match.winner && <small>{match.b ? `Gagnant : ${winner?.name || "—"}` : "Qualifié automatiquement"}</small>}
+                  {!match.winner && <small>En attente du résultat</small>}
+                </div>;
+              })}
+            </section>)}
+          </div>
+        </div>}
+      </> : <>
+        <button type="button" className="tournament-secondary" onClick={() => setTournamentView(view => !view)}>Afficher le classement</button>
+        {tournamentView && <div className="tournament-standings">
+          <div className="tournament-standings-head"><strong>Classement actuel</strong><small>3 points par victoire</small></div>
+          {standings.map((player, index) => <div className="tournament-standing" key={player.id}><b>{index + 1}</b><span>{player.name}</span><strong>{player.points} pts</strong><small>{player.wins} V · {player.losses} D</small></div>)}
+        </div>}
+      </>}
       <button type="button" className="tournament-reset" onClick={resetTournament}>Abandonner / nouveau tournoi</button>
     </section>
   </div>;
