@@ -3,6 +3,19 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 const API = '/api/pictionary';
 const makeId = () => (window.crypto?.randomUUID?.() || `${Date.now()}-${Math.random()}`).replace(/[^a-zA-Z0-9-]/g, '').slice(0, 40);
 
+const DRAW_COLORS = [
+  '#000000', '#404040', '#808080', '#c0c0c0', '#ffffff',
+  '#7f1d1d', '#dc2626', '#f87171', '#fca5a5', '#fecaca',
+  '#7c2d12', '#ea580c', '#fb923c', '#fdba74', '#ffedd5',
+  '#713f12', '#ca8a04', '#eab308', '#fde047', '#fef9c3',
+  '#14532d', '#16a34a', '#4ade80', '#86efac', '#dcfce7',
+  '#134e4a', '#0d9488', '#2dd4bf', '#99f6e4', '#ccfbf1',
+  '#1e3a8a', '#2563eb', '#60a5fa', '#93c5fd', '#dbeafe',
+  '#581c87', '#9333ea', '#c084fc', '#e9d5ff', '#f5d0fe',
+  '#831843', '#db2777', '#f472b6', '#fbcfe8', '#fce7f3',
+  '#78350f', '#92400e', '#a16207', '#d6a56d', '#e7c9a9'
+];
+
 export default function Pictionary({ words, onClose }) {
   const [mode, setMode] = useState('choose');
   const [name, setName] = useState('');
@@ -45,7 +58,7 @@ export default function Pictionary({ words, onClose }) {
       }
       if (message.type === 'clear') clearCanvas();
       if (message.type === 'chat') setRoom(current => current ? { ...current, chat: [...(current.chat || []), message.entry].slice(-60) } : current);
-      if (message.type === 'round') { setRoom(current => current ? { ...current, ...message.room } : current); clearCanvas(); }
+      if (message.type === 'round') { setRoom(current => current ? { ...current, ...message.room } : current); }
     };
     ws.onerror = () => setError('Connexion impossible au salon. Vérifie la configuration du Worker Pictionary.');
     ws.onclose = () => setSocketStatus('closed');
@@ -100,7 +113,7 @@ export default function Pictionary({ words, onClose }) {
       {mode === 'room' && room && <><div className="pictionary-room-head"><div><h2>Salon {room.code || code}</h2><p>{socketStatus === 'connected' ? 'Connecté' : 'Connexion…'} · {players.length} joueur(s)</p></div><button className="pictionary-copy" onClick={() => navigator.clipboard?.writeText(room.code || code)}>Copier le code</button></div>
         {room.phase === 'lobby' && <><div className="pictionary-code">{room.code || code}</div><p className="pictionary-center">Partage ce code avec tes amis pour les inviter.</p><div className="pictionary-player-list">{players.map(player => <div key={player.id}>👤 {player.name}{player.id === room.hostId ? ' · Hôte' : ''}</div>)}</div><p className="pictionary-rules">60 secondes par dessin · 5 tours par joueur</p>{amHost ? <button className="timeup-primary" disabled={players.length < 2} onClick={() => send('start')}>Lancer la partie</button> : <p className="pictionary-center">En attente du lancement par l’hôte…</p>}</>}
         {room.phase === 'playing' && <><div className="pictionary-gamebar"><span>Tour {room.turnNumber || 1}/{players.length * 5}</span><strong>⏱ {Math.max(0, room.seconds || 0)} s</strong><span>🎨 {currentDrawer?.name || '…'}</span></div>{isDrawer && <div className="pictionary-secret">Ton mot : <strong>{room.myWord || '…'}</strong></div>}{!isDrawer && <p className="pictionary-center">Devine le dessin de {currentDrawer?.name} !</p>}
-          <div className="pictionary-board-wrap"><canvas ref={canvasRef} width="900" height="520" className="pictionary-canvas" onPointerDown={drawStart} onPointerMove={drawMove} onPointerUp={drawEnd} onPointerCancel={drawEnd} /><div className="pictionary-tools"><div className="pictionary-colors">{['#26352d','#d94d4d','#2878c7','#e0a12a','#7a50a1','#ffffff'].map(color => <button key={color} aria-label={`Couleur ${color}`} style={{ background: color }} className={canvasColor === color ? 'selected' : ''} onClick={() => setCanvasColor(color)} />)}</div>{isDrawer && <button onClick={() => { clearCanvas(); send('clear'); }}>Effacer</button>}</div></div>
+          <div className="pictionary-board-wrap"><canvas ref={canvasRef} width="900" height="520" className="pictionary-canvas" onPointerDown={drawStart} onPointerMove={drawMove} onPointerUp={drawEnd} onPointerCancel={drawEnd} /><div className="pictionary-tools"><div className="pictionary-palette-wrap"><span className="pictionary-palette-label">Couleurs</span><div className="pictionary-colors">{DRAW_COLORS.map((color, index) => <button type="button" key={`${color}-${index}`} aria-label={`Choisir la couleur ${color}`} title={color} style={{ background: color }} className={canvasColor.toLowerCase() === color ? 'selected' : ''} onClick={() => setCanvasColor(color)} />)}</div><label className="pictionary-custom-color">Personnalisée <input type="color" value={canvasColor} onChange={event => setCanvasColor(event.target.value)} aria-label="Choisir une couleur personnalisée" /></label></div>{isDrawer && <button onClick={() => { clearCanvas(); send('clear'); }}>Effacer</button>}</div></div>
           <div className="pictionary-lower"><div className="pictionary-chat"><div className="pictionary-chat-log">{(room.chat || []).slice(-30).map((entry, index) => <p key={`${entry.at}-${index}`} className={entry.correct ? 'correct' : ''}><strong>{entry.name} :</strong> {entry.text}</p>)}</div>{!isDrawer && <form onSubmit={submitGuess}><input value={chatText} onChange={event => setChatText(event.target.value)} placeholder="Ta proposition…" maxLength={100}/><button>Envoyer</button></form>}</div><div className="pictionary-scores">{sortedScores.map(player => <div key={player.id}><span>{player.name}</span><strong>{player.score || 0}</strong></div>)}</div></div>
         </>}
         {room.phase === 'finished' && <><h2>Partie terminée ! 🏆</h2><div className="timeup-results">{sortedScores.map((player, index) => <div className="timeup-result-row" key={player.id}><strong>{index + 1}. {player.name}</strong><b>{player.score || 0} pts</b></div>)}</div><button className="timeup-primary" onClick={onClose}>Terminer</button></>}
