@@ -254,7 +254,7 @@ export default function App() {
             <span className="history-toggle-icon">◷</span> HISTORIQUE <b>{history.length}</b>
           </button>
         )}
-        <a className="dashboard-toggle" href="/" aria-label="Retour au dashboard">
+        <a className="dashboard-toggle" href="/chroma/" aria-label="Retour au dashboard">
           <span aria-hidden="true">⌂</span> RETOUR DASHBOARD
         </a>
       </div>

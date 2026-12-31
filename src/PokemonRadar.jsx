@@ -85,7 +85,7 @@ export default function PokemonRadar() {
       <div className="radar-header-actions">
         <button className={`sound-toggle ${soundOn ? "sound-enabled" : ""}`} onClick={() => setSoundOn(v => !v)}>{soundOn ? "♫ SON ON" : "♪ SON OFF"}</button>
         <button className="history-toggle" onClick={() => setHistoryOpen(true)}>☷ HISTORIQUE <b>{history.length}</b></button>
-        <a href="/" className="radar-home">← RETOUR AU DASHBOARD</a>
+        <a href="/chroma/" className="radar-home">← RETOUR AU DASHBOARD</a>
       </div>
     </header>
     <section className="radar-layout">
