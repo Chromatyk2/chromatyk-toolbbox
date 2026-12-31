@@ -15,12 +15,18 @@ function makeRoundRobin(players) {
 }
 
 function makeBracketRound(players) {
+  // Un joueur isolé est exempté du tour et avance automatiquement.
+  // Il ne peut donc jamais être éliminé sans avoir perdu un match.
   const ordered = shuffle(players);
   const matches = [];
+  const hasBye = ordered.length % 2 === 1;
+  const byePlayer = hasBye ? ordered.pop() : null;
+
   for (let i = 0; i < ordered.length; i += 2) {
-    const a = ordered[i];
-    const b = ordered[i + 1] || null;
-    matches.push({ id: makeId(), a, b, winner: b ? null : a, bye: !b });
+    matches.push({ id: makeId(), a: ordered[i], b: ordered[i + 1], winner: null, bye: false });
+  }
+  if (byePlayer) {
+    matches.push({ id: makeId(), a: byePlayer, b: null, winner: byePlayer.id, bye: true });
   }
   return matches;
 }
@@ -74,12 +80,17 @@ export default function Tournament({ onClose }) {
       const updatedRound = rounds[previous.roundIndex];
       if (updatedRound.matches.some(match => !match.winner)) return { ...previous, rounds };
       if (previous.format === "bracket") {
-        const winners = updatedRound.matches.map(match => previous.players.find(player => player.id === match.winner)).filter(Boolean);
+        // Les matchs "bye" ont déjà leur gagnant : ils comptent comme qualifiés.
+        // Seuls les perdants d'un vrai match sont éliminés.
+        const winners = updatedRound.matches
+          .filter(match => match.winner)
+          .map(match => previous.players.find(player => player.id === match.winner))
+          .filter(Boolean);
         if (winners.length === 1) return { ...previous, rounds, phase: "finished", championId: winners[0].id };
         return {
-          ...previous, rounds,
-          roundIndex: previous.roundIndex + 1,
-          rounds: [...rounds, { name: roundName(winners.length), matches: makeBracketRound(winners) }]
+          ...previous,
+          rounds: [...rounds, { name: roundName(winners.length), matches: makeBracketRound(winners) }],
+          roundIndex: previous.roundIndex + 1
         };
       }
       const allMatches = updatedRound.matches;
