@@ -344,6 +344,7 @@ function DartsPage() {
   const [throwLog, setThrowLog] = useState([]);
   const [savedGames, setSavedGames] = useState([]);
   const [selectedSavedGame, setSelectedSavedGame] = useState(null);
+  const [historyMode, setHistoryMode] = useState("301");
   const [saveError, setSaveError] = useState("");
   const modes = [
     { value: "301", label: "301", detail: "Partie rapide", icon: "⚡" },
@@ -462,6 +463,23 @@ function DartsPage() {
       .catch(() => setSaveError("La partie est terminée, mais sa sauvegarde a échoué."));
   }, [winner]);
   const cricketTargets=[20,19,18,17,16,15,25];
+  const modeGames = savedGames.filter(game => String(game.mode) === historyMode);
+  const globalRanking = (() => {
+    const totals = new Map();
+    modeGames.forEach(game => {
+      (game.players || []).forEach(rawName => {
+        const name = String(rawName || "").trim();
+        if (!name) return;
+        const key = name.toLocaleLowerCase("fr-FR");
+        const entry = totals.get(key) || { name, wins: 0, appearances: 0 };
+        entry.appearances += 1;
+        if (String(game.winner).trim().toLocaleLowerCase("fr-FR") === key) entry.wins += 1;
+        totals.set(key, entry);
+      });
+    });
+    return [...totals.values()].map(entry => ({ ...entry, ratio: entry.appearances ? entry.wins / entry.appearances : 0 }))
+      .sort((a,b) => b.ratio-a.ratio || b.wins-a.wins || b.appearances-a.appearances || a.name.localeCompare(b.name,"fr"));
+  })();
   return <main className="zouk-page darts-page">
     <nav className="zouk-nav"><a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a><a href="/zoukerie/" className="zouk-back">← Le QG</a></nav>
     <div className="darts-wrap">
@@ -472,9 +490,18 @@ function DartsPage() {
         <section className="darts-section"><div className="darts-section-title"><span>{mode === "cricket" ? "02" : "03"}</span><div><h2>Ajoutez les joueurs</h2><p>{players.length===0?"Qui participe à la partie ?":`${players.length} joueur${players.length>1?"s":""} inscrit${players.length>1?"s":""}`}</p></div></div><form className="darts-add-player" onSubmit={addPlayer}><input value={playerName} onChange={event=>setPlayerName(event.target.value)} placeholder="Prénom ou pseudo…" aria-label="Nom du joueur" maxLength={24}/><button type="submit" disabled={!playerName.trim()}>＋ Ajouter</button></form>{players.length>0?<div className="darts-player-list">{players.map((player,index)=><div className="darts-player" key={`${player}-${index}`}><span className="darts-player-number">{index+1}</span><strong>{player}</strong><button type="button" aria-label={`Retirer ${player}`} onClick={()=>removePlayer(index)}>×</button></div>)}</div>:<div className="darts-no-players">👋 Les joueurs ajoutés apparaîtront ici.</div>}</section>
         <button type="button" className="darts-primary" disabled={players.length<1} onClick={beginGame}>Lancer la partie <span>→</span></button>
         <section className="darts-saved-section">
-          <div className="darts-section-title"><span>★</span><div><h2>Parties précédentes</h2><p>{savedGames.length} partie{savedGames.length>1?"s":""} sauvegardée{savedGames.length>1?"s":""}</p></div></div>
+          <div className="darts-section-title"><span>★</span><div><h2>Classements & historiques</h2><p>Un onglet indépendant pour chaque mode de jeu.</p></div></div>
+          <div className="darts-history-tabs" role="tablist" aria-label="Mode de fléchettes">
+            {modes.map(item=><button type="button" role="tab" aria-selected={historyMode===item.value} className={historyMode===item.value?"active":""} key={item.value} onClick={()=>{setHistoryMode(item.value);setSelectedSavedGame(null);}}>{item.label}</button>)}
+          </div>
+          <div className="darts-global-ranking">
+            <h3>🏆 Classement global — {historyMode === "cricket" ? "Cricket Cut Throat" : historyMode}</h3>
+            <p>Ratio de victoires par partie jouée dans ce mode.</p>
+            {globalRanking.length ? <div className="darts-ranking-list">{globalRanking.map((entry,index)=><div className="darts-ranking-row" key={entry.name}><span className="darts-ranking-position">{index+1}</span><strong>{entry.name}</strong><b>{entry.wins} victoire{entry.wins>1?"s":""}</b><span>{Math.round(entry.ratio*100)} %</span><small>{entry.appearances} partie{entry.appearances>1?"s":""}</small></div>)}</div> : <p className="darts-no-players">Aucune victoire enregistrée dans ce mode pour le moment.</p>}
+          </div>
+          <div className="darts-section-title darts-history-subtitle"><span>☷</span><div><h2>Historique {historyMode === "cricket" ? "Cricket" : historyMode}</h2><p>{modeGames.length} partie{modeGames.length>1?"s":""} enregistrée{modeGames.length>1?"s":""}</p></div></div>
           {saveError && <p className="darts-save-error">{saveError}</p>}
-          {savedGames.length ? <div className="darts-saved-list">{savedGames.map(game=><button type="button" className="darts-saved-item" key={game.id} onClick={()=>setSelectedSavedGame(selectedSavedGame?.id===game.id?null:game)}>
+          {modeGames.length ? <div className="darts-saved-list">{modeGames.map(game=><button type="button" className="darts-saved-item" key={game.id} onClick={()=>setSelectedSavedGame(selectedSavedGame?.id===game.id?null:game)}>
             <span><strong>{game.winner}</strong><small>{game.mode==="cricket"?"Cricket Cut Throat":`${game.mode} · ${game.doubleOut?"Double Out":"Sans Double Out"}`}</small></span>
             <time>{new Date(game.date).toLocaleDateString("fr-FR")}</time><b>Voir le détail</b>
           </button>)}</div> : <p className="darts-no-players">Aucune partie terminée pour le moment.</p>}

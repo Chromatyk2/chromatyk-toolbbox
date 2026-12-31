@@ -381,3 +381,14 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .bt-friends-header{background:#f8f6ef;color:#98a397;font-size:9px;font-weight:900;letter-spacing:.5px;text-transform:uppercase}
 .bt-friends-header>span:not(:first-child){text-align:center}
 @media(max-width:650px){.bt-history-tabs{grid-template-columns:1fr}.bt-history-tabs button{justify-content:space-between}.bt-friends-global-stats{padding:12px}.bt-friends-row{grid-template-columns:minmax(0,1.3fr) .55fr .65fr .55fr;gap:4px;padding:10px 7px;font-size:10px}.bt-friends-row>strong{font-size:12px}.bt-friends-row>small{font-size:10px}}
+
+/* Historique et classement des fléchettes par mode — mobile first */
+.darts-history-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0 22px}
+.darts-history-tabs button{min-width:0;border:1px solid var(--zouk-border,#eadfcf);border-radius:12px;padding:12px 6px;background:var(--zouk-card,#fffaf3);color:inherit;font:inherit;font-weight:800;cursor:pointer}
+.darts-history-tabs button.active{background:#3a756d;color:#fff;border-color:#3a756d}
+.darts-global-ranking{padding:18px;border:1px solid var(--zouk-border,#eadfcf);border-radius:16px;background:var(--zouk-card,#fffaf3);margin-bottom:24px}
+.darts-global-ranking h3{margin:0 0 5px}.darts-global-ranking>p{margin:0 0 14px;opacity:.72;font-size:.9rem}
+.darts-ranking-list{display:grid;gap:8px}.darts-ranking-row{display:grid;grid-template-columns:30px minmax(0,1fr) auto auto;align-items:center;gap:9px;padding:10px 12px;border-radius:11px;background:rgba(58,117,109,.07)}
+.darts-ranking-position{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#3a756d;color:#fff;font-weight:900}.darts-ranking-row strong{overflow-wrap:anywhere}.darts-ranking-row>b{font-size:.9rem}.darts-ranking-row>span:nth-last-child(2){font-weight:900;color:#3a756d}.darts-ranking-row small{grid-column:2/-1;opacity:.65}
+.darts-history-subtitle{margin-top:8px}
+@media(max-width:560px){.darts-history-tabs{gap:5px}.darts-history-tabs button{font-size:.82rem;padding:11px 3px}.darts-global-ranking{padding:13px}.darts-ranking-row{grid-template-columns:28px minmax(0,1fr) auto;gap:7px}.darts-ranking-row>b{grid-column:2;grid-row:2}.darts-ranking-row>span:nth-last-child(2){grid-column:3;grid-row:1}.darts-ranking-row small{grid-column:2/-1}}
