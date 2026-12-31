@@ -47,11 +47,49 @@ function Portal() {
   </main>;
 }
 
+
+function InstallZoukerieButton() {
+  const [installPrompt, setInstallPrompt] = React.useState(null);
+  const [showHelp, setShowHelp] = React.useState(false);
+  React.useEffect(() => {
+    const capture = (event) => { event.preventDefault(); setInstallPrompt(event); };
+    window.addEventListener("beforeinstallprompt", capture);
+    return () => window.removeEventListener("beforeinstallprompt", capture);
+  }, []);
+  const isIos = /iphone|ipad|ipod/i.test(window.navigator.userAgent);
+  const standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+  async function install() {
+    if (installPrompt) {
+      installPrompt.prompt();
+      await installPrompt.userChoice;
+      setInstallPrompt(null);
+    } else setShowHelp(true);
+  }
+  if (standalone) return null;
+  return <>
+    <button className="zoukerie-install-button" type="button" onClick={install}>
+      <span className="zoukerie-install-icon">↓</span>
+      <span><strong>Installer La Zoukerie</strong><small>Ajouter l’application à mon téléphone</small></span>
+    </button>
+    {showHelp && <div className="zoukerie-install-backdrop" onClick={() => setShowHelp(false)}>
+      <div className="zoukerie-install-help" role="dialog" aria-modal="true" aria-label="Installer La Zoukerie" onClick={event => event.stopPropagation()}>
+        <button type="button" className="zoukerie-install-close" onClick={() => setShowHelp(false)} aria-label="Fermer">×</button>
+        <img src="/apple-touch-icon.png" alt="" />
+        <h2>Installer La Zoukerie</h2>
+        {isIos
+          ? <p>Dans Safari, appuie sur <strong>Partager</strong>, puis sur <strong>Sur l’écran d’accueil</strong> et enfin <strong>Ajouter</strong>.</p>
+          : <p>Ouvre le menu de ton navigateur puis choisis <strong>Installer l’application</strong> ou <strong>Ajouter à l’écran d’accueil</strong>.</p>}
+        <button type="button" className="zoukerie-install-dismiss" onClick={() => setShowHelp(false)}>J’ai compris</button>
+      </div>
+    </div>}
+  </>;
+}
+
 function ZoukerieHome() {
   return <main className="zouk-page">
     <nav className="zouk-nav">
       <a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a>
-      <div className="zouk-nav-links"><a href="#activites">Nos activités</a><a href="#esprit">L’esprit Zoukerie</a></div>
+      <div className="zouk-nav-links"><a href="#activites">Nos activités</a><a href="#esprit">L’esprit Zoukerie</a><InstallZoukerieButton/></div>
     </nav>
     <section className="zouk-welcome">
       <div className="zouk-welcome-copy">
