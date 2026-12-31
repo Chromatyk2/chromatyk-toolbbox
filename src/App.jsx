@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, useState } from "react";
+import React, { Suspense, lazy, useEffect, useState } from "react";
 import "./toolbox.css";
 
 const NostalPick = lazy(() => import("./NostalPick.jsx"));
@@ -161,7 +161,7 @@ function ZoukerieHome() {
     const timer = window.setTimeout(() => setSeconds(s => s - 1), 1000);
     return () => window.clearTimeout(timer);
   }, [gamePhase, seconds, wordIndex]);
-  useEffect(() => {
+  React.useEffect(() => {
     if (pictionaryPhase !== "play") return;
     if (pictionarySeconds <= 0) {
       if (pictionaryWordIndex >= 19) setPictionaryPhase("pass");
