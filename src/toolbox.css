@@ -484,10 +484,6 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 @media(max-width:560px){.pictionary-choice-grid{grid-template-columns:1fr}.pictionary-modal{padding:25px 16px}.pictionary-room-head{align-items:flex-start;flex-direction:column}.pictionary-gamebar{font-size:10px}.pictionary-gamebar strong{font-size:19px}.pictionary-lower{grid-template-columns:1fr}.pictionary-scores{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 
-/* Undercover */
-.undercover-join 
-@media(max-width:520px){
-
 /* Undercover : reprend les composants et espacements de Pictionary. */
 .undercover-panel{width:min(100%,760px);max-height:92vh;overflow-y:auto}
 .undercover-intro{color:#839186;line-height:1.5;margin:8px 0 18px}
