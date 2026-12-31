@@ -485,24 +485,12 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 
 
 /* Undercover */
-.undercover-panel{max-width:560px}
-.undercover-intro{color:#66736a;margin:0 0 22px;line-height:1.5}
-.undercover-label,.undercover-code-label{display:block;color:#526e5d;font-size:11px;font-weight:800;letter-spacing:.12em;margin:12px 0 7px}
-.undercover-input{width:100%;box-sizing:border-box;border:1px solid #d8d1c5;border-radius:12px;padding:13px 14px;background:#fff;color:#26352d;font:inherit;min-width:0}
-.undercover-actions{display:grid;gap:12px;margin-top:14px}
-.undercover-join{display:flex;gap:8px}
-.undercover-join .undercover-input{flex:1}
-.undercover-primary,.undercover-secondary{border:0;border-radius:12px;padding:13px 17px;font-weight:800;cursor:pointer;background:#26352d;color:#fff}
-.undercover-secondary{background:#e8eee8;color:#26352d}
-.undercover-primary:disabled{opacity:.45;cursor:not-allowed}
-.undercover-room-code{font-size:38px;letter-spacing:.22em;font-weight:900;text-align:center;padding:12px;color:#26352d}
-.undercover-help{font-size:13px;color:#718075;text-align:center;line-height:1.5}
-.undercover-player-list{display:grid;gap:7px;margin:18px 0}
-.undercover-player{display:flex;align-items:center;justify-content:space-between;padding:11px 13px;border:1px solid #e6e2d9;border-radius:10px;background:#fff}
-.undercover-player small{font-size:11px;color:#8b6a45;font-weight:800}
-.undercover-secret-card{margin:22px 0;padding:28px 18px;border-radius:18px;background:#26352d;color:#fff;text-align:center;display:grid;gap:12px}
-.undercover-secret-card span{font-size:11px;letter-spacing:.16em;font-weight:800;color:#cbd8cc}
-.undercover-secret-card strong{font-size:clamp(28px,7vw,42px);line-height:1.15}
-.undercover-error{padding:10px 12px;border-radius:9px;background:#fff0ed;color:#a33d2c;font-size:13px}
-.undercover-back{margin-top:16px;border:0;background:transparent;color:#7a817a;text-decoration:underline;cursor:pointer;padding:8px}
-@media(max-width:520px){.undercover-join{flex-direction:column}.undercover-room-code{font-size:32px}}
+.undercover-join 
+@media(max-width:520px){
+
+/* Undercover : reprend les composants et espacements de Pictionary. */
+.undercover-panel{width:min(100%,760px);max-height:92vh;overflow-y:auto}
+.undercover-intro{color:#839186;line-height:1.5;margin:8px 0 18px}
+.undercover-secret-card{margin:18px 0;display:grid;gap:10px}
+.undercover-secret-card span{font-size:11px;letter-spacing:.14em;font-weight:700;color:#839186}
+.undercover-secret-card strong{font:700 clamp(28px,7vw,42px) Fredoka,sans-serif;color:#c28b62}

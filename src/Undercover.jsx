@@ -72,10 +72,10 @@ export default function Undercover({ onClose }) {
   const players = room?.players || [];
   const isHost = room?.hostId === playerId;
 
-  return <div className="pictionary-backdrop">
-    <section className="pictionary-panel undercover-panel" role="dialog" aria-modal="true" aria-label="Undercover">
-      <button className="pictionary-close" onClick={onClose} aria-label="Fermer">×</button>
-      <div className="pictionary-kicker">LE COIN CHILL · JEU D’AMBIANCE</div>
+  return <div className="chill-modal-backdrop pictionary-backdrop" onClick={onClose}>
+    <section className="chill-modal pictionary-modal undercover-panel" role="dialog" aria-modal="true" aria-label="Undercover" onClick={event => event.stopPropagation()}>
+      <button className="chill-modal-close" onClick={onClose} aria-label="Fermer">×</button>
+      <span className="zouk-overline">🕵️ UNDERCOVER · JEU D’AMBIANCE</span>
       <h2>🕵️ Undercover</h2>
       <p className="undercover-intro">Tout le monde reçoit un mot… sauf un joueur ! Trouvez l’intrus à l’oral.</p>
 
@@ -91,37 +91,35 @@ export default function Undercover({ onClose }) {
       {(mode === 'host' || mode === 'guest') && <>
         <button type="button" className="undercover-back" onClick={() => { setMode('choose'); setError(''); }}>← Retour</button>
         <h3>{mode === 'host' ? 'Créer un salon' : 'Rejoindre un salon'}</h3>
-        <label className="undercover-label">Ton pseudo</label>
-        <input className="undercover-input" value={name} onChange={e => setName(e.target.value)} maxLength={18} placeholder="Ton pseudo" />
-        {mode === 'guest' && <><label className="undercover-label">Code du salon</label><input className="undercover-input" value={code} onChange={e => setCode(e.target.value.toUpperCase().slice(0,6))} placeholder="CODE" maxLength={6}/></>}
-        <button type="button" className="undercover-primary" disabled={busy} onClick={mode === 'host' ? createRoom : joinRoom}>{mode === 'host' ? (busy ? 'Création…' : 'Créer le salon') : 'Rejoindre la partie'}</button>
+        <label className="pictionary-label">Ton pseudo<input value={name} onChange={e => setName(e.target.value)} maxLength={18} placeholder="Ton pseudo" /></label>
+        {mode === 'guest' && <><label className="pictionary-label">Code du salon<input value={code} onChange={e => setCode(e.target.value.toUpperCase().slice(0,6))} placeholder="CODE" maxLength={6}/></label></>}
+        <button type="button" className="timeup-primary" disabled={busy} onClick={mode === 'host' ? createRoom : joinRoom}>{mode === 'host' ? (busy ? 'Création…' : 'Créer le salon') : 'Rejoindre la partie'}</button>
       </>}
 
       {mode === 'room' && <>
-        <div className="undercover-code-label">CODE DE LA ROOM</div>
-        <div className="undercover-room-code">{room?.code || code}</div>
+        <div className="pictionary-code">{room?.code || code}</div>
         <p className="undercover-help">Partage ce code avec les autres joueurs.</p>
-        <div className="undercover-player-list">
-          {players.map((player,index) => <div className="undercover-player" key={player.id}><span>👤 {player.name}</span>{player.id === room?.hostId && <small>Hôte</small>}</div>)}
+        <div className="pictionary-player-list">
+          {players.map((player,index) => <div key={player.id}><span>👤 {player.name}</span>{player.id === room?.hostId && <small>Hôte</small>}</div>)}
         </div>
         <p className="undercover-help">{players.length}/12 joueurs · minimum 3 conseillé</p>
-        {isHost && <button className="undercover-primary" disabled={players.length < 3} onClick={startGame}>Lancer la partie</button>}
+        {isHost && <button className="timeup-primary" disabled={players.length < 3} onClick={startGame}>Lancer la partie</button>}
         {!isHost && <p className="undercover-help">En attente du lancement par l’hôte…</p>}
       </>}
 
       {mode === 'playing' && <>
-        <div className="undercover-secret-card">
+        <div className="pictionary-secret undercover-secret-card">
           <span>TON MOT SECRET</span>
           <strong>{myWord || 'Distribution en cours…'}</strong>
         </div>
         <p className="undercover-help">Regarde ton mot discrètement, puis passe le téléphone. Ne le montre à personne !</p>
-        <div className="undercover-player-list">
-          {players.map(player => <div className="undercover-player" key={player.id}>👤 {player.name}</div>)}
+        <div className="pictionary-player-list">
+          {players.map(player => <div key={player.id}>👤 {player.name}</div>)}
         </div>
         <p className="undercover-help">La suite se joue entièrement à l’oral : donnez vos indices et débattez entre vous.</p>
       </>}
       {error && <p className="undercover-error" role="alert">{error}</p>}
-      <button className="undercover-back" onClick={onClose}>Quitter</button>
+      <button className="pictionary-back" onClick={onClose}>Quitter</button>
     </section>
   </div>;
 }
