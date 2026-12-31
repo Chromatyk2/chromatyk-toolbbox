@@ -45,17 +45,7 @@ export class PictionaryRoom {
     server.send(JSON.stringify({ type: 'state', room: this.publicRoom(room) }));
     return new Response(null, { status: 101, webSocket: client });
   }
-    publicRoom(room) {
-        const { words, word, ...safe } = room;
-
-        return {
-            ...safe,
-            drawerId: room.phase === 'playing'
-                ? room.players?.[room.drawerIndex]?.id || null
-                : null,
-            chat: room.chat || []
-        };
-    }
+  publicRoom(room) { const { words, word, ...safe } = room; return { ...safe, chat: room.chat || [] }; }
   broadcast(payload) { const text = JSON.stringify(payload); for (const ws of this.sockets.values()) { try { ws.send(text); } catch {} } }
   async save(room) { await this.state.storage.put('room', room); this.broadcast({ type: 'state', room: this.publicRoom(room) }); }
   async message(ws, raw) {
