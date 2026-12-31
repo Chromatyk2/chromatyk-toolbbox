@@ -69,6 +69,12 @@ export default function Undercover({ onClose }) {
     socketRef.current?.send(JSON.stringify({ type: 'start', playerId }));
   }
 
+  function restartGame() {
+    setMyWord('');
+    setError('');
+    socketRef.current?.send(JSON.stringify({ type: 'restart', playerId }));
+  }
+
   const players = room?.players || [];
   const isHost = room?.hostId === playerId;
 
@@ -117,6 +123,8 @@ export default function Undercover({ onClose }) {
           {players.map(player => <div key={player.id}>👤 {player.name}</div>)}
         </div>
         <p className="undercover-help">La suite se joue entièrement à l’oral : donnez vos indices et débattez entre vous.</p>
+        {isHost && <button type="button" className="timeup-primary" onClick={restartGame}>🔄 Refaire une partie</button>}
+        {isHost && <p className="undercover-help">Un nouveau mot sera attribué à chaque joueur, avec un nouvel Undercover.</p>}
       </>}
       {error && <p className="undercover-error" role="alert">{error}</p>}
       <button className="pictionary-back" onClick={onClose}>Quitter</button>
