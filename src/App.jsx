@@ -112,6 +112,37 @@ function InstallZoukerieButton() {
 
 function ZoukerieHome() {
   const [chillOpen, setChillOpen] = useState(false);
+  const [timeSetup, setTimeSetup] = useState(false);
+  const [playersText, setPlayersText] = useState("");
+  const [players, setPlayers] = useState([]);
+  const [turnIndex, setTurnIndex] = useState(0);
+  const [wordIndex, setWordIndex] = useState(0);
+  const [score, setScore] = useState({});
+  const [seconds, setSeconds] = useState(30);
+  const [gamePhase, setGamePhase] = useState("setup");
+  const [words, setWords] = useState([]);
+  const timeWords = ["Astérix","Harry Potter","Beyoncé","Mario","Dark Vador","Tour Eiffel","Shrek","Céline Dion","Pikachu"," Titanic","Batman","Kylian Mbappé","Barbie","Sonic","Napoléon","Spider-Man","Zidane","La Casa de Papel","Ratatouille","Stromae","James Bond","Elsa","SpongeBob","Taylor Swift","Gandalf","Minecraft","Goku","Indiana Jones","Adèle","Homer Simpson","Léonard de Vinci","Joker","One Piece","Mickey","Lady Gaga","Bob Marley","Iron Man","Koh-Lanta","Cendrillon","Johnny Hallyday","Fortnite","Cléopâtre","Le Roi Lion","Kylian Mbappé","Ninja","Père Noël","Dracula","Mr Bean","Lara Croft","Oppenheimer","Les Minions","Superman","Daft Punk","Shakira","Tintin","Pac-Man","Voldemort","Rihanna","Le Titanic","Gollum","Avatar","Snoop Dogg","Peppa Pig","Mario Kart","Sherlock Holmes","Mulan","The Rock","GTA","Jésus","Crocodile Dundee","Gérard Depardieu","WALL-E","Kermit","Usain Bolt","Popeye","La Joconde","Dora l'exploratrice","King Kong","Robocop","Coco Chanel","E.T.","Pulp Fiction","Le Grinch","MrBeast","Sailor Moon","Le Père Fouras","Kendrick Lamar","Babar","Gremlins","Neymar","Le Petit Prince","Freddy Krueger","Ariana Grande","Le Seigneur des anneaux","Groot","Mona Lisa","Scooby-Doo","Charles de Gaulle"];
+  React.useEffect(() => {
+    if (gamePhase !== "play") return;
+    if (seconds <= 0) {
+      if (wordIndex >= 19) setGamePhase("pass");
+      else { setWordIndex(i => i + 1); setSeconds(30); }
+      return;
+    }
+    const timer = window.setTimeout(() => setSeconds(s => s - 1), 1000);
+    return () => window.clearTimeout(timer);
+  }, [gamePhase, seconds, wordIndex]);
+  function startTimeUp() {
+    const names = playersText.split(/[,;\n]/).map(x => x.trim()).filter(Boolean);
+    if (names.length < 2) return;
+    const pool = [...timeWords].sort(() => Math.random() - .5);
+    setPlayers(names); setScore(Object.fromEntries(names.map(n => [n, 0]))); setWords(pool);
+    setTurnIndex(0); setWordIndex(0); setSeconds(30); setGamePhase("ready"); setTimeSetup(false);
+  }
+  function nextPlayer() {
+    if (turnIndex + 1 >= players.length) setGamePhase("results");
+    else { setTurnIndex(i => i + 1); setWordIndex(0); setSeconds(30); setGamePhase("ready"); }
+  }
   return <main className="zouk-page">
     <nav className="zouk-nav">
       <a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a>
@@ -140,7 +171,14 @@ function ZoukerieHome() {
         <button type="button" className="zouk-activity chill-card chill-card-button" onClick={() => setChillOpen(true)}><div className="zouk-activity-top"><span>03 — TRANQUILLOU</span><span className="zouk-mini-icon">☼</span></div><div className="zouk-illustration chill-illustration"><span className="zouk-beer">🍺</span><span className="zouk-stars">✦ ✧ ✦</span><span className="zouk-heart">♥</span></div><h3>Le coin chill</h3><p>Des jeux, des petits défis et de quoi faire durer les soirées entre amis.</p><span className="zouk-coming">Découvrir les jeux ↗</span></button>
       </div>
     </section>
-    {chillOpen && <div className="chill-modal-backdrop" role="presentation" onClick={() => setChillOpen(false)}><section className="chill-modal" role="dialog" aria-modal="true" aria-labelledby="chill-modal-title" onClick={event => event.stopPropagation()}><button type="button" className="chill-modal-close" aria-label="Fermer" onClick={() => setChillOpen(false)}>×</button><span className="zouk-overline">03 — TRANQUILLOU</span><h2 id="chill-modal-title">Le coin <em>chill</em> ☼</h2><p>Choisissez votre jeu et que la soirée commence !</p><div className="chill-games-list"><div className="chill-game-row"><span className="chill-game-icon">⏳</span><span><strong>Time’s Up</strong><small>Faites deviner un maximum de mots en équipe, en trois manches.</small></span><b className="chill-game-status">Nouveau</b></div></div></section></div>}
+    {chillOpen && <div className="chill-modal-backdrop" role="presentation" onClick={() => setChillOpen(false)}><section className="chill-modal" role="dialog" aria-modal="true" aria-labelledby="chill-modal-title" onClick={event => event.stopPropagation()}><button type="button" className="chill-modal-close" aria-label="Fermer" onClick={() => setChillOpen(false)}>×</button><span className="zouk-overline">03 — TRANQUILLOU</span><h2 id="chill-modal-title">Le coin <em>chill</em> ☼</h2><p>Choisissez votre jeu et que la soirée commence !</p><div className="chill-games-list"><button type="button" className="chill-game-row chill-game-button" onClick={() => {setTimeSetup(true);setChillOpen(false);}}><span className="chill-game-icon">⏳</span><span><strong>Time’s Up</strong><small>30 secondes par mot · 20 mots par joueur</small></span><b className="chill-game-status">Jouer ↗</b></button></div></section></div>}
+    {timeSetup && <div className="chill-modal-backdrop" onClick={() => setTimeSetup(false)}><section className="chill-modal" role="dialog" aria-modal="true" onClick={e => e.stopPropagation()}><button className="chill-modal-close" onClick={() => setTimeSetup(false)}>×</button><span className="zouk-overline">TIME’S UP</span><h2>Qui joue ce soir ?</h2><p>Ajoute les prénoms, séparés par une virgule. Chacun aura 20 mots à faire deviner.</p><textarea className="timeup-players-input" value={playersText} onChange={e => setPlayersText(e.target.value)} placeholder="Chroma, Alex, Camille, ..."/><button className="timeup-primary" disabled={playersText.split(/[,;\n]/).filter(x=>x.trim()).length < 2} onClick={startTimeUp}>Lancer la partie</button></section></div>}
+    {gamePhase !== "setup" && <div className="chill-modal-backdrop"><section className="chill-modal timeup-modal" role="dialog" aria-modal="true">
+      {gamePhase === "ready" && <><span className="zouk-overline">À TON TOUR</span><h2>{players[turnIndex]}</h2><p>Prends le téléphone, puis lance tes 20 mots.</p><button className="timeup-primary" onClick={() => {setGamePhase("play");setSeconds(30);}}>C’est parti !</button></>}
+      {gamePhase === "play" && <><span className="zouk-overline">JOUEUR {turnIndex+1}/{players.length} · MOT {wordIndex+1}/20</span><h2>{players[turnIndex]}</h2><div className="timeup-clock">00:{String(seconds).padStart(2,"0")}</div><div className="timeup-word">{words[wordIndex]}</div><p>Fais deviner le mot avant la fin du temps !</p><button className="timeup-primary" onClick={() => {setScore(v => ({...v,[players[turnIndex]]:v[players[turnIndex]]+1}));if(wordIndex>=19)setGamePhase("pass");else {setWordIndex(i=>i+1);setSeconds(30);}}}>Mot trouvé ✓</button><button className="timeup-skip" onClick={() => {if(wordIndex>=19)setGamePhase("pass");else {setWordIndex(i=>i+1);setSeconds(30);}}}>Passer ce mot</button></>}
+      {gamePhase === "pass" && <><span className="zouk-overline">FIN DES 20 MOTS</span><h2>Bien joué {players[turnIndex]} !</h2><p>Tu as fait deviner <strong>{score[players[turnIndex]] || 0} mots</strong>.</p><button className="timeup-primary" onClick={nextPlayer}>{turnIndex+1 < players.length ? `Passer le téléphone à ${players[turnIndex+1]}` : "Voir les résultats"}</button></>}
+      {gamePhase === "results" && <><span className="zouk-overline">RÉSULTATS FINAUX</span><h2>Le classement 🏆</h2><div className="timeup-results">{[...players].sort((a,b)=>score[b]-score[a]).map((name,i)=><div className="timeup-result-row" key={name}><strong>{i+1}. {name}</strong><b>{score[name]} mots</b></div>)}</div><button className="timeup-primary" onClick={() => {setGamePhase("setup");setPlayersText("");setChillOpen(true);}}>Terminer</button></>}
+    </section></div>}
     <section className="zouk-manifesto" id="esprit"><span>🍻</span><div><span className="zouk-overline">LA PHILOSOPHIE MAISON</span><h2>Pas besoin d’occasion.<br/><em>Juste d’être ensemble.</em></h2></div><p>De la bonne humeur, des classiques musicaux et des souvenirs à fabriquer. Bienvenue dans la Zoukerie.</p></section>
     <footer className="zouk-footer"><span>LA ZOUKERIE</span><span>FAIT AVEC ♥ POUR LES COPAINS</span></footer>
   </main>;
