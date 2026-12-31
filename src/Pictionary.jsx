@@ -45,7 +45,9 @@ export default function Pictionary({ words, onClose }) {
       }
       if (message.type === 'clear') clearCanvas();
       if (message.type === 'chat') setRoom(current => current ? { ...current, chat: [...(current.chat || []), message.entry].slice(-60) } : current);
-      if (message.type === 'round') { setRoom(current => current ? { ...current, ...message.room } : current); clearCanvas(); }
+        if (message.type === 'round') {
+            setRoom(current => current ? { ...current, ...message.room } : current);
+        }
     };
     ws.onerror = () => setError('Connexion impossible au salon. Vérifie la configuration du Worker Pictionary.');
     ws.onclose = () => setSocketStatus('closed');
