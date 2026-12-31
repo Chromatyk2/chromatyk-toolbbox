@@ -111,6 +111,7 @@ function InstallZoukerieButton() {
 }
 
 function ZoukerieHome() {
+  const [chillOpen, setChillOpen] = useState(false);
   return <main className="zouk-page">
     <nav className="zouk-nav">
       <a className="zouk-nav-logo" href="/zoukerie/"><img src="/assets/la-zoukerie-logo.png" alt="La Zoukerie"/><span>la zoukerie</span></a>
@@ -136,9 +137,10 @@ function ZoukerieHome() {
       <div className="zouk-activity-grid">
         <a href="/zoukerie/blindtest/" className="zouk-activity music-card"><div className="zouk-activity-top"><span>01 — À L’OREILLE</span><span className="zouk-mini-icon">♫</span></div><div className="zouk-illustration music-illustration"><span className="zouk-disc disc-one"></span><span className="zouk-disc disc-two"></span><span className="zouk-mic">🎤</span><i>♪</i><b>♫</b></div><h3>Blindtest</h3><p>Les intros cultes, les refrains qu’on hurle et les réponses données beaucoup trop vite.</p><span className="zouk-coming">Ouvrir le carnet de scores ↗</span></a>
         <a href="/zoukerie/flechettes/" className="zouk-activity darts-card"><div className="zouk-activity-top"><span>02 — À LA CIBLE</span><span className="zouk-mini-icon">✳</span></div><div className="zouk-illustration darts-illustration"><div className="zouk-board"><i></i><b>🎯</b></div><span className="zouk-dart dart-a">➤</span><span className="zouk-dart dart-b">➤</span></div><h3>Fléchettes</h3><p>Un peu d’adresse, beaucoup de mauvaise foi et toujours une revanche à prendre.</p><span className="zouk-coming">Préparer une partie ↗</span></a>
-        <article className="zouk-activity chill-card"><div className="zouk-activity-top"><span>03 — TRANQUILLOU</span><span className="zouk-mini-icon">☼</span></div><div className="zouk-illustration chill-illustration"><span className="zouk-beer">🍺</span><span className="zouk-stars">✦ ✧ ✦</span><span className="zouk-heart">♥</span></div><h3>Le coin chill</h3><p>Des jeux, des petits défis et de quoi faire durer les soirées entre amis.</p><span className="zouk-coming">Installe-toi, ça arrive</span></article>
+        <button type="button" className="zouk-activity chill-card chill-card-button" onClick={() => setChillOpen(true)}><div className="zouk-activity-top"><span>03 — TRANQUILLOU</span><span className="zouk-mini-icon">☼</span></div><div className="zouk-illustration chill-illustration"><span className="zouk-beer">🍺</span><span className="zouk-stars">✦ ✧ ✦</span><span className="zouk-heart">♥</span></div><h3>Le coin chill</h3><p>Des jeux, des petits défis et de quoi faire durer les soirées entre amis.</p><span className="zouk-coming">Découvrir les jeux ↗</span></button>
       </div>
     </section>
+    {chillOpen && <div className="chill-modal-backdrop" role="presentation" onClick={() => setChillOpen(false)}><section className="chill-modal" role="dialog" aria-modal="true" aria-labelledby="chill-modal-title" onClick={event => event.stopPropagation()}><button type="button" className="chill-modal-close" aria-label="Fermer" onClick={() => setChillOpen(false)}>×</button><span className="zouk-overline">03 — TRANQUILLOU</span><h2 id="chill-modal-title">Le coin <em>chill</em> ☼</h2><p>Choisissez votre jeu et que la soirée commence !</p><div className="chill-games-list"><div className="chill-game-row"><span className="chill-game-icon">🎭</span><span><strong>Time’s Up</strong><small>Faites deviner un maximum de mots en équipe, en trois manches.</small></span><b className="chill-game-status">Nouveau</b></div></div></section></div>}
     <section className="zouk-manifesto" id="esprit"><span>🍻</span><div><span className="zouk-overline">LA PHILOSOPHIE MAISON</span><h2>Pas besoin d’occasion.<br/><em>Juste d’être ensemble.</em></h2></div><p>De la bonne humeur, des classiques musicaux et des souvenirs à fabriquer. Bienvenue dans la Zoukerie.</p></section>
     <footer className="zouk-footer"><span>LA ZOUKERIE</span><span>FAIT AVEC ♥ POUR LES COPAINS</span></footer>
   </main>;

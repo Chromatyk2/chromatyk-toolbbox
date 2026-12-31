@@ -467,3 +467,13 @@ footer{padding:20px 9%;border-top:2px solid #17151a;display:flex;align-items:cen
 .zouk-welcome > .zoukerie-install-placement { order:0; width:100%; margin:0 0 18px; }
 .zouk-welcome > .zouk-welcome-copy { order:1; }
 .zouk-welcome > .zouk-welcome-art { order:2; }
+
+/* Coin chill : accès à la liste des jeux */
+.chill-card-button{width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
+.chill-card-button:hover{transform:translateY(-4px);box-shadow:0 16px 34px #536e5c16}
+.chill-modal-backdrop{position:fixed;inset:0;z-index:1000;background:#26352dcc;display:grid;place-items:center;padding:18px;backdrop-filter:blur(5px)}
+.chill-modal{position:relative;width:min(100%,520px);max-height:min(85vh,700px);overflow:auto;background:#fffaf2;border:1px solid #e9e2d6;border-radius:26px;padding:30px;box-shadow:0 24px 80px #17251d40}
+.chill-modal-close{position:absolute;right:17px;top:13px;border:0;background:#f1e9df;color:#607666;width:36px;height:36px;border-radius:50%;font-size:25px;cursor:pointer}
+.chill-modal h2{font:600 34px Fredoka,sans-serif;color:#526e5d;margin:8px 0}.chill-modal h2 em{color:#c28b62}.chill-modal>p{color:#839186;font-size:13px;margin:0 0 22px}
+.chill-games-list{display:grid;gap:10px}.chill-game-row{display:flex;align-items:center;gap:13px;padding:15px;background:#f7eee5;border:1px solid #eadfd1;border-radius:16px}.chill-game-icon{width:44px;height:44px;display:grid;place-items:center;background:#fffaf2;border-radius:13px;font-size:23px;flex:none}.chill-game-row>span:nth-child(2){display:grid;gap:4px;min-width:0;flex:1}.chill-game-row strong{font:600 17px Fredoka,sans-serif;color:#526e5d}.chill-game-row small{font-size:11px;line-height:1.45;color:#839186}.chill-game-status{font-size:9px;letter-spacing:.5px;text-transform:uppercase;background:#e2eee2;color:#63866b;padding:6px 8px;border-radius:20px;white-space:nowrap}
+@media(max-width:520px){.chill-modal{padding:25px 20px;border-radius:22px}.chill-modal h2{font-size:29px}.chill-game-row{align-items:flex-start}.chill-game-status{margin-top:3px}}
