@@ -1,16 +1,16 @@
 import React, { useEffect, useRef, useState } from "react";
 import "./radar.css";
 
-const GENERATION_RANGES = {
-  "1g": [1, 151],
-  "2g": [152, 251],
-  "3g": [252, 386],
-  "4g": [387, 493],
-  "5g": [494, 649],
-  "6g": [650, 721],
-  "7g": [722, 809],
-  "8g": [810, 905],
-  "9g": [906, 1025],
+const GENERATION_LIMITS = {
+  "1g": 185,
+  "2g": 106,
+  "3g": 137,
+  "4g": 107,
+  "5g": 166,
+  "6g": 75,
+  "7g": 92,
+  "8g": 98,
+  "9g": 120,
 };
 
 function normalizeGeneration(value) {
@@ -43,7 +43,7 @@ function loadHistory() {
       ? value.filter(item =>
           item &&
           Number.isInteger(item.id) &&
-          GENERATION_RANGES[item.generation]
+          GENERATION_LIMITS[item.generation]
         )
       : [];
   } catch {
@@ -52,7 +52,7 @@ function loadHistory() {
 }
 
 function chooseUnusedPokemon(generation, history) {
-  const [first, last] = GENERATION_RANGES[generation];
+  const limit = GENERATION_LIMITS[generation];
   const used = new Set(
     history
       .filter(item => item.generation === generation)
@@ -60,7 +60,7 @@ function chooseUnusedPokemon(generation, history) {
   );
   const available = [];
 
-  for (let id = first; id <= last; id += 1) {
+  for (let id = 1; id <= limit; id += 1) {
     if (!used.has(id)) available.push(id);
   }
 
@@ -114,7 +114,7 @@ export default function PokemonRadar() {
     // réserver le même Pokémon avant le prochain rendu React.
     if (phaseRef.current === "scan" || phaseRef.current === "silhouette") return;
 
-    if (!GENERATION_RANGES[generation]) {
+    if (!GENERATION_LIMITS[generation]) {
       console.warn("PokéRadar : génération inconnue", generation);
       return;
     }
