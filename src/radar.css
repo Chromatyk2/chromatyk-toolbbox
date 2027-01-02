@@ -1,94 +1,246 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700;900&display=swap');
-.radar-page{min-height:100vh;padding:35px 7% 22px;background:radial-gradient(ellipse at 48% 48%,#ff91b9 0,transparent 42%),linear-gradient(145deg,#f65b9c,#ed4e91 58%,#f67cae);color:#17151a;font-family:"DM Sans",Arial,sans-serif;position:relative;overflow:hidden}
-.radar-page:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.1;background-image:repeating-linear-gradient(0deg,transparent 0 3px,#17151a 4px)}
-.radar-header{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:2px solid #17151a;padding-bottom:22px;position:relative;z-index:1}
-.radar-kicker{font-size:10px;font-weight:900;letter-spacing:2px}.radar-header h1{font:clamp(42px,6vw,72px)/.95 "Archivo Black",Impact;margin:12px 0 7px;letter-spacing:-3px;text-shadow:3px 3px #fff}.radar-header h1 span{color:#a8ff55;text-shadow:3px 3px #17151a}.radar-header p{margin:0;font-size:13px;font-weight:700}
-.radar-home{padding:12px 15px;border:2px solid #17151a;background:#a8ff55;border-radius:5px;font-size:10px;font-weight:900;letter-spacing:1px;box-shadow:4px 4px #17151a;white-space:nowrap}
-.radar-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:30px;align-items:center;max-width:1180px;margin:42px auto 30px}
-.radar-console{background:#17151a;border:4px solid #fff;border-radius:16px;padding:15px;box-shadow:9px 9px #17151a,0 0 0 2px #17151a;min-width:0}
-.radar-console-top,.radar-console-bottom{display:flex;justify-content:space-between;gap:10px;color:#a8ff55;font-size:9px;font-weight:900;letter-spacing:1.3px}.radar-console-top{padding:2px 3px 12px}.radar-console-top i{display:inline-block;width:7px;height:7px;background:#a8ff55;border-radius:50%;margin-right:7px;box-shadow:0 0 8px #a8ff55}
-.radar-screen{aspect-ratio:1/1;max-height:520px;position:relative;overflow:hidden;border:2px solid #70f4ce;border-radius:50%;background:radial-gradient(circle,#155e53 0,#073b38 48%,#062421 100%);box-shadow:inset 0 0 40px #00ffd055,0 0 22px #70f4ce44;margin:auto;width:min(100%,520px)}
-.radar-grid-lines{position:absolute;inset:0;opacity:.24;background-image:linear-gradient(#70f4ce 1px,transparent 1px),linear-gradient(90deg,#70f4ce 1px,transparent 1px);background-size:10% 10%;border-radius:50%}
-.radar-ring{position:absolute;border:1px solid #70f4ce66;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}.ring-a{width:33%;height:33%}.ring-b{width:66%;height:66%}.ring-c{width:98%;height:98%}
-.radar-cross{position:absolute;background:#70f4ce55}.cross-h{height:1px;left:0;right:0;top:50%}.cross-v{width:1px;top:0;bottom:0;left:50%}
-.radar-sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0deg,transparent 285deg,#70f4ce08 320deg,#70f4ce44 355deg,#70f4ceaa 360deg);animation:radar-spin 2.2s linear infinite;opacity:0}.is-scanning .radar-sweep{opacity:1}
-@keyframes radar-spin{to{transform:rotate(360deg)}}
-.radar-blip{position:absolute;width:9px;height:9px;border-radius:50%;background:#a8ff55;box-shadow:0 0 12px #a8ff55;opacity:.4}.blip-one{left:31%;top:28%}.blip-two{right:25%;top:42%}.blip-three{left:58%;bottom:23%}.is-scanning .radar-blip{animation:blip 1s ease-in-out infinite alternate}.blip-two{animation-delay:.3s}.blip-three{animation-delay:.6s}
-@keyframes blip{to{opacity:1;transform:scale(1.7)}}
-.radar-center-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:10px;font-weight:900;letter-spacing:2px;color:#a8ff55;text-shadow:0 0 10px #70f4ce;white-space:nowrap}
-.pokemon-reveal{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:#052d2bd9;animation:reveal-pop .45s ease-out}.pokemon-reveal img{width:60%;height:68%;object-fit:contain;image-rendering:auto;filter:drop-shadow(0 0 14px #a8ff55)}.pokemon-reveal span{font-size:10px;letter-spacing:2px;color:#a8ff55;font-weight:900}
-@keyframes reveal-pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
-.radar-console-bottom{padding:13px 3px 2px;font-size:8px}.radar-live{color:#fff}
-.radar-side{display:flex;flex-direction:column;gap:14px}.radar-side-label{font-size:10px;font-weight:900;letter-spacing:2px}.radar-result{background:#fff6f9;border:2px solid #17151a;border-radius:9px;padding:20px;box-shadow:6px 6px #17151a;min-height:190px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.radar-result-label{font-size:9px;font-weight:900;letter-spacing:1.5px}.radar-number{font:clamp(36px,5vw,58px) "Archivo Black",Impact;color:#ed4e91;text-shadow:2px 2px #17151a;margin:15px 0 8px}.radar-empty-icon{font:75px "Archivo Black",Impact;color:#a8ff55;text-shadow:3px 3px #17151a;line-height:1;margin:12px 0}.radar-result-text{font-size:12px;font-weight:700}
-.radar-button{width:100%;padding:18px 15px;border:2px solid #17151a;border-radius:6px;background:#a8ff55;color:#17151a;font:16px "Archivo Black",Impact;letter-spacing:.5px;box-shadow:5px 5px #17151a;cursor:pointer;transition:.15s}.radar-button:hover:not(:disabled){transform:translate(2px,2px);box-shadow:3px 3px #17151a}.radar-button:disabled{opacity:.7;cursor:wait}.radar-button span{margin-left:8px}.radar-hint{font-size:10px;font-weight:600;line-height:1.5}.radar-count{display:flex;align-items:center;justify-content:space-between;border-top:2px solid #17151a;padding-top:12px;font-size:9px;font-weight:900;letter-spacing:1.2px}.radar-count b{font:25px "Archivo Black",Impact}
-.radar-footer{border-top:2px solid #17151a;padding:17px 0 0;display:flex;justify-content:space-between;gap:15px;font-size:9px;font-weight:900;letter-spacing:1.3px}.radar-footer span{color:#fff}
-@media(max-width:800px){.radar-page{padding:25px 5%}.radar-header{align-items:flex-start;flex-direction:column}.radar-layout{grid-template-columns:1fr;margin:25px auto}.radar-screen{width:min(100%,460px)}.radar-footer{flex-direction:column}.radar-console-bottom{font-size:7px}}
 
-/* PokéRadar: prairie nocturne / ambiance Pokémon */
-.radar-page{background:#07112f url("/assets/pokemon-night.webp") center center/cover fixed no-repeat;color:#eff8ff;padding:32px 7% 22px}
-.radar-page:before{opacity:.22;background:linear-gradient(180deg,#06102b66,#07112f99 60%,#03091dcc),repeating-linear-gradient(0deg,transparent 0 3px,#8cecff12 4px)}
-.radar-header{border-color:#68d9ff99}
-.radar-kicker{color:#8cecff}
-.radar-header h1{color:#fff;text-shadow:0 3px 0 #163c83,3px 5px 0 #07112f;letter-spacing:-2px}
-.radar-header h1 span{color:#ffdc68;text-shadow:3px 4px 0 #7a3a8b}
-.radar-header p{color:#d5e8ff}
-.radar-header-actions{display:flex;align-items:center;gap:12px}
-.radar-home,.sound-toggle{padding:12px 15px;border:2px solid #9deaff;background:#102d5bdc;color:#eafaff;border-radius:7px;font-size:10px;font-weight:900;letter-spacing:1px;box-shadow:4px 4px #07112f;white-space:nowrap;cursor:pointer}
-.sound-toggle{border-color:#ffdc68;color:#ffdc68}.sound-toggle.sound-enabled{background:#254f70}
-.radar-layout{margin-top:38px}
-.radar-console{background:linear-gradient(145deg,#102c51f2,#08172ff5);border:3px solid #8cecff;border-radius:22px;box-shadow:0 0 0 3px #10264b,9px 10px 0 #03091d,0 0 35px #31c9ff35;padding:16px}
-.radar-console-top,.radar-console-bottom{color:#9beaff;letter-spacing:1.1px}
-.radar-console-top i{background:#ffdc68;box-shadow:0 0 10px #ffdc68}
-.radar-screen{background:radial-gradient(circle,#154c66 0,#0a2b48 50%,#061a34 100%);border:2px solid #8cecff;box-shadow:inset 0 0 45px #28c7ff33,0 0 22px #38caff55}
-.radar-grid-lines{opacity:.18;background-image:linear-gradient(#8cecff 1px,transparent 1px),linear-gradient(90deg,#8cecff 1px,transparent 1px)}
-.radar-ring{border-color:#8cecff55}
-.radar-cross{background:#8cecff44}
-.radar-sweep{background:conic-gradient(from 0deg,transparent 0deg,transparent 285deg,#5fffd508 320deg,#5fffd544 355deg,#a8ffdbbb 360deg)}
-.radar-blip{background:#ffdc68;box-shadow:0 0 12px #ffdc68}
-.radar-center-mark{color:#ffdc68;text-shadow:0 0 12px #55e7ff}
-.pokemon-reveal{background:#071d35e8}.pokemon-reveal img{filter:drop-shadow(0 0 16px #a5f8ff);image-rendering:pixelated}
-.pokemon-reveal span{color:#ffdc68;text-shadow:0 1px 5px #000}
-.radar-live{color:#ffdc68}
-.radar-side-label{color:#9beaff}
-.radar-result{background:linear-gradient(145deg,#f6fbff,#dceeff);border:2px solid #8cecff;border-radius:12px;box-shadow:6px 6px #06132b;color:#11243e}
-.radar-number{color:#2163a0;text-shadow:2px 2px #8cecff}
-.radar-empty-icon{color:#ffdc68;text-shadow:3px 3px #1a3e68}
-.radar-button{background:linear-gradient(180deg,#ffe88a,#ffbd45);border:2px solid #fff0b0;color:#142747;box-shadow:5px 5px #06132b;font-size:15px}
-.radar-button:hover:not(:disabled){filter:brightness(1.08);box-shadow:3px 3px #06132b}
-.radar-hint{color:#d7eaff;text-shadow:0 1px 3px #06132b}
-.radar-count{border-color:#8cecff99;color:#e9f8ff}.radar-count b{color:#ffdc68}
-.radar-footer{border-color:#8cecff99;color:#d9f4ff}.radar-footer span{color:#ffdc68}
-@media(max-width:800px){.radar-header-actions{flex-wrap:wrap}.radar-home,.sound-toggle{font-size:9px}}
+.radar-page.radar-simple {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: clamp(18px, 3vw, 46px);
+  color: #eaf8ff;
+  font-family: "DM Sans", Arial, sans-serif;
+  background: #061329 url("/assets/pokemon-night.webp") center / cover fixed no-repeat;
+}
+.radar-page.radar-simple::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 48% 48%, #0c4770aa, transparent 55%), linear-gradient(180deg, #04102655, #02081799);
+}
+.radar-simple-layout {
+  position: relative;
+  z-index: 1;
+  width: min(1320px, 100%);
+  min-height: calc(100vh - clamp(36px, 6vw, 92px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 310px);
+  align-items: center;
+  gap: clamp(22px, 4vw, 58px);
+}
+.radar-simple-console {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.radar-simple-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(680px, 100%);
+  color: #e9fbff;
+  font: 22px "Archivo Black", Impact, sans-serif;
+  letter-spacing: 2px;
+  text-shadow: 0 0 14px #37caff99;
+}
+.radar-simple-heading small {
+  margin-left: auto;
+  color: #9bdcf5;
+  font: 800 9px "DM Sans", Arial, sans-serif;
+  letter-spacing: 1.5px;
+}
+.radar-status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #72f6cf;
+  box-shadow: 0 0 12px #72f6cf;
+}
+.radar-simple-screen {
+  position: relative;
+  width: min( min(66vh, 680px), 100% );
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 2px solid #79e7ff;
+  border-radius: 50%;
+  background: radial-gradient(circle, #124d68 0%, #092b4c 48%, #04162e 100%);
+  box-shadow: 0 0 0 8px #0a274caa, 0 0 45px #28caff66, inset 0 0 50px #4bdcff33;
+}
+.radar-simple-grid {
+  position: absolute;
+  inset: 0;
+  opacity: .2;
+  background-image: linear-gradient(#8cecff 1px, transparent 1px), linear-gradient(90deg, #8cecff 1px, transparent 1px);
+  background-size: 7.5% 7.5%;
+  mask-image: radial-gradient(circle, #000 48%, transparent 72%);
+}
+.radar-simple-orbit {
+  position: absolute;
+  left: 50%; top: 50%;
+  border: 1px solid #8cecff55;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.orbit-one { width: 35%; height: 35%; }
+.orbit-two { width: 65%; height: 65%; }
+.orbit-three { width: 92%; height: 92%; }
+.radar-simple-sweep {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent 0deg, transparent 286deg, #61ffe908 315deg, #61ffe955 350deg, #b9fff0aa 360deg);
+  animation: radar-simple-rotate 3.2s linear infinite;
+  opacity: .9;
+}
+@keyframes radar-simple-rotate { to { transform: rotate(360deg); } }
+.radar-simple-console.phase-idle .radar-simple-sweep { opacity: .35; }
+.radar-simple-cross { position: absolute; background: #8cecff44; }
+.cross-horizontal { left: 8%; right: 8%; top: 50%; height: 1px; }
+.cross-vertical { top: 8%; bottom: 8%; left: 50%; width: 1px; }
+.radar-simple-pokemon {
+  position: absolute;
+  z-index: 2;
+  left: 50%; top: 48%;
+  width: 48%; height: 48%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  transform: translate(-50%, -50%);
+}
+.radar-simple-pokemon.is-silhouette {
+  filter: brightness(0) saturate(0) drop-shadow(0 0 12px #d6faff);
+  animation: radar-silhouette-in .5s ease-out both;
+}
+.radar-simple-pokemon.is-revealed {
+  filter: drop-shadow(0 0 20px #8dfaff);
+  animation: radar-pokemon-reveal .75s cubic-bezier(.16, 1, .3, 1) both;
+}
+@keyframes radar-silhouette-in {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(.55); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+@keyframes radar-pokemon-reveal {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.7); filter: brightness(0) drop-shadow(0 0 0 transparent); }
+  55% { opacity: 1; filter: brightness(2.2) drop-shadow(0 0 28px #fff); }
+  100% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: drop-shadow(0 0 20px #8dfaff); }
+}
+.radar-simple-idle, .radar-simple-message {
+  position: absolute;
+  z-index: 3;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  color: #c8f7ff;
+  font-size: clamp(10px, 1.1vw, 14px);
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-shadow: 0 0 12px #5feaff;
+  white-space: nowrap;
+}
+.radar-simple-message { top: 83%; color: #ffdf79; letter-spacing: 2px; }
+.phase-scan .radar-simple-screen { animation: radar-screen-pulse .8s ease-in-out infinite alternate; }
+@keyframes radar-screen-pulse { to { box-shadow: 0 0 0 8px #0a274caa, 0 0 65px #28caff99, inset 0 0 65px #4bdcff66; } }
+.radar-simple-reveal-label {
+  position: absolute;
+  z-index: 4;
+  left: 50%; bottom: 10%;
+  transform: translateX(-50%);
+  padding: 7px 12px;
+  border: 1px solid #ffdf79;
+  border-radius: 4px;
+  background: #061a32dd;
+  color: #ffdf79;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  box-shadow: 0 0 15px #ffdf7944;
+}
+.radar-simple-result {
+  color: #ffdf79;
+  font: 18px "Archivo Black", Impact, sans-serif;
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 12px #ffdf7966;
+}
+.radar-simple-history {
+  align-self: center;
+  max-height: min(680px, 78vh);
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #75ddff99;
+  border-radius: 14px;
+  background: linear-gradient(160deg, #0d2b4de8, #06152ded);
+  box-shadow: 0 12px 40px #0008, 0 0 22px #35caff22;
+  backdrop-filter: blur(8px);
+}
+.radar-simple-history header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 18px;
+  border-bottom: 1px solid #8cecff44;
+}
+.radar-simple-history header span {
+  color: #8cecff;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 1.6px;
+}
+.radar-simple-history h2 {
+  margin: 5px 0 0;
+  color: #f2fbff;
+  font: 20px "Archivo Black", Impact, sans-serif;
+}
+.radar-simple-history header b {
+  display: grid;
+  place-items: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 50px;
+  background: #ffdf79;
+  color: #10233c;
+  font: 14px "Archivo Black", Impact, sans-serif;
+}
+.radar-simple-history-list {
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.radar-simple-history-entry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 58px;
+  padding: 7px 9px;
+  border: 1px solid #8cecff33;
+  border-radius: 8px;
+  background: #dff4ff0d;
+}
+.radar-simple-history-entry img {
+  width: 44px; height: 44px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 0 5px #8cecff66);
+}
+.radar-simple-history-entry div { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.radar-simple-history-entry strong { color: #f3fbff; font-size: 11px; letter-spacing: .5px; }
+.radar-simple-history-entry small { color: #9bc4dd; font-size: 9px; }
+.radar-simple-history-empty { margin: auto; padding: 30px 16px; color: #a9c8dc; font-size: 12px; line-height: 1.6; text-align: center; }
 
-.history-toggle{padding:12px 15px;border:2px solid #9deaff;background:#102d5bdc;color:#eafaff;border-radius:7px;font-size:10px;font-weight:900;letter-spacing:1px;box-shadow:4px 4px #07112f;white-space:nowrap;cursor:pointer}
-.history-toggle b{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:5px;border-radius:20px;background:#ffdc68;color:#142747}
-.history-backdrop{position:fixed;z-index:10000;inset:0;background:#020817a8;backdrop-filter:blur(4px);display:flex;justify-content:flex-end;animation:history-fade .2s ease-out}
-@keyframes history-fade{from{opacity:0}to{opacity:1}}
-.history-drawer{width:min(440px,92vw);height:100%;display:flex;flex-direction:column;background:linear-gradient(160deg,#102c51,#07152d 70%);border-left:3px solid #8cecff;box-shadow:-15px 0 45px #02081799;padding:24px 20px 16px;color:#eff8ff;animation:drawer-in .25s ease-out}
-@keyframes drawer-in{from{transform:translateX(35px);opacity:.6}to{transform:translateX(0);opacity:1}}
-.history-drawer-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #8cecff55;padding-bottom:17px}
-.history-drawer-kicker{font-size:9px;letter-spacing:2px;font-weight:900;color:#8cecff}
-.history-drawer-head h2{font:25px "Archivo Black",Impact;margin:8px 0 0}.history-drawer-head h2 span{color:#ffdc68}
-.history-close{width:38px;height:38px;border:1px solid #8cecff;border-radius:50%;background:#173a60;color:#fff;font-size:27px;line-height:1;cursor:pointer}
-.history-drawer-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px 0}
-.history-drawer-actions button{padding:12px 8px;border:2px solid #ffdc68;border-radius:6px;background:#ffdc68;color:#142747;font-size:10px;font-weight:900;letter-spacing:.8px;cursor:pointer;box-shadow:3px 3px #020817}
-.history-drawer-actions .reset-history{background:#173a60;color:#ffb5c5;border-color:#ff8da8}
-.history-drawer-actions button:disabled{opacity:.35;cursor:not-allowed;box-shadow:none}
-.history-list{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:2px 4px 12px 0}
-.history-entry{display:flex;align-items:center;gap:12px;min-height:70px;padding:8px 10px;background:#eaf5ff;border:1px solid #8cecff;border-radius:8px;color:#122844}
-.history-entry img{width:52px;height:52px;object-fit:contain;image-rendering:pixelated;background:#d7eaff;border-radius:6px}
-.history-entry-info{display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}.history-entry-info b{font-size:10px;letter-spacing:.5px}.history-entry-info small{font-size:10px;color:#526a83}
-.history-entry-index{font:12px "Archivo Black",Impact;color:#276b9a}
-.history-empty{margin:auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;color:#d9ecff}.history-empty span{font-size:48px;color:#ffdc68}.history-empty b{font-size:13px}.history-empty small{font-size:11px;color:#9ebbd8}
-.history-drawer-foot{border-top:1px solid #8cecff55;padding-top:13px;text-align:center;color:#8cecff;font-size:8px;font-weight:900;letter-spacing:1.2px}
-@media(max-width:800px){.radar-header-actions{gap:8px}.history-toggle{font-size:8px;padding:10px}.history-drawer{padding:20px 14px 12px}}
-
-/* Confirmation intégrée : évite window.confirm, non pris en charge de façon fiable dans OBS. */
-.radar-confirm-backdrop{position:fixed;z-index:11000;inset:0;display:grid;place-items:center;padding:20px;background:#020817cc;backdrop-filter:blur(5px)}
-.radar-confirm{width:min(420px,92vw);padding:24px;background:linear-gradient(160deg,#102c51,#07152d);border:2px solid #ff8da8;border-radius:10px;box-shadow:0 18px 55px #000b;color:#eff8ff}
-.radar-confirm-kicker{font-size:9px;font-weight:900;letter-spacing:2px;color:#ff8da8}
-.radar-confirm h2{margin:10px 0;font:22px "Archivo Black",Impact}
-.radar-confirm p{font-size:12px;line-height:1.6;color:#c5d8ed}
-.radar-confirm-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;flex-wrap:wrap}
-.radar-confirm-actions button{padding:11px 13px;border:1px solid #8cecff;border-radius:5px;background:#173a60;color:#eff8ff;font-size:10px;font-weight:900;cursor:pointer}
-.radar-confirm-actions .radar-confirm-danger{border-color:#ff8da8;background:#ff8da8;color:#142747}
+@media (max-width: 850px) {
+  .radar-page.radar-simple { padding: 18px; }
+  .radar-simple-layout { min-height: auto; grid-template-columns: 1fr; gap: 26px; padding: 10px 0; }
+  .radar-simple-screen { width: min(68vh, 560px, 100%); }
+  .radar-simple-history { max-height: 260px; min-height: 160px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .radar-simple-sweep, .radar-simple-pokemon, .radar-simple-screen { animation-duration: .01ms !important; }
+}
