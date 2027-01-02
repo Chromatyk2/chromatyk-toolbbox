@@ -90,7 +90,7 @@ export default function PokemonRadar() {
           <div className="radar-event-history-list">
             {!history.length ? <p className="radar-event-empty">Les Pokémon détectés apparaîtront ici.</p> : history.map((entry, index) => (
               <div className="radar-event-entry" key={`${entry.date}-${index}`}>
-                <img src={`/sprites/${entry.generation}/${entry.id}.png`} alt="" onError={event => { event.currentTarget.style.visibility = "hidden"; }} />
+                <img src={`/sprites/${entry.generation}/Pokemon (${entry.id}).png`} alt="" onError={event => { event.currentTarget.style.visibility = "hidden"; }} />
                 <div><strong>N° {String(entry.id).padStart(3, "0")}</strong><small>{entry.generation.toUpperCase()} · {new Date(entry.date).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}</small></div>
               </div>
             ))}
