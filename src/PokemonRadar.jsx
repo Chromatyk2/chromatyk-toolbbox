@@ -56,7 +56,7 @@ export default function PokemonRadar() {
       if (!max) { console.error("Génération inconnue :", gen, data); return; }
 
       const number = Math.floor(Math.random() * max) + 1;
-      const imagePath = `/sprites/${gen}/${number}.png`;
+        const imagePath = `/sprites/${gen}/Pokemon (${number}).png`;
       console.log("Génération :", gen);
       console.log("Pokémon tiré :", number);
       console.log("Sprite :", imagePath);
