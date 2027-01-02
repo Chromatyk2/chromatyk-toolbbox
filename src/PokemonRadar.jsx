@@ -13,7 +13,11 @@ function loadHistory() {
   try {
     const value = JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]");
     return Array.isArray(value)
-      ? value.filter(item => item && Number.isInteger(item.id) && GENERATION_LIMITS[item.generation])
+      ? value.filter(item =>
+          item &&
+          Number.isInteger(item.id) &&
+          GENERATION_LIMITS[item.generation]
+        )
       : [];
   } catch {
     return [];
@@ -22,35 +26,45 @@ function loadHistory() {
 
 function chooseUnusedPokemon(generation, history) {
   const max = GENERATION_LIMITS[generation];
-  const used = new Set(history.filter(item => item.generation === generation).map(item => item.id));
+  const used = new Set(
+    history
+      .filter(item => item.generation === generation)
+      .map(item => item.id)
+  );
   const available = [];
+
   for (let id = 1; id <= max; id += 1) {
     if (!used.has(id)) available.push(id);
   }
+
   if (!available.length) return null;
   return available[Math.floor(Math.random() * available.length)];
+}
+
+function spritePath(entry) {
+  return `/sprites/${entry.generation}/Pokemon (${entry.id}).png`;
 }
 
 export default function PokemonRadar() {
   const [phase, setPhase] = useState("idle");
   const [current, setCurrent] = useState(null);
   const [history, setHistory] = useState(loadHistory);
-  const [soundOn, setSoundOn] = useState(true);
-  const [historyOpen, setHistoryOpen] = useState(false);
   const [resetConfirmOpen, setResetConfirmOpen] = useState(false);
+
   const timers = useRef([]);
+  const phaseRef = useRef("idle");
+  const historyRef = useRef(history);
   const scanAudio = useRef(null);
   const foundAudio = useRef(null);
-  const historyRef = useRef(history);
-  const phaseRef = useRef(phase);
-  const soundRef = useRef(soundOn);
-
-  useEffect(() => { historyRef.current = history; }, [history]);
-  useEffect(() => { phaseRef.current = phase; }, [phase]);
-  useEffect(() => { soundRef.current = soundOn; }, [soundOn]);
 
   useEffect(() => {
-    try { localStorage.setItem(HISTORY_KEY, JSON.stringify(history)); } catch (error) {
+    historyRef.current = history;
+  }, [history]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
+    } catch (error) {
       console.warn("Impossible de sauvegarder l'historique", error);
     }
   }, [history]);
@@ -60,8 +74,19 @@ export default function PokemonRadar() {
     timers.current = [];
   }
 
+  function playAudio(audioRef, volume) {
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.currentTime = 0;
+    audio.volume = volume;
+    audio.play().catch(() => {});
+  }
+
   function launchScan(generation) {
+    // Verrou synchrone : deux événements Radar rapprochés ne peuvent pas
+    // réserver le même Pokémon avant le prochain rendu React.
     if (phaseRef.current === "scan" || phaseRef.current === "silhouette") return;
+
     if (!GENERATION_LIMITS[generation]) {
       console.warn("PokéRadar : génération inconnue", generation);
       return;
@@ -74,40 +99,51 @@ export default function PokemonRadar() {
     }
 
     clearTimers();
-    const entry = { id, generation, date: new Date().toISOString() };
+
+    const entry = {
+      id,
+      generation,
+      date: new Date().toISOString(),
+    };
+
+    // Réservation immédiate et persistante : le Pokémon est exclu dès
+    // le lancement du scan, pas seulement après la fin de l'animation.
+    const nextHistory = [entry, ...historyRef.current];
+    historyRef.current = nextHistory;
+    setHistory(nextHistory);
+
+    phaseRef.current = "scan";
     setCurrent(entry);
     setPhase("scan");
+    playAudio(scanAudio, 0.25);
 
-    if (soundRef.current && scanAudio.current) {
-      scanAudio.current.currentTime = 0;
-      scanAudio.current.volume = 0.25;
-      scanAudio.current.play().catch(() => {});
-    }
-
-    timers.current.push(window.setTimeout(() => setPhase("silhouette"), SCAN_DURATION));
     timers.current.push(window.setTimeout(() => {
+      phaseRef.current = "silhouette";
+      setPhase("silhouette");
+    }, SCAN_DURATION));
+
+    timers.current.push(window.setTimeout(() => {
+      phaseRef.current = "reveal";
       setPhase("reveal");
-      setHistory(items => [entry, ...items]);
-      if (soundRef.current && foundAudio.current) {
-        foundAudio.current.currentTime = 0;
-        foundAudio.current.volume = 0.25;
-        foundAudio.current.play().catch(() => {});
-      }
+      playAudio(foundAudio, 0.25);
     }, SCAN_DURATION + SILHOUETTE_DURATION));
   }
 
   // Twitchat : l'événement Radar lance toute la séquence.
   useEffect(() => {
-    const handleRadar = (param) => {
+    const handleRadar = param => {
       let data = param.detail?.data;
+
       if (typeof data === "string") {
-        try { data = JSON.parse(data); } catch (error) {
+        try {
+          data = JSON.parse(data);
+        } catch (error) {
           console.error("JSON Radar invalide :", error);
           return;
         }
       }
+
       const generation = String(data?.generation ?? data?.gen ?? "").toLowerCase();
-      console.log("Événement Radar reçu :", data);
       launchScan(generation);
     };
 
@@ -117,106 +153,151 @@ export default function PokemonRadar() {
 
   useEffect(() => () => clearTimers(), []);
 
-  function saveHistory() {
-    const payload = {
-      app: "Chroma Toolbox - PokéRadar",
-      exportedAt: new Date().toISOString(),
-      totalScans: history.length,
-      scans: history,
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = `pokeradar-historique-${new Date().toISOString().slice(0, 10)}.json`;
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    window.setTimeout(() => URL.revokeObjectURL(url), 1500);
-  }
-
   function resetHistory() {
     clearTimers();
-    setHistory([]);
+    phaseRef.current = "idle";
     historyRef.current = [];
+    setHistory([]);
     setCurrent(null);
     setPhase("idle");
-    localStorage.removeItem(HISTORY_KEY);
+    try {
+      localStorage.removeItem(HISTORY_KEY);
+    } catch (error) {
+      console.warn("Impossible de vider l'historique", error);
+    }
     setResetConfirmOpen(false);
   }
 
-  const spritePath = entry => `/sprites/${entry.generation}/${entry.id}.png`;
   const phaseText = {
-    idle: "EN ATTENTE D’UN SIGNAL",
-    scan: "BALAYAGE DE LA ZONE…",
+    idle: "EN ATTENTE DU SIGNAL",
+    scan: "BALAYAGE DE LA ZONE",
     silhouette: "SIGNATURE DÉTECTÉE",
     reveal: "POKÉMON IDENTIFIÉ",
   };
 
-  return <main className="radar-page">
-    <audio ref={scanAudio} src="/assets/audio/radar-scan.wav" preload="auto" />
-    <audio ref={foundAudio} src="/assets/audio/pokemon-found.wav" preload="auto" />
-    <header className="radar-header">
-      <div><div className="radar-kicker">CHROMA TOOLBOX / OUTIL 02</div><h1>POKÉ<span>RADAR</span></h1><p>Un signal. Un Pokémon. Le hasard décide.</p></div>
-      <div className="radar-header-actions">
-        <button className={`sound-toggle ${soundOn ? "sound-enabled" : ""}`} onClick={() => setSoundOn(v => !v)}>{soundOn ? "♫ SON ON" : "♪ SON OFF"}</button>
-        <button className="history-toggle" onClick={() => setHistoryOpen(true)}>☷ HISTORIQUE <b>{history.length}</b></button>
-        <a href="/chroma/" className="radar-home">← RETOUR AU DASHBOARD</a>
-      </div>
-    </header>
+  return (
+    <main className="radar-page">
+      <audio ref={scanAudio} src="/assets/audio/radar-scan.wav" preload="auto" />
+      <audio ref={foundAudio} src="/assets/audio/pokemon-found.wav" preload="auto" />
 
-    <section className="radar-layout">
-      <div className={`radar-console ${phase === "scan" ? "is-scanning" : ""} ${phase === "silhouette" ? "is-silhouette-phase" : ""} ${phase === "reveal" ? "has-result" : ""}`}>
-        <div className="radar-console-top"><span><i /> POKÉDEX · RADAR DE TERRAIN</span><span>SCAN #{String(history.length + ((phase === "scan" || phase === "silhouette") ? 1 : 0)).padStart(3, "0")}</span></div>
-        <div className="radar-screen">
-          <div className="radar-grid-lines" />
-          <div className="radar-ring ring-a" /><div className="radar-ring ring-b" /><div className="radar-ring ring-c" />
-          <div className="radar-cross cross-h" /><div className="radar-cross cross-v" />
-          <div className="radar-sweep" />
-          <span className="radar-blip blip-one" /><span className="radar-blip blip-two" /><span className="radar-blip blip-three" />
-          {current && (phase === "silhouette" || phase === "reveal") && <div className={`pokemon-reveal ${phase === "silhouette" ? "pokemon-silhouette" : "pokemon-full-reveal"}`}>
-            <img src={spritePath(current)} alt={phase === "reveal" ? `Pokémon numéro ${current.id}` : "Silhouette détectée"} onError={e => { e.currentTarget.style.visibility = "hidden"; }} />
-            {phase === "reveal" && <span>SIGNAL IDENTIFIÉ</span>}
-          </div>}
-          <div className={`radar-center-mark ${phase === "silhouette" || phase === "reveal" ? "mark-hidden" : ""}`}>{phaseText[phase]}</div>
+      <section className="radar-workspace">
+        <div className={`radar-console phase-${phase}`}>
+          <div className="radar-screen">
+            <div className="radar-screen-glow" />
+            <div className="radar-grid-lines" />
+            <div className="radar-ring ring-a" />
+            <div className="radar-ring ring-b" />
+            <div className="radar-ring ring-c" />
+            <div className="radar-cross cross-h" />
+            <div className="radar-cross cross-v" />
+            <div className="radar-sweep" />
+            <span className="radar-blip blip-one" />
+            <span className="radar-blip blip-two" />
+            <span className="radar-blip blip-three" />
+            <span className="radar-blip blip-four" />
+
+            {current && (phase === "silhouette" || phase === "reveal") && (
+              <div className={`pokemon-reveal ${phase === "silhouette" ? "pokemon-silhouette" : "pokemon-full-reveal"}`}>
+                <img
+                  src={spritePath(current)}
+                  alt={phase === "reveal" ? `Pokémon numéro ${current.id}` : "Silhouette détectée"}
+                  onError={event => {
+                    event.currentTarget.style.visibility = "hidden";
+                    console.error("Sprite introuvable :", spritePath(current));
+                  }}
+                />
+                {phase === "reveal" && <span>SIGNAL IDENTIFIÉ</span>}
+              </div>
+            )}
+
+            <div className={`radar-center-mark ${phase === "silhouette" || phase === "reveal" ? "mark-hidden" : ""}`}>
+              {phaseText[phase]}
+            </div>
+            <div className="radar-coordinates radar-coordinates-top">CHROMATYK · POKÉRADAR</div>
+            <div className="radar-coordinates radar-coordinates-bottom">
+              {current ? current.generation.toUpperCase() : "9 GÉNÉRATIONS"}
+              {phase === "reveal" && current ? ` · N° ${String(current.id).padStart(3, "0")}` : ""}
+            </div>
+          </div>
         </div>
-        <div className="radar-console-bottom"><span>ZONE : PRAIRIE NOCTURNE · {current ? current.generation.toUpperCase() : "9 GÉNÉRATIONS"}</span><span className="radar-live">{phaseText[phase]}</span></div>
-      </div>
 
-      <aside className="radar-side">
-        <div className="radar-side-label">CARNET DU DRESSEUR</div>
-        <div className="radar-result">
-          <div className="radar-result-label">RENCONTRE SAUVAGE</div>
-          {phase === "reveal" && current ? <><div className="radar-number">N° {String(current.id).padStart(3, "0")}</div><div className="radar-result-text">Un Pokémon sauvage vient d’apparaître !</div></> : <><div className="radar-empty-icon">?</div><div className="radar-result-text">{phase === "scan" || phase === "silhouette" ? "Une présence se rapproche…" : "La prairie est calme… Le radar attend un signal Twitchat."}</div></>}
-        </div>
-        <div className="radar-hint">Un Pokémon déjà rencontré ne peut plus être tiré dans sa génération. Le reset de l’historique réinitialise aussi les tirages.</div>
-        <div className="radar-count"><span>RENCONTRES</span><b>{history.length}</b></div>
-      </aside>
-    </section>
+        <aside className="radar-history">
+          <div className="radar-history-header">
+            <div>
+              <span className="radar-history-kicker">JOURNAL DES RENCONTRES</span>
+              <h2>HISTORIQUE <span>{history.length}</span></h2>
+            </div>
+            <button
+              type="button"
+              className="radar-reset-button"
+              onClick={() => setResetConfirmOpen(true)}
+              disabled={!history.length}
+            >
+              <span aria-hidden="true">↺</span> RESET
+            </button>
+          </div>
 
-    <footer className="radar-footer">CHROMATYK · POKÉRADAR <span>BEUDY GARDE UN ŒIL SUR LES SIGNAUX ✦</span></footer>
+          <div className="radar-history-list">
+            {!history.length ? (
+              <div className="radar-history-empty">
+                <span>◉</span>
+                <b>Aucune rencontre</b>
+                <small>Les Pokémon détectés apparaîtront ici.</small>
+              </div>
+            ) : (
+              history.map((entry, index) => (
+                <div className="radar-history-entry" key={`${entry.generation}-${entry.id}`}>
+                  <img
+                    src={spritePath(entry)}
+                    alt=""
+                    onError={event => { event.currentTarget.style.visibility = "hidden"; }}
+                  />
+                  <div className="radar-history-entry-info">
+                    <b>{entry.generation.toUpperCase()} · N° {String(entry.id).padStart(3, "0")}</b>
+                    <small>
+                      {new Date(entry.date).toLocaleString("fr-FR", {
+                        dateStyle: "short",
+                        timeStyle: "short",
+                      })}
+                    </small>
+                  </div>
+                  <span className="radar-history-index">#{String(history.length - index).padStart(3, "0")}</span>
+                </div>
+              ))
+            )}
+          </div>
 
-    {historyOpen && <div className="history-backdrop" onClick={() => setHistoryOpen(false)}>
-      <aside className="history-drawer" onClick={event => event.stopPropagation()}>
-        <div className="history-drawer-head"><div><div className="history-drawer-kicker">JOURNAL DU DRESSEUR</div><h2>HISTORIQUE <span>({history.length})</span></h2></div><button className="history-close" onClick={() => setHistoryOpen(false)} aria-label="Fermer">×</button></div>
-        <div className="history-drawer-actions"><button onClick={saveHistory} disabled={!history.length}>↓ SAUVEGARDER</button><button className="reset-history" onClick={() => setResetConfirmOpen(true)} disabled={!history.length}>↺ RESET</button></div>
-        <div className="history-list">
-          {!history.length ? <div className="history-empty"><span>✦</span><b>Aucune rencontre pour le moment</b><small>Les Pokémon détectés apparaîtront ici.</small></div> : history.map((entry, index) => <div className="history-entry" key={`${entry.generation}-${entry.id}`}>
-            <img src={spritePath(entry)} alt="" onError={e => { e.currentTarget.style.visibility = "hidden"; }} />
-            <div className="history-entry-info"><b>{entry.generation.toUpperCase()} · N° {String(entry.id).padStart(3, "0")}</b><small>{new Date(entry.date).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}</small></div>
-            <span className="history-entry-index">#{String(history.length - index).padStart(3, "0")}</span>
-          </div>)}
-        </div>
-        <div className="history-drawer-foot">SAUVEGARDE AUTOMATIQUE SUR CET APPAREIL</div>
-      </aside>
-    </div>}
-
-    {resetConfirmOpen && <div className="radar-confirm-backdrop" onClick={() => setResetConfirmOpen(false)}>
-      <section className="radar-confirm" role="dialog" aria-modal="true" aria-labelledby="radar-confirm-title" onClick={event => event.stopPropagation()}>
-        <div className="radar-confirm-kicker">ACTION IRRÉVERSIBLE</div><h2 id="radar-confirm-title">VIDER L’HISTORIQUE ?</h2>
-        <p>Les {history.length} rencontres seront supprimées. Les Pokémon pourront ensuite être tirés à nouveau.</p>
-        <div className="radar-confirm-actions"><button type="button" onClick={() => setResetConfirmOpen(false)}>ANNULER</button><button type="button" className="radar-confirm-danger" onClick={resetHistory}>CONFIRMER LE RESET</button></div>
+          <div className="radar-history-foot">
+            <span className="radar-history-status-dot" />
+            DOUBLONS BLOQUÉS · SAUVEGARDE AUTOMATIQUE
+          </div>
+        </aside>
       </section>
-    </div>}
-  </main>;
+
+      {resetConfirmOpen && (
+        <div className="radar-confirm-backdrop" onClick={() => setResetConfirmOpen(false)}>
+          <section
+            className="radar-confirm"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="radar-confirm-title"
+            onClick={event => event.stopPropagation()}
+          >
+            <div className="radar-confirm-kicker">RÉINITIALISATION</div>
+            <h2 id="radar-confirm-title">VIDER L’HISTORIQUE ?</h2>
+            <p>
+              Les {history.length} rencontres seront supprimées. Tous les Pokémon
+              pourront ensuite être tirés à nouveau.
+            </p>
+            <div className="radar-confirm-actions">
+              <button type="button" onClick={() => setResetConfirmOpen(false)}>ANNULER</button>
+              <button type="button" className="radar-confirm-danger" onClick={resetHistory}>
+                CONFIRMER
+              </button>
+            </div>
+          </section>
+        </div>
+      )}
+    </main>
+  );
 }
