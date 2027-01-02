@@ -93,27 +93,17 @@
 .radar-confirm-actions button{padding:11px 13px;border:1px solid #8cecff;border-radius:5px;background:#173a60;color:#eff8ff;font-size:10px;font-weight:900;cursor:pointer}
 .radar-confirm-actions .radar-confirm-danger{border-color:#ff8da8;background:#ff8da8;color:#142747}
 
-/* Version événementielle : radar central + historique latéral uniquement */
-.radar-event-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 4%;}
-.radar-event-content{width:min(1320px,100%);display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,310px);gap:28px;align-items:center;}
-.radar-event-content .radar-layout{display:block;max-width:none;margin:0;}
-.radar-event-content .radar-console{width:100%;}
-.radar-event-content .radar-screen{width:min(100%,560px);}
-.radar-event-history{max-height:min(680px,82vh);min-height:260px;display:flex;flex-direction:column;overflow:hidden;padding:18px;background:linear-gradient(145deg,#102c51f2,#08172ff5);border:2px solid #8cecff;border-radius:16px;box-shadow:0 0 0 3px #10264b,7px 8px 0 #03091d;color:#eff8ff;}
-.radar-event-history-heading{display:flex;flex-direction:column;gap:8px;padding-bottom:15px;border-bottom:1px solid #8cecff66;}
-.radar-event-history-heading>span{font-size:9px;font-weight:900;letter-spacing:1.8px;color:#8cecff;}
-.radar-event-history-heading strong{font:22px "Archivo Black",Impact;}
-.radar-event-history-heading b{float:right;color:#ffdc68;}
-.radar-event-history-list{display:flex;flex-direction:column;gap:8px;overflow-y:auto;padding-top:12px;}
-.radar-event-empty{margin:auto;padding:35px 8px;text-align:center;color:#b8d2eb;font-size:12px;line-height:1.6;}
-.radar-event-entry{display:flex;align-items:center;gap:10px;min-height:64px;padding:7px;background:#eaf5ff;border:1px solid #8cecff;border-radius:8px;color:#122844;}
-.radar-event-entry img{width:48px;height:48px;object-fit:contain;image-rendering:pixelated;}
-.radar-event-entry div{display:flex;flex-direction:column;gap:5px;min-width:0;}
-.radar-event-entry strong{font-size:11px;}
-.radar-event-entry small{font-size:9px;color:#526a83;}
-.radar-pokemon-stage{background:#071d35e8;}
-.radar-pokemon-stage.scan img{opacity:.12;}
-.radar-pokemon-stage.silhouette img{filter:brightness(0) saturate(100%) drop-shadow(0 0 16px #a5f8ff);opacity:1;}
-.radar-pokemon-stage.reveal img{filter:drop-shadow(0 0 16px #a5f8ff);animation:reveal-pop .45s ease-out;}
-.radar-result-number{text-align:center;padding:12px 4px 2px;color:#ffdc68;font:18px "Archivo Black",Impact;letter-spacing:1px;}
-@media(max-width:850px){.radar-event-page{padding:18px 4%;}.radar-event-content{grid-template-columns:1fr;gap:16px;}.radar-event-history{max-height:250px;min-height:150px;}.radar-event-content .radar-screen{width:min(100%,440px);}}
+/* Révélation progressive : la silhouette reste masquée en couleur jusqu'au reveal. */
+.pokemon-reveal{background:radial-gradient(circle at center,#0a3154eF 0,#06152beF 72%);gap:14px;animation:radar-field-in .8s cubic-bezier(.2,.8,.2,1) both}
+.pokemon-reveal img{width:54%;height:62%;object-fit:contain;opacity:1;transform:scale(.88);transition:filter 1.15s ease,transform 1.15s cubic-bezier(.16,1,.3,1),opacity 1.15s ease;filter:brightness(0) saturate(100%) drop-shadow(0 0 16px #9cecff);image-rendering:pixelated}
+.pokemon-silhouette img{filter:brightness(0) saturate(100%) drop-shadow(0 0 16px #9cecff);transform:scale(.88);animation:silhouette-pulse 1.8s ease-in-out infinite alternate}
+.pokemon-full-reveal{animation:reveal-field-in 1.5s cubic-bezier(.16,1,.3,1) both}
+.pokemon-full-reveal img{filter:brightness(1) saturate(1) drop-shadow(0 0 24px #a5f8ff);transform:scale(1);animation:pokemon-reveal-soft 1.5s cubic-bezier(.16,1,.3,1) both}
+.pokemon-reveal span{animation:reveal-caption 1s .45s ease both}
+.mark-hidden{opacity:0;transition:opacity .35s ease}
+@keyframes radar-field-in{from{opacity:0}to{opacity:1}}
+@keyframes reveal-field-in{from{opacity:.55;background-color:#020817}to{opacity:1;background-color:#071d35e8}}
+@keyframes silhouette-pulse{from{opacity:.72;transform:scale(.86)}to{opacity:1;transform:scale(.92)}}
+@keyframes pokemon-reveal-soft{0%{opacity:.25;filter:brightness(0) saturate(100%) drop-shadow(0 0 20px #9cecff);transform:scale(.88)}35%{opacity:1;filter:brightness(.18) saturate(.2) drop-shadow(0 0 25px #9cecff);transform:scale(.94)}70%{filter:brightness(.8) saturate(.8) drop-shadow(0 0 28px #a5f8ff)}100%{filter:brightness(1) saturate(1) drop-shadow(0 0 24px #a5f8ff);transform:scale(1)}}
+@keyframes reveal-caption{from{opacity:0;transform:translateY(8px);letter-spacing:5px}to{opacity:1;transform:translateY(0);letter-spacing:2px}}
+@media(prefers-reduced-motion:reduce){.pokemon-reveal,.pokemon-reveal img,.pokemon-reveal span{animation:none!important;transition:none!important}}

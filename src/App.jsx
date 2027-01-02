@@ -7,39 +7,7 @@ import "./toolbox.css";
 const NostalPick = lazy(() => import("./NostalPick.jsx"));
 const PokemonRadar = lazy(() => import("./PokemonRadar.jsx"));
 const ChromaScene = lazy(() => import("./ChromaScene.jsx"));
-const CHROMA_PASSWORD = "chromatyk2295";
-
-// Le stockage peut être indisponible dans certains contextes de navigation mobile.
-function isChromaUnlocked() {
-  try {
-    return window.sessionStorage.getItem("chroma-toolbox-unlocked") === "1";
-  } catch (error) {
-    console.warn("Session storage indisponible : accès Chroma verrouillé par défaut.", error);
-    return false;
-  }
-}
-
-function saveChromaUnlock() {
-  try {
-    window.sessionStorage.setItem("chroma-toolbox-unlocked", "1");
-    return true;
-  } catch (error) {
-    console.warn("Impossible d'enregistrer l'accès Chroma.", error);
-    return false;
-  }
-}
-
 function Portal() {
-  const [password, setPassword] = useState("");
-  const [showPassword, setShowPassword] = useState(false);
-  const [error, setError] = useState(false);
-  function unlock(event) {
-    event.preventDefault();
-    if (password === CHROMA_PASSWORD) {
-      saveChromaUnlock();
-      window.location.href = "/chroma/";
-    } else setError(true);
-  }
   return <main className="portal">
     <div className="portal-kicker">TON ESPACE, TON UNIVERS</div>
     <h1>Bienvenue <span>!</span></h1>
@@ -50,48 +18,12 @@ function Portal() {
         <span className="portal-choice-desc">Blindtests, fléchettes & soirées entre potes</span>
         <span className="portal-enter">ENTRER ↗</span>
       </a>
-      <button className="portal-choice chroma-choice" onClick={() => {setShowPassword(true);setError(false);}}>
+      <a className="portal-choice chroma-choice" href="/chroma/">
         <span className="portal-emoji">🎮</span><span className="portal-choice-name">CHROMA TOOLBOX</span>
         <span className="portal-choice-desc">Tes outils de stream et ton univers gaming</span>
         <span className="portal-enter">ENTRER ↗</span>
-      </button>
+      </a>
     </div>
-    {showPassword && <div className="portal-modal-backdrop" onClick={() => setShowPassword(false)}>
-      <form className="portal-modal" onSubmit={unlock} onClick={e => e.stopPropagation()}>
-        <button type="button" className="portal-close" aria-label="Fermer" onClick={() => setShowPassword(false)}>×</button>
-        <span className="portal-modal-icon">🔒</span><h2>Accès Chroma</h2>
-        <p>Entre le mot de passe pour continuer.</p>
-        <input autoFocus type="password" value={password} onChange={e => {setPassword(e.target.value);setError(false);}} placeholder="Mot de passe" />
-        {error && <span className="portal-error">Mot de passe incorrect.</span>}
-        <button className="portal-submit" type="submit">DÉVERROUILLER</button>
-      </form>
-    </div>}
-    <footer className="portal-footer">FAIT AVEC ♥ PAR CHROMATYK</footer>
-  </main>;
-}
-
-
-function ChromaAccess() {
-  const [password, setPassword] = useState("");
-  const [error, setError] = useState(false);
-  function unlock(event) {
-    event.preventDefault();
-    if (password === CHROMA_PASSWORD) {
-      saveChromaUnlock();
-      window.location.href = "/chroma/";
-    } else setError(true);
-  }
-  return <main className="portal">
-    <div className="portal-kicker">ESPACE PRIVÉ</div>
-    <h1>Chroma <span>Toolbox</span></h1>
-    <p className="portal-subtitle">Entre ton mot de passe pour accéder à ton univers.</p>
-    <form className="portal-modal" onSubmit={unlock}>
-      <span className="portal-modal-icon">🔒</span><h2>Accès Chroma</h2>
-      <input autoFocus type="password" value={password} onChange={e => {setPassword(e.target.value);setError(false);}} placeholder="Mot de passe" />
-      {error && <span className="portal-error">Mot de passe incorrect.</span>}
-      <button className="portal-submit" type="submit">DÉVERROUILLER</button>
-      <a className="portal-enter" href="/zoukerie/">← Retour à La Zoukerie</a>
-    </form>
     <footer className="portal-footer">FAIT AVEC ♥ PAR CHROMATYK</footer>
   </main>;
 }
@@ -704,9 +636,7 @@ function DartsPage() {
 
 export default function App() {
   const path = window.location.pathname;
-  const unlocked = isChromaUnlocked();
   if (path.startsWith("/nostal-pick") || path.startsWith("/pokemon-radar") || path.startsWith("/chroma-scene") || path.startsWith("/chroma")) {
-    if (!unlocked) return <ChromaAccess/>;
     if (path.startsWith("/nostal-pick")) return <Suspense fallback={<div className="loading">OUVERTURE DU COFFRE…</div>}><NostalPick/></Suspense>;
     if (path.startsWith("/pokemon-radar")) return <Suspense fallback={<div className="loading">INITIALISATION DU RADAR…</div>}><PokemonRadar/></Suspense>;
     if (path.startsWith("/chroma-scene")) return <Suspense fallback={<div className="loading">PRÉPARATION DE LA SCÈNE…</div>}><ChromaScene/></Suspense>;
