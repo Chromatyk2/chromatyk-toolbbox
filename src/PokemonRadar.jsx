@@ -1,10 +1,37 @@
 import React, { useEffect, useRef, useState } from "react";
 import "./radar.css";
 
-const GENERATION_LIMITS = {
-  "1g": 185, "2g": 106, "3g": 137, "4g": 107, "5g": 166,
-  "6g": 75, "7g": 92, "8g": 98, "9g": 120,
+const GENERATION_RANGES = {
+  "1g": [1, 151],
+  "2g": [152, 251],
+  "3g": [252, 386],
+  "4g": [387, 493],
+  "5g": [494, 649],
+  "6g": [650, 721],
+  "7g": [722, 809],
+  "8g": [810, 905],
+  "9g": [906, 1025],
 };
+
+function normalizeGeneration(value) {
+  if (value === null || value === undefined) return null;
+  const raw = String(value).trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const compact = raw.replace(/[\s._-]/g, "");
+
+  const aliases = {
+    "1": "1g", "1g": "1g", "gen1": "1g", "generation1": "1g", "generation1g": "1g", "premieregeneration": "1g", "1eregeneration": "1g", "1eregeneration": "1g", "kanto": "1g",
+    "2": "2g", "2g": "2g", "gen2": "2g", "generation2": "2g", "deuxiemegeneration": "2g", "2emegeneration": "2g", "johto": "2g",
+    "3": "3g", "3g": "3g", "gen3": "3g", "generation3": "3g", "troisiemegeneration": "3g", "3emegeneration": "3g", "hoenn": "3g",
+    "4": "4g", "4g": "4g", "gen4": "4g", "generation4": "4g", "quatriemegeneration": "4g", "4emegeneration": "4g", "sinnoh": "4g",
+    "5": "5g", "5g": "5g", "gen5": "5g", "generation5": "5g", "cinquiemegeneration": "5g", "5emegeneration": "5g", "unys": "5g",
+    "6": "6g", "6g": "6g", "gen6": "6g", "generation6": "6g", "sixiemegeneration": "6g", "6emegeneration": "6g", "kalos": "6g",
+    "7": "7g", "7g": "7g", "gen7": "7g", "generation7": "7g", "septiemegeneration": "7g", "7emegeneration": "7g", "alola": "7g",
+    "8": "8g", "8g": "8g", "gen8": "8g", "generation8": "8g", "huitiemegeneration": "8g", "8emegeneration": "8g", "galar": "8g",
+    "9": "9g", "9g": "9g", "gen9": "9g", "generation9": "9g", "neuviemegeneration": "9g", "9emegeneration": "9g", "paldea": "9g",
+  };
+  return aliases[compact] || aliases[raw] || null;
+}
+
 const HISTORY_KEY = "chroma-pokeradar-history-v1";
 const SCAN_DURATION = 3200;
 const SILHOUETTE_DURATION = 1900;
@@ -16,7 +43,7 @@ function loadHistory() {
       ? value.filter(item =>
           item &&
           Number.isInteger(item.id) &&
-          GENERATION_LIMITS[item.generation]
+          GENERATION_RANGES[item.generation]
         )
       : [];
   } catch {
@@ -25,7 +52,7 @@ function loadHistory() {
 }
 
 function chooseUnusedPokemon(generation, history) {
-  const max = GENERATION_LIMITS[generation];
+  const [first, last] = GENERATION_RANGES[generation];
   const used = new Set(
     history
       .filter(item => item.generation === generation)
@@ -33,7 +60,7 @@ function chooseUnusedPokemon(generation, history) {
   );
   const available = [];
 
-  for (let id = 1; id <= max; id += 1) {
+  for (let id = first; id <= last; id += 1) {
     if (!used.has(id)) available.push(id);
   }
 
@@ -87,7 +114,7 @@ export default function PokemonRadar() {
     // réserver le même Pokémon avant le prochain rendu React.
     if (phaseRef.current === "scan" || phaseRef.current === "silhouette") return;
 
-    if (!GENERATION_LIMITS[generation]) {
+    if (!GENERATION_RANGES[generation]) {
       console.warn("PokéRadar : génération inconnue", generation);
       return;
     }
@@ -143,7 +170,19 @@ export default function PokemonRadar() {
         }
       }
 
-      const generation = String(data?.generation ?? data?.gen ?? "").toLowerCase();
+      const rawGeneration =
+        data?.generation ??
+        data?.gen ??
+        data?.generationId ??
+        data?.generation_id ??
+        data?.region ??
+        (typeof data === "string" || typeof data === "number" ? data : null);
+      const generation = normalizeGeneration(rawGeneration);
+      console.log("Événement Radar reçu :", data, "→ génération normalisée :", generation);
+      if (!generation) {
+        console.warn("PokéRadar : génération absente ou non reconnue dans le payload Radar.", data);
+        return;
+      }
       launchScan(generation);
     };
 

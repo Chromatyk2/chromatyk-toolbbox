@@ -212,12 +212,12 @@
   animation: silhouette-pulse 1.8s ease-in-out infinite alternate;
 }
 .pokemon-full-reveal {
-  animation: reveal-field-in 1.4s cubic-bezier(.16,1,.3,1) both;
+  animation: reveal-field-in 2.2s cubic-bezier(.22,.61,.36,1) both;
 }
 .pokemon-full-reveal img {
-  filter: brightness(1) saturate(1) drop-shadow(0 0 24px #a5f8ff);
+  filter: brightness(1) saturate(1) drop-shadow(0 0 18px #a5f8ff);
   transform: scale(1);
-  animation: pokemon-reveal-soft 1.5s cubic-bezier(.16,1,.3,1) both;
+  animation: pokemon-reveal-soft 2.4s cubic-bezier(.22,.61,.36,1) both;
 }
 .pokemon-reveal span {
   color: #ffdc68;
@@ -249,7 +249,7 @@
   }
   70% { filter: brightness(.8) saturate(.8) drop-shadow(0 0 28px #a5f8ff); }
   100% {
-    filter: brightness(1) saturate(1) drop-shadow(0 0 24px #a5f8ff);
+    filter: brightness(1) saturate(1) drop-shadow(0 0 18px #a5f8ff);
     transform: scale(1);
   }
 }
@@ -524,4 +524,61 @@
     animation: none !important;
     transition: none !important;
   }
+}
+
+
+/* Ancien fond PokéRadar conservé, avec son voile nocturne d'origine. */
+.radar-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .22;
+  background:
+    linear-gradient(180deg, #06102b66, #07112f99 60%, #03091dcc),
+    repeating-linear-gradient(0deg, transparent 0 3px, #8cecff12 4px);
+}
+.radar-workspace,
+.radar-confirm-backdrop {
+  position: relative;
+  z-index: 1;
+}
+.radar-confirm-backdrop {
+  z-index: 11000;
+}
+
+
+/* Reprise du fond nocturne d'origine du PokéRadar. */
+.radar-page {
+  background: #07112f url("/assets/pokemon-night.webp") center center / cover fixed no-repeat !important;
+}
+.radar-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .22;
+  background:
+    linear-gradient(180deg, #06102b66, #07112f99 60%, #03091dcc),
+    repeating-linear-gradient(0deg, transparent 0 3px, #8cecff12 4px);
+}
+.radar-workspace { position: relative; z-index: 1; }
+
+/* La détection reste translucide : le balayage continue de vivre dessous. */
+.pokemon-reveal {
+  background: radial-gradient(circle at center, #0a315480 0, #06152b66 72%);
+  backdrop-filter: blur(1.5px);
+  animation: radar-field-in 2.1s cubic-bezier(.22,.61,.36,1) both;
+}
+.pokemon-full-reveal {
+  background: radial-gradient(circle at center, #0a315488 0, #06152b77 72%);
+  animation: reveal-field-in 2.6s cubic-bezier(.22,.61,.36,1) both;
+}
+.pokemon-reveal img {
+  transition: filter 2.2s cubic-bezier(.22,.61,.36,1), transform 2.2s cubic-bezier(.22,.61,.36,1), opacity 2.2s ease;
+}
+.pokemon-silhouette img {
+  animation: silhouette-pulse 2.8s ease-in-out infinite alternate;
 }
