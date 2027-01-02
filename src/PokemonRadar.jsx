@@ -133,12 +133,8 @@ export default function PokemonRadar() {
       date: new Date().toISOString(),
     };
 
-    // Réservation immédiate et persistante : le Pokémon est exclu dès
-    // le lancement du scan, pas seulement après la fin de l'animation.
-    const nextHistory = [entry, ...historyRef.current];
-    historyRef.current = nextHistory;
-    setHistory(nextHistory);
-
+    // Le Pokémon reste uniquement dans l'état du radar pendant l'animation.
+    // Il n'entre dans l'historique qu'au moment de sa révélation.
     phaseRef.current = "scan";
     setCurrent(entry);
     setPhase("scan");
@@ -152,6 +148,11 @@ export default function PokemonRadar() {
     timers.current.push(window.setTimeout(() => {
       phaseRef.current = "reveal";
       setPhase("reveal");
+
+      const nextHistory = [entry, ...historyRef.current];
+      historyRef.current = nextHistory;
+      setHistory(nextHistory);
+
       playAudio(foundAudio, 0.25);
     }, SCAN_DURATION + SILHOUETTE_DURATION));
   }
